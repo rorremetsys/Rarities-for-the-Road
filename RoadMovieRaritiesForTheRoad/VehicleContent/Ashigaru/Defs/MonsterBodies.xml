@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <Vehicles.RetextureDef Name="RM_AshigaruLiftedBody" Abstract="True">
+    <graphicData>
+      <graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+      <drawSize>(8,8)</drawSize>
+      <shaderType>CutoutComplexPattern</shaderType>
+      <color>(255,255,255)</color>
+    </graphicData>
+  </Vehicles.RetextureDef>
+  <Vehicles.RetextureDef ParentName="RM_AshigaruLiftedBody">
+    <defName>RM_AshigaruMonsterBody</defName>
+    <label>Ashigaru monster truck</label>
+    <graphicData><texPath>Things/Vehicles/Ashigaru/MonsterCivil</texPath></graphicData>
+  </Vehicles.RetextureDef>
+  <Vehicles.RetextureDef ParentName="RM_AshigaruLiftedBody">
+    <defName>RM_AshigaruMonsterPoliceBody</defName>
+    <label>police Ashigaru monster truck</label>
+    <graphicData>
+      <texPath>Things/Vehicles/Ashigaru/MonsterPolice</texPath>
+      <shaderType>CutoutComplexRGB</shaderType>
+      <pattern>RM_AshigaruStripes</pattern>
+      <colorTwo>(245,122,30)</colorTwo>
+    </graphicData>
+  </Vehicles.RetextureDef>
+  <RoadMovie.Lighting.VehicleContactShadowDef>
+    <defName>RM_AshigaruMonsterContactShadow</defName>
+    <bodyPaths>
+      <li>Things/Vehicles/Ashigaru/MonsterCivil</li>
+      <li>Things/Vehicles/Ashigaru/MonsterPolice</li>
+    </bodyPaths>
+    <texPath>Things/Vehicles/Ashigaru/Shadows/Monster</texPath>
+  </RoadMovie.Lighting.VehicleContactShadowDef>
+</Defs>

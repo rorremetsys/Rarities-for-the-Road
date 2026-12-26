@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RoadMovie.Lighting.VehicleContactShadowDef>
+    <defName>RM_MGSContactShadow</defName>
+    <bodyPaths><li>Things/Vehicles/RimMGS/Body</li></bodyPaths>
+    <texPath>Things/Vehicles/RimMGS/Shadows/Body</texPath>
+  </RoadMovie.Lighting.VehicleContactShadowDef>
+  <Vehicles.VehicleDef ParentName="RM_BullfrogChassis">
+    <defName>RM_RimMGS</defName>
+    <label>MGS Bullfrog</label>
+    <description>An electric fire support vehicle on a hover chassis. The gunner operates a 90 mm cannon with an autoloader and a heavy machine gun in a separate turret on top of the main turret. Seats two, a driver and a gunner.</description>
+    <buildDef>RM_RimMGS_Blueprint</buildDef>
+    <statBases><MarketValue>6800</MarketValue><PackRadius>6.9</PackRadius></statBases>
+    <vehicleStats><Mass>440</Mass><CargoCapacity>350</CargoCapacity><MoveSpeed>10</MoveSpeed></vehicleStats>
+    <graphicData>
+      <texPath>Things/Vehicles/RimMGS/Body</texPath>
+      <drawSize>(5.75,9)</drawSize><color>(143,153,124)</color>
+    </graphicData>
+    <properties>
+      <roles Inherit="False">
+        <li>
+          <key>driver</key><label>driver</label><slots>1</slots><slotsToOperate>1</slotsToOperate>
+          <handlingTypes>Movement</handlingTypes><hitbox><cells><li>(0,1)</li></cells></hitbox>
+        </li>
+        <li>
+          <key>gunner</key><label>gunner</label><slots>1</slots><slotsToOperate>1</slotsToOperate>
+          <handlingTypes>Turret</handlingTypes><turretIds><li>Main</li><li>Upper</li></turretIds>
+          <hitbox><cells><li>(0,-1)</li></cells></hitbox>
+        </li>
+      </roles>
+    </properties>
+    <comps>
+      <li Class="RoadMovie.Integrations.CompProperties_HoverDrive"><hasRamp>false</hasRamp></li>
+      <li Class="RoadMovie.Lighting.CompProperties_VehicleRoadLights">
+        <bodies><li>
+          <bodyPath>Things/Vehicles/RimMGS/Body</bodyPath><optics>RM_MGSLights</optics>
+          <lightFolder>Things/Vehicles/RimMGS/Lights</lightFolder><lensLayer>23</lensLayer>
+        </li></bodies>
+      </li>
+      <li Class="Vehicles.CompProperties_VehicleTurrets">
+        <turrets>
+          <li>
+            <key>Main</key><def>RM_MGSCannon</def><drawLayer>5</drawLayer>
+            <manualTargeting>true</manualTargeting><autoTargeting>false</autoTargeting>
+            <aimPieOffset>(0,5.136)</aimPieOffset>
+            <renderProperties Class="RoadMovie.Integrations.RoadMovieTurretMount">
+              <east>(-1.387602,0.499163)</east>
+              <west>(1.387602,0.499163)</west>
+              <north>(-0.000000,-0.558502)</north>
+              <south>(0.000000,1.688718)</south>
+              <northEast>(-0.981183,-0.288340)</northEast>
+              <southEast>(-0.981182,1.349418)</southEast>
+              <southWest>(0.981183,1.349418)</southWest>
+              <northWest>(0.981182,-0.288341)</northWest>
+            </renderProperties>
+          </li>
+          <li>
+            <key>Upper</key><parentKey>Main</parentKey><def>RM_MGSHeavyMG</def><drawLayer>6</drawLayer>
+            <manualTargeting>true</manualTargeting><autoTargeting>true</autoTargeting>
+            <aimPieOffset>(0,0.928)</aimPieOffset>
+            <renderProperties><north>(0.379259,0.261575)</north></renderProperties>
+          </li>
+        </turrets>
+      </li>
+      <li Class="Vehicles.CompProperties_UpgradeTree"><def>RM_MGSUpgrades</def></li>
+    </comps>
+  </Vehicles.VehicleDef>
+  <Vehicles.VehicleBuildDef ParentName="RM_RoadCarBuild">
+    <defName>RM_RimMGS_Blueprint</defName>
+    <researchPrerequisites>
+      <li>RM_HoverChassis</li>
+      <li>HeavyTurrets</li>
+    </researchPrerequisites><label>MGS Bullfrog</label>
+    <techLevel>Spacer</techLevel>
+    <description>Build a two-seat MGS Bullfrog with a 90 mm cannon and a heavy machine gun. Additional armor can be fitted separately.</description>
+    <thingToSpawn>RM_RimMGS</thingToSpawn><size>(4,7)</size>
+    <graphicData><texPath>Things/Vehicles/RimMGS/Body</texPath><drawSize>(5.75,9)</drawSize></graphicData>
+    <costList Inherit="False">
+      <RM_CompositeArmorPlate>5</RM_CompositeArmorPlate>
+      <Steel>570</Steel><Plasteel>115</Plasteel>
+      <ComponentIndustrial>22</ComponentIndustrial><ComponentSpacer>4</ComponentSpacer>
+      <VVE_CarBattery MayRequire="oskarpotocki.vanillavehiclesexpanded">1</VVE_CarBattery>
+      <VVE_CarWiring MayRequire="oskarpotocki.vanillavehiclesexpanded">1</VVE_CarWiring>
+      <RM_ElectricMotor>2</RM_ElectricMotor>
+      <RM_MotorWheel>4</RM_MotorWheel>
+      <RM_PLCServoDrive>1</RM_PLCServoDrive><ReinforcedBarrel>1</ReinforcedBarrel>
+    </costList>
+  </Vehicles.VehicleBuildDef>
+  <Vehicles.UpgradeTreeDef>
+    <defName>RM_MGSUpgrades</defName><label>MGS Bullfrog</label>
+    <nodes>
+      <li>
+        <key>RM_MGSArmor</key>
+        <researchPrerequisites>
+          <li>FlakArmor</li>
+          <li>Fabrication</li>
+        </researchPrerequisites><label>Additional armor</label>
+        <description>Protect the front, sides and all four nozzle motor wheels with removable armor plates.</description>
+        <icon>UI/Commands/RM_AdditionalArmor</icon><gridCoordinate>(5,3)</gridCoordinate>
+        <work>1800</work><ingredients><Steel>100</Steel><ComponentIndustrial>2</ComponentIndustrial></ingredients>
+        <upgrades><li Class="Vehicles.VehicleUpgrade"><armor>
+          <li><key>FrontLeftLift</key><type>Add</type><statModifiers><ArmorRating_Sharp>0.25</ArmorRating_Sharp><ArmorRating_Blunt>0.15</ArmorRating_Blunt></statModifiers></li>
+          <li><key>FrontRightLift</key><type>Add</type><statModifiers><ArmorRating_Sharp>0.25</ArmorRating_Sharp><ArmorRating_Blunt>0.15</ArmorRating_Blunt></statModifiers></li>
+          <li><key>BackLeftLift</key><type>Add</type><statModifiers><ArmorRating_Sharp>0.25</ArmorRating_Sharp><ArmorRating_Blunt>0.15</ArmorRating_Blunt></statModifiers></li>
+          <li><key>BackRightLift</key><type>Add</type><statModifiers><ArmorRating_Sharp>0.25</ArmorRating_Sharp><ArmorRating_Blunt>0.15</ArmorRating_Blunt></statModifiers></li>
+          <li><key>FrontPanel</key><type>Add</type><statModifiers><ArmorRating_Sharp>0.25</ArmorRating_Sharp><ArmorRating_Blunt>0.15</ArmorRating_Blunt></statModifiers></li>
+          <li><key>LeftPanel</key><type>Add</type><statModifiers><ArmorRating_Sharp>0.25</ArmorRating_Sharp><ArmorRating_Blunt>0.15</ArmorRating_Blunt></statModifiers></li>
+          <li><key>RightPanel</key><type>Add</type><statModifiers><ArmorRating_Sharp>0.25</ArmorRating_Sharp><ArmorRating_Blunt>0.15</ArmorRating_Blunt></statModifiers></li>
+        </armor></li></upgrades>
+        <graphicOverlays><li>
+          <identifier>RM_MGSArmor</identifier><graphicData>
+            <texPath>Things/Vehicles/RimMGS/Armor</texPath>
+            <graphicClass>Vehicles.Graphic_Vehicle</graphicClass><shaderType>CutoutComplexPattern</shaderType>
+            <drawSize>(5.75,9)</drawSize><color>(143,153,124)</color><layer>3</layer>
+          </graphicData>
+        </li></graphicOverlays>
+      </li>
+    </nodes>
+  </Vehicles.UpgradeTreeDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RM_MGS90Shell</defName>
+    <label>90 mm shell</label>
+    <thingClass>Projectile_Explosive</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Tracer30mm</texPath>
+      <graphicClass>Graphic_Single</graphicClass><shaderType>TransparentPostLight</shaderType>
+      <drawSize>(1,2)</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Bomb</damageDef><damageAmountBase>100</damageAmountBase>
+      <armorPenetrationBase>0.85</armorPenetrationBase><explosionRadius>2.9</explosionRadius>
+      <speed>110</speed><arcHeightFactor>0.1</arcHeightFactor>
+    </projectile>
+  </ThingDef>
+  <Vehicles.VehicleTurretDef Name="RM_Bullfrog90" ParentName="VehicleTurretBase">
+    <defName>RM_MGSCannon</defName><label>90 mm cannon</label>
+    <description>The main turret of the MGS Bullfrog. Its autoloader feeds the 90 mm cannon from the vehicle’s cargo.</description>
+    <turretType>Rotatable</turretType><projectile>RM_MGS90Shell</projectile><shotSound>InfernoCannon_Fire</shotSound>
+    <warmUpTimer>1.8</warmUpTimer><reloadTimer>5.6</reloadTimer><rotationSpeed>2</rotationSpeed>
+    <minRange>5.9</minRange><maxRange>59.9</maxRange><projectileOffset>5.136</projectileOffset>
+    <magazineCapacity>1</magazineCapacity><genericAmmo>true</genericAmmo>
+    <ammunition><thingDefs><li>Shell_HighExplosive</li></thingDefs></ammunition>
+    <fireModes><li><label>single shot</label><texPath>UI/Gizmos/FireRate_Single</texPath>
+      <shotsPerBurst>1</shotsPerBurst><ticksBetweenShots>1</ticksBetweenShots><ticksBetweenBursts>90</ticksBetweenBursts>
+      <accuracyTouch>0.94</accuracyTouch><accuracyShort>0.90</accuracyShort><accuracyMedium>0.84</accuracyMedium><accuracyLong>0.76</accuracyLong>
+    </li></fireModes>
+    <modExtensions>
+      <!-- MGS and Perun consume a generic HE shell. Only CE selects the projectile by loaded round. -->
+      <li Class="RoadMovie.Quadro.MountedProjectile" />
+      <li Class="RoadMovie.Integrations.VehicleBeltFeed"><loader>Automatic</loader><gunnerRole>gunner</gunnerRole></li>
+    </modExtensions>
+    <graphicData>
+      <texPath>Things/Vehicles/RimMGS/Turret</texPath>
+      <graphicClass>Vehicles.Graphic_Turret</graphicClass><shaderType>CutoutComplexPattern</shaderType>
+      <drawSize>(10.5,10.5)</drawSize><color>(143,153,124)</color>
+    </graphicData>
+  </Vehicles.VehicleTurretDef>
+  <Vehicles.VehicleTurretDef ParentName="RM_MountedKord">
+    <defName>RM_MGSHeavyMG</defName><label>Heavy machine gun</label>
+    <description>The gunner can aim the roof-mounted heavy machine gun independently of the main turret.</description>
+    <projectileOffset>0.928</projectileOffset>
+    <projectileShifting Inherit="False"><li>0.083</li></projectileShifting>
+    <modExtensions><li Class="RoadMovie.Integrations.VehicleBeltFeed"><gunnerRole>gunner</gunnerRole></li></modExtensions>
+    <graphicData>
+      <texPath>Things/Vehicles/RimMGS/TurretUpper</texPath>
+      <graphicClass>Vehicles.Graphic_Turret</graphicClass><shaderType>CutoutComplexPattern</shaderType>
+      <drawSize>(2.25,2.25)</drawSize><color>(143,153,124)</color>
+    </graphicData>
+  </Vehicles.VehicleTurretDef>
+</Defs>

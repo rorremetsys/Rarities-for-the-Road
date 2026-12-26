@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_SpriteBuggy.label>открытый багги Хорек</RM_SpriteBuggy.label>
+  <RM_SpriteBuggy.description>Открытый двухместный багги, построенный местными механиками-умельцами с нуля. Имеет фаркоп и может тянуть легковой прицеп. Популярен у дорожных банд.</RM_SpriteBuggy.description>
+  <RM_SpriteBuggy.properties.roles.0.label>водитель</RM_SpriteBuggy.properties.roles.0.label>
+  <RM_SpriteBuggy.properties.roles.1.label>пассажир</RM_SpriteBuggy.properties.roles.1.label>
+</LanguageData>

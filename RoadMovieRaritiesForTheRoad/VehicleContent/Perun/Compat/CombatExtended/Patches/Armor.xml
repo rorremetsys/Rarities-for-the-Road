@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Perun sits between the VVE Bulldog and Marshal in CE. Other parts use the hull ratings. -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleDef[defName="RM_Perun"]/statBases/ArmorRating_Sharp</xpath>
+    <value><ArmorRating_Sharp>16</ArmorRating_Sharp></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleDef[defName="RM_Perun"]/statBases/ArmorRating_Blunt</xpath>
+    <value><ArmorRating_Blunt>32</ArmorRating_Blunt></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleDef[defName="RM_Perun"]/components/li[key="FrontBumper"]/health</xpath>
+    <value><health>750</health></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleDef[defName="RM_Perun"]/components/li[key="FrontBumper"]/armor/ArmorRating_Sharp</xpath>
+    <value><ArmorRating_Sharp>20</ArmorRating_Sharp></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleDef[defName="RM_Perun"]/components/li[key="FrontBumper"]/armor/ArmorRating_Blunt</xpath>
+    <value><ArmorRating_Blunt>40</ArmorRating_Blunt></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleDef[defName="RM_Perun"]/components/li[key="LeftSidePanel" or key="RightSidePanel"]/health</xpath>
+    <value><health>700</health></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleDef[defName="RM_Perun"]/components/li[key="LeftSidePanel" or key="RightSidePanel"]/armor/ArmorRating_Sharp</xpath>
+    <value><ArmorRating_Sharp>18</ArmorRating_Sharp></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleDef[defName="RM_Perun"]/components/li[key="LeftSidePanel" or key="RightSidePanel"]/armor/ArmorRating_Blunt</xpath>
+    <value><ArmorRating_Blunt>36</ArmorRating_Blunt></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleDef[defName="RM_Perun"]/components/li[key="RearBumper"]/health</xpath>
+    <value><health>600</health></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleDef[defName="RM_Perun"]/components/li[key="Roof"]/health</xpath>
+    <value><health>500</health></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleDef[defName="RM_Perun"]/components/li[key="Roof"]/armor/ArmorRating_Sharp</xpath>
+    <value><ArmorRating_Sharp>13</ArmorRating_Sharp></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleDef[defName="RM_Perun"]/components/li[key="Roof"]/armor/ArmorRating_Blunt</xpath>
+    <value><ArmorRating_Blunt>26</ArmorRating_Blunt></value>
+  </Operation>
+</Patch>

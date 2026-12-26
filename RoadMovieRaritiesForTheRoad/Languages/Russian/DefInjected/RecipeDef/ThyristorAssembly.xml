@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Make_RM_ThyristorAssembly.label>изготовить тиристорную сборку</Make_RM_ThyristorAssembly.label>
+  <Make_RM_ThyristorAssembly.description>Изготовить одну тиристорную сборку.</Make_RM_ThyristorAssembly.description>
+  <Make_RM_ThyristorAssembly.jobString>Изготавливает тиристорную сборку.</Make_RM_ThyristorAssembly.jobString>
+</LanguageData>

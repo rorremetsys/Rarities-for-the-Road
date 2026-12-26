@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="ResourceBase">
+    <defName>RM_ThyristorAssembly</defName>
+    <label>thyristor assembly</label>
+    <description>A basic power electronics component. Six thyristors on heat sinks control the flow of current in electric drives and energy weapons.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/ThyristorAssembly</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <soundInteract>Metal_Drop</soundInteract>
+    <soundDrop>Standard_Drop</soundDrop>
+    <stackLimit>50</stackLimit>
+    <healthAffectsPrice>false</healthAffectsPrice>
+    <statBases>
+      <MaxHitPoints>70</MaxHitPoints>
+      <Mass>0.6</Mass>
+      <Flammability>0.6</Flammability>
+      <DeteriorationRate>2</DeteriorationRate>
+      <WorkToMake>3000</WorkToMake>
+    </statBases>
+    <intricate>true</intricate>
+    <thingCategories><li>Manufactured</li></thingCategories>
+    <costList>
+      <Plasteel>6</Plasteel>
+      <Silver>60</Silver>
+      <ComponentIndustrial>6</ComponentIndustrial>
+    </costList>
+  </ThingDef>
+</Defs>

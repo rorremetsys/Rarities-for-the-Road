@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_RestoreVehicleWreck>Restore vehicle</RM_RestoreVehicleWreck>
+  <RM_RestoreVehicleWreckDesc>Order a constructor to prepare this wreck for restoration. Cancel the frame to recover the wreck and return any delivered parts.</RM_RestoreVehicleWreckDesc>
+  <RM_RestoreVehicleWreckCancel>Cancel restoration</RM_RestoreVehicleWreckCancel>
+  <RM_RestoreVehicleWreckCancelDesc>Remove the restoration order and leave the wreck in place.</RM_RestoreVehicleWreckCancelDesc>
+  <RM_RestoreVehicleWreckDeconstruction>Cancel the deconstruction order first.</RM_RestoreVehicleWreckDeconstruction>
+  <RM_RestoreVehicleWreckFailed>Construction failed. The wreck can be restored again.</RM_RestoreVehicleWreckFailed>
+  <RM_RestoreVehicleWreckRequired>This vehicle requires a matching wreck. Select the wreck and order restoration.</RM_RestoreVehicleWreckRequired>
+</LanguageData>

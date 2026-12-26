@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <Vehicles.VehicleTurretDef ParentName="RM_MountedKord">
+    <defName>RM_QuadroKord</defName>
+    <graphicData><texPath>Things/Vehicles/Quadro/Kord/Gun</texPath></graphicData>
+  </Vehicles.VehicleTurretDef>
+  <Vehicles.VehicleTurretDef ParentName="RM_MountedCarlGustaf">
+    <defName>RM_QuadroCarlGustaf</defName>
+    <graphicData><texPath>Things/Vehicles/Quadro/CarlGustaf/Gun</texPath></graphicData>
+  </Vehicles.VehicleTurretDef>
+  <Vehicles.VehicleTurretDef ParentName="RM_MountedFagot">
+    <defName>RM_QuadroFagot</defName>
+    <graphicData><texPath>Things/Vehicles/Quadro/Fagot/Gun</texPath></graphicData>
+  </Vehicles.VehicleTurretDef>
+  <Vehicles.UpgradeTreeDef>
+    <defName>RM_QuadroUpgrades</defName>
+    <nodes>
+      <li>
+        <key>RM_QuadroKord</key>
+        <researchPrerequisites><li>GasOperation</li></researchPrerequisites>
+        <label>Kord</label>
+        <description>A heavy machine gun. It can fire on the move, but hitting the target is harder. Requires a gunner.</description>
+        <icon>Things/Vehicles/Quadro/Kord/Gun</icon>
+        <gridCoordinate>(3,4)</gridCoordinate>
+        <work>380</work>
+        <ingredients><Steel>55</Steel><ComponentIndustrial>3</ComponentIndustrial></ingredients>
+        <disableIfUpgradeNodesEnabled><li>RM_QuadroCarlGustaf</li><li>RM_QuadroFagot</li></disableIfUpgradeNodesEnabled>
+        <graphicOverlays>
+          <li>
+            <identifier>QuadroKordStand</identifier>
+            <graphicData>
+              <texPath>Things/Vehicles/Quadro/Kord/Stand</texPath>
+              <graphicClass>Vehicles.Graphic_Vehicle</graphicClass><shaderType>CutoutComplexPattern</shaderType>
+              <drawSize>(3,4.5)</drawSize><layer>9</layer>
+            </graphicData>
+          </li>
+        </graphicOverlays>
+        <upgrades>
+          <li Class="Vehicles.VehicleUpgrade" />
+          <li Class="Vehicles.TurretUpgrade">
+            <turrets>
+              <li Class="RoadMovie.Quadro.QuadroWeapon">
+                <key>RM_QuadroMount</key><turretDef>RM_QuadroKord</turretDef>
+                <drawLayer>16</drawLayer>
+              </li>
+            </turrets>
+          </li>
+        </upgrades>
+      </li>
+      <li>
+        <key>RM_QuadroCarlGustaf</key>
+        <researchPrerequisites><li>Mortars</li></researchPrerequisites>
+        <label>Carl Gustaf</label>
+        <description>A recoilless rifle. The vehicle must stop to fire. Requires a gunner.</description>
+        <icon>Things/Vehicles/Quadro/CarlGustaf/Gun</icon>
+        <gridCoordinate>(6,4)</gridCoordinate>
+        <work>420</work>
+        <ingredients><Steel>55</Steel><ComponentIndustrial>3</ComponentIndustrial></ingredients>
+        <disableIfUpgradeNodesEnabled><li>RM_QuadroKord</li><li>RM_QuadroFagot</li></disableIfUpgradeNodesEnabled>
+        <graphicOverlays>
+          <li>
+            <identifier>QuadroCarlGustafStand</identifier>
+            <graphicData>
+              <texPath>Things/Vehicles/Quadro/CarlGustaf/Stand</texPath>
+              <graphicClass>Vehicles.Graphic_Vehicle</graphicClass><shaderType>CutoutComplexPattern</shaderType>
+              <drawSize>(3,4.5)</drawSize><layer>9</layer>
+            </graphicData>
+          </li>
+        </graphicOverlays>
+        <upgrades>
+          <li Class="Vehicles.VehicleUpgrade" />
+          <li Class="Vehicles.TurretUpgrade">
+            <turrets>
+              <li Class="RoadMovie.Quadro.QuadroWeapon">
+                <key>RM_QuadroMount</key><turretDef>RM_QuadroCarlGustaf</turretDef>
+                <drawLayer>16</drawLayer>
+              </li>
+            </turrets>
+          </li>
+        </upgrades>
+      </li>
+      <li>
+        <key>RM_QuadroFagot</key>
+        <researchPrerequisites>
+          <li>PrecisionRifling</li>
+          <li>MultiAnalyzer</li>
+        </researchPrerequisites>
+        <label>Fagot ATGM</label>
+        <description>An anti-tank guided missile. The vehicle must stop to fire. Effective against individual armored targets. The missile tracks its target as long as the operator can see it. Requires a gunner.</description>
+        <icon>Things/Vehicles/Quadro/Fagot/Gun</icon>
+        <gridCoordinate>(9,4)</gridCoordinate>
+        <work>500</work>
+        <ingredients><Steel>70</Steel><ComponentIndustrial>4</ComponentIndustrial></ingredients>
+        <disableIfUpgradeNodesEnabled><li>RM_QuadroKord</li><li>RM_QuadroCarlGustaf</li></disableIfUpgradeNodesEnabled>
+        <graphicOverlays>
+          <li>
+            <identifier>QuadroFagotStand</identifier>
+            <graphicData>
+              <texPath>Things/Vehicles/Quadro/Fagot/Stand</texPath>
+              <graphicClass>Vehicles.Graphic_Vehicle</graphicClass><shaderType>CutoutComplexPattern</shaderType>
+              <drawSize>(3,4.5)</drawSize><layer>9</layer>
+            </graphicData>
+          </li>
+        </graphicOverlays>
+        <upgrades>
+          <li Class="Vehicles.VehicleUpgrade" />
+          <li Class="Vehicles.TurretUpgrade">
+            <turrets>
+              <li Class="RoadMovie.Quadro.QuadroWeapon">
+                <key>RM_QuadroMount</key><turretDef>RM_QuadroFagot</turretDef>
+                <drawLayer>16</drawLayer>
+              </li>
+            </turrets>
+          </li>
+        </upgrades>
+      </li>
+    </nodes>
+  </Vehicles.UpgradeTreeDef>
+</Defs>

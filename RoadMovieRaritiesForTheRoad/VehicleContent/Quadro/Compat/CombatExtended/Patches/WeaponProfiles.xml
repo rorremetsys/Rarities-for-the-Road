@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/Vehicles.VehicleTurretDef[@ParentName='RM_MountedKord' and defName]</xpath>
+    <value>
+      <li Class="RoadMovie.Quadro.CE.MountedWeaponProfile">
+        <sourceWeapon>CE_Gun_KordPortable</sourceWeapon>
+        <ammoSet>AmmoSet_50BMG</ammoSet><defaultProjectile>Bullet_50BMG_FMJ</defaultProjectile>
+        <range>0~75</range><capacity>50</capacity>
+        <warmupSeconds>1.4</warmupSeconds><reloadSeconds>7.8</reloadSeconds><cooldownSeconds>0.57</cooldownSeconds>
+        <sound>Shot_CE_BattleRifle</sound><sway>3.19</sway><spread>0.02</spread><recoil>0.030718</recoil>
+        <burst>5</burst><aimedBurst>2</aimedBurst><shotInterval>6</shotInterval>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/Vehicles.VehicleTurretDef[@ParentName='RM_MountedCarlGustaf' and defName]</xpath>
+    <value>
+      <li Class="RoadMovie.Quadro.CE.MountedWeaponProfile">
+        <sourceWeapon>CE_Gun_CarlGustaf</sourceWeapon>
+        <ammoSet>AmmoSet_84x246mmR</ammoSet><defaultProjectile>Bullet_84x246mmR_HEAT</defaultProjectile>
+        <range>8~55</range><capacity>1</capacity>
+        <warmupSeconds>2.05</warmupSeconds><reloadSeconds>5.6</reloadSeconds><cooldownSeconds>1.5</cooldownSeconds>
+        <sound>InfernoCannon_Fire</sound><sway>1.61</sway><spread>0.2</spread><recoil>0</recoil>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/Vehicles.VehicleTurretDef[@ParentName='RM_MountedFagot' and defName]</xpath>
+    <value>
+      <li Class="RoadMovie.Quadro.CE.MountedWeaponProfile">
+        <sourceWeapon>ATGM_Gun_Fagot</sourceWeapon>
+        <sourceItem>ATGM_FagotLauncher</sourceItem>
+        <ammoSet>RM_QuadroAmmoSet9M111</ammoSet><defaultProjectile>RM_Quadro9M111Projectile</defaultProjectile>
+        <range>5~135</range><capacity>1</capacity>
+        <warmupSeconds>1.5</warmupSeconds><reloadSeconds>4.8</reloadSeconds><cooldownSeconds>1.5</cooldownSeconds>
+        <sound>InfernoCannon_Fire</sound><sway>1</sway><spread>0.1</spread><recoil>0</recoil>
+      </li>
+    </value>
+  </Operation>
+</Patch>

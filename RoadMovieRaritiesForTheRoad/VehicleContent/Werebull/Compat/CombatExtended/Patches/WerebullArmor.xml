@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Match RimThunder Core's blunt damage multiplier for its tractor chassis. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/Vehicles.VehicleDef[defName="RM_ChemfuelTruck"]</xpath>
+    <value><damageMultipliers><li><damageDef>Blunt</damageDef><multiplier>0.2</multiplier></li></damageMultipliers></value>
+  </Operation>
+  <!-- CE's Roadkill armor kit supplies the wheel guard ratings.
+       The lighter cab and bumper plates match the Highwayman's engine cover. -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.UpgradeTreeDef[defName="RM_ChemfuelTruck_Upgrades"]/nodes/li[key="RM_ChemfuelArmor"]/upgrades/li/armor/li[contains(key,"Wheel")]/statModifiers</xpath>
+    <value><statModifiers><ArmorRating_Sharp>4</ArmorRating_Sharp><ArmorRating_Blunt>8</ArmorRating_Blunt></statModifiers></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.UpgradeTreeDef[defName="RM_ChemfuelTruck_Upgrades"]/nodes/li[key="RM_ChemfuelArmor" or key="RM_ChemfuelPlow"]/upgrades/li/armor/li[key="LeftSidePanel" or key="RightSidePanel" or key="Hood" or key="FrontBumper"]/statModifiers</xpath>
+    <value><statModifiers><ArmorRating_Sharp>2</ArmorRating_Sharp><ArmorRating_Blunt>4</ArmorRating_Blunt></statModifiers></value>
+  </Operation>
+</Patch>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_PerunInterceptLabel>Воздушный перехват</RM_PerunInterceptLabel>
+  <RM_PerunInterceptTooltip>Со стрелком на борту установка перехватывает вражеские ракеты, мины, капсулы и самолёты в радиусе {2} клеток. Шанс попадания за выстрел — {3}%. Боезапас — {0}/{1}.</RM_PerunInterceptTooltip>
+  <RM_PerunInterceptReload>Зарядить ({0}/{1})</RM_PerunInterceptReload>
+  <RM_PerunInterceptReloadTooltip>Зарядить блоки из груза машины. При включённых боеприпасах CE нужны 20-мм ракеты Fliegerfaust, в остальных случаях — фугасные снаряды.</RM_PerunInterceptReloadTooltip>
+  <RM_PerunInterceptReloadUnavailable>Для зарядки нужен стрелок, подходящий боезапас и готовая установка.</RM_PerunInterceptReloadUnavailable>
+  <RM_PerunNeedsMainMount>Для работы установите башню с РЛС или башню Теслы.</RM_PerunNeedsMainMount>
+  <RM_PerunNeedsCollector>Нет сферы Теслы</RM_PerunNeedsCollector>
+  <RM_PerunQuadReload>Зарядить автопушку из груза машины. При включённых боеприпасах CE нужны снаряды 20×102 мм НАТО или их универсальный аналог, в остальных случаях — сталь.</RM_PerunQuadReload>
+  <RM_AxeAirDefense>ПВО «Секиры Перуна»</RM_AxeAirDefense>
+  <RM_AxeAirDefenseTip>Поднять «Секиру Перуна» на 50° за полсекунды. Со стрелком на борту башня делает полный оборот за 9,6 секунды в ожидании цели. Она сопровождает вражеские ракеты, мины, десантные капсулы и самолёты с дистанции {5} клеток и открывает огонь в радиусе {2} клеток. Шанс перехвата за выстрел — {3}%. В очереди до {4} выстрелов. После полной очереди пауза полсекунды. Боезапас — {0}/{1}. При смене режима огонь по наземной цели прекращается. Выключите ПВО, чтобы опустить пушку и снова выбирать цели на земле.</RM_AxeAirDefenseTip>
+  <RM_AxeReload>Зарядить «Секиру Перуна» подходящими боеприпасами из груза машины.</RM_AxeReload>
+</LanguageData>

@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <Vehicles.VehicleDef ParentName="BaseVehiclePawn">
+    <defName>RM_WerebullSemiTrailer</defName>
+    <label>Werebull box semitrailer</label>
+    <description>A three-axle box semitrailer for the Werebull. Detach it to install a refrigeration unit. The trailer and its cargo can be transferred to another Werebull.</description>
+    <thingClass>Motorization.VehiclePawn_Trailer</thingClass>
+    <buildDef>RM_WerebullSemiTrailer_Blueprint</buildDef>
+    <enabled>Player</enabled>
+    <vehicleCategory>Transport</vehicleCategory>
+    <size>(3,10)</size><fillPercent>1</fillPercent>
+    <vehicleStats><Mass>500</Mass><MoveSpeed>0.5</MoveSpeed><CargoCapacity>3000</CargoCapacity><RepairRate>1</RepairRate></vehicleStats>
+    <statBases><MarketValue>2250</MarketValue><Flammability>0.2</Flammability><MaxHitPoints>450</MaxHitPoints></statBases>
+    <properties><diagonalRotation>true</diagonalRotation></properties>
+    <components>
+      <li><key>Body</key><label>cargo box</label><health>260</health><depth>External</depth><hitbox><side>Body</side><fallthrough>true</fallthrough></hitbox></li>
+      <li><key>WheelsLeft</key><label>left wheels</label><health>100</health><depth>External</depth><hitbox><side>Left</side></hitbox></li>
+      <li><key>WheelsRight</key><label>right wheels</label><health>100</health><depth>External</depth><hitbox><side>Right</side></hitbox></li>
+      <li><key>Kingpin</key><label>kingpin</label><health>110</health><depth>External</depth><hitbox><side>Front</side></hitbox></li>
+    </components>
+    <graphicData>
+      <texPath>Things/Vehicles/ChemfuelTruck/Regular/SemiTrailer</texPath>
+      <graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+      <shaderType>CutoutComplexPattern</shaderType>
+      <drawSize>(7,14)</drawSize>
+      <color>(235,235,230)</color>
+    </graphicData>
+    <comps>
+      <li Class="Motorization.CompProperties_TrailerMount">
+        <supportedType><li>RM_ChemfuelFifthWheel</li></supportedType>
+        <flipWhenTrailer>false</flipWhenTrailer>
+        <pivotNorth>(0,0,3.341168)</pivotNorth>
+        <pivotEast>(4.654182,0,-0.377662)</pivotEast>
+        <pivotSouth>(0,0,-4.196276)</pivotSouth>
+        <pivotWest>(-4.654182,0,-0.377662)</pivotWest>
+        <pivotNorthEast>(2.362563,0,2.362563)</pivotNorthEast>
+        <pivotSouthEast>(2.967215,0,-2.967215)</pivotSouthEast>
+        <pivotSouthWest>(-2.967215,0,-2.967215)</pivotSouthWest>
+        <pivotNorthWest>(-2.362563,0,2.362563)</pivotNorthWest>
+      </li>
+      <li Class="Vehicles.CompProperties_UpgradeTree">
+        <def>RM_WerebullSemiTrailer_Upgrades</def>
+        <compClass>RoadMovie.VehicleRefits.RefitUpgradeTree</compClass>
+      </li>
+      <li><compClass>RoadMovie.TrailerRefrigerator</compClass></li>
+    </comps>
+    <modExtensions>
+      <li Class="RoadMovie.BuggyTrailers.DiagonalHitch">
+        <drawPivotNorthEast>(3.291003,0,2.345218)</drawPivotNorthEast>
+        <drawPivotSouthEast>(3.291002,0,-3.148019)</drawPivotSouthEast>
+        <drawPivotSouthWest>(-3.291002,0,-3.148019)</drawPivotSouthWest>
+        <drawPivotNorthWest>(-3.291003,0,2.345218)</drawPivotNorthWest>
+      </li>
+    </modExtensions>
+  </Vehicles.VehicleDef>
+  <Vehicles.VehicleBuildDef ParentName="RM_BuggyTrailerBlueprint">
+    <defName>RM_WerebullSemiTrailer_Blueprint</defName>
+    <researchPrerequisites>
+      <li>EnginePlus</li>
+      <li>Fabrication</li>
+    </researchPrerequisites>
+    <label>Werebull box semitrailer</label>
+    <description>Build an enclosed semitrailer for up to 3,000 kg of cargo. Refrigeration is a separate upgrade that draws fuel from the tractor.</description>
+    <thingToSpawn>RM_WerebullSemiTrailer</thingToSpawn>
+    <size>(3,10)</size>
+    <statBases><WorkToBuild>18000</WorkToBuild></statBases>
+    <graphicData>
+      <texPath>Things/Vehicles/ChemfuelTruck/Regular/SemiTrailer</texPath>
+      <graphicClass>Graphic_Multi</graphicClass><drawSize>(7,14)</drawSize>
+    </graphicData>
+    <costList Inherit="False">
+      <ComponentWheelTire>12</ComponentWheelTire>
+      <Steel>440</Steel>
+      <ComponentIndustrial>13</ComponentIndustrial>
+      <Silver>3</Silver>
+    </costList>
+  </Vehicles.VehicleBuildDef>
+  <Vehicles.UpgradeTreeDef>
+    <defName>RM_WerebullSemiTrailer_Upgrades</defName>
+    <nodes>
+      <li>
+        <key>RM_WerebullRefrigerator</key>
+        <researchPrerequisites><li>AirConditioning</li></researchPrerequisites>
+        <label>cargo refrigeration</label>
+        <description>Install a refrigeration unit and snowflake markings. Switch it on at the Werebull to stop spoilage in this trailer. It uses 12 chemfuel per day from the tractor, even when parked. It stops when unhitched or out of fuel.</description>
+        <icon>UI/Werebull/RefrigerationUpgrade</icon>
+        <gridCoordinate>(6,6)</gridCoordinate>
+        <work>600</work>
+        <ingredients><Steel>90</Steel><ComponentIndustrial>6</ComponentIndustrial></ingredients>
+        <upgrades />
+        <graphicOverlays>
+          <li>
+            <identifier>RM_WerebullRefrigerator</identifier>
+            <graphicData>
+              <texPath>Things/Vehicles/ChemfuelTruck/Regular/Refrigerator</texPath>
+              <graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+              <shaderType>CutoutComplexPattern</shaderType>
+              <drawSize>(7,14)</drawSize><layer>2</layer>
+            </graphicData>
+          </li>
+        </graphicOverlays>
+      </li>
+    </nodes>
+  </Vehicles.UpgradeTreeDef>
+</Defs>

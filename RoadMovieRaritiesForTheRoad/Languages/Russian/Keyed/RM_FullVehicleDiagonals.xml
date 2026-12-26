@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_FullVehicleDiagonals>Полноценные диагональные спрайты транспорта</RM_FullVehicleDiagonals>
+  <RM_FullVehicleDiagonalsDesc>Транспорт Road Movie использует отдельные виды в три четверти. Снимите галочку, чтобы на диагоналях поворачивались северный и южный спрайты. Выбор применяется сразу.</RM_FullVehicleDiagonalsDesc>
+</LanguageData>

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <RoadMovie.BuggyTrailers.PoliceLiveryPattern>
+    <defName>RM_AshigaruStripes</defName>
+    <label>police stripes</label>
+    <path>Graphics/Patterns/Default/Default</path>
+    <properties>
+      <equalize>false</equalize>
+    </properties>
+    <exclusiveFor>
+      <li>RM_AshigaruPolice</li>
+    </exclusiveFor>
+  </RoadMovie.BuggyTrailers.PoliceLiveryPattern>
+</Defs>

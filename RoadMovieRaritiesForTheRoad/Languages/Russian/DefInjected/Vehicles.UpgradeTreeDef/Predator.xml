@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_PredatorRoofUpgrades.nodes.1.label>Выдвижная пусковая установка M577</RM_PredatorRoofUpgrades.nodes.1.label>
+  <RM_PredatorRoofUpgrades.nodes.1.description>Установить выдвижную пусковую установку M577 с одной пусковой трубой. Роботизированный механизм заряжания позволяет автоматически загружать в установку широкий арсенал различных типов высокоточных ракет. Занимает достаточно много места внутри машины и снижает грузоподъёмность до 480 кг и вместительность десантного отсека до 10 мест.</RM_PredatorRoofUpgrades.nodes.1.description>
+  <RM_PredatorRoofUpgrades.nodes.2.label>Спаренный носовой пулемёт</RM_PredatorRoofUpgrades.nodes.2.label>
+  <RM_PredatorRoofUpgrades.nodes.2.description>Установить башню с крупнокалиберным спаренным пулемётом. Им управляет носовой стрелок.</RM_PredatorRoofUpgrades.nodes.2.description>
+  <RM_PredatorRoofUpgrades.nodes.3.label>Кормовая башня со спаренной 30-мм автопушкой</RM_PredatorRoofUpgrades.nodes.3.label>
+  <RM_PredatorRoofUpgrades.nodes.3.description>Установить большую кормовую башню со спаренной 30-мм автопушкой на направляющие в задней части машины. Способна вести длительный и непрерывный огонь и без отмены приказа стреляет, пока цель не будет уничтожена. Автопушкой управляет кормовой стрелок.</RM_PredatorRoofUpgrades.nodes.3.description>
+  <RM_PredatorRoofUpgrades.nodes.5.label>Расширенные магазины</RM_PredatorRoofUpgrades.nodes.5.label>
+  <RM_PredatorRoofUpgrades.nodes.5.description>Расширенные магазины, увеличивающие боезапас спаренной 30-мм автопушки со 100 до 200 снарядов (с 400 до 800 в Combat Extended). При снятии улучшения лишние снаряды возвращаются в груз.</RM_PredatorRoofUpgrades.nodes.5.description>
+  <RM_PredatorRoofUpgrades.nodes.0.label>Улучшенный блок батарей</RM_PredatorRoofUpgrades.nodes.0.label>
+  <RM_PredatorRoofUpgrades.nodes.0.description>Замена твёрдотельных аккумуляторов на плазменные. Удваивает ёмкость батареи машины. Взрывоопасны.</RM_PredatorRoofUpgrades.nodes.0.description>
+  <RM_PredatorRoofUpgrades.nodes.4.label>Башня с Плазменным Копьём</RM_PredatorRoofUpgrades.nodes.4.label>
+  <RM_PredatorRoofUpgrades.nodes.4.description>Установить тяжёлое Плазменное Копьё на направляющие в задней части машины, наносящее тяжёлый термический урон, способный испарять врагов. Плазменное Копьё берёт энергию на выстрел из батареи машины. Механизм блокировки не позволяет полностью истратить заряд батареи при стрельбе, сохраняя 20% ёмкости на движение и работу, однако за ним всё равно нужно следить. Плазменным Копьём управляет кормовой стрелок.</RM_PredatorRoofUpgrades.nodes.4.description>
+</LanguageData>

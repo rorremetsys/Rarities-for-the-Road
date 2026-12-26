@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RoadMovie.RepairPartRuleDef MayRequire="korvet.roadmovie">
+    <defName>RM_Part_CompositeArmorPlate</defName>
+    <priority>110</priority>
+    <tag>RM_CompositeArmorPlate</tag>
+    <material>RM_CompositeArmorPlate</material>
+  </RoadMovie.RepairPartRuleDef>
+  <RoadMovie.RepairPartRuleDef MayRequire="korvet.roadmovie,oskarpotocki.vanillavehiclesexpanded">
+    <defName>RM_Part_TractionBattery</defName>
+    <priority>110</priority>
+    <tag>RM_TractionBattery</tag>
+    <material>VVE_CarBattery</material>
+  </RoadMovie.RepairPartRuleDef>
+  <RoadMovie.RepairPartRuleDef MayRequire="korvet.roadmovie,oskarpotocki.vanillavehiclesexpanded">
+    <defName>RM_Part_Inverter</defName>
+    <priority>110</priority>
+    <tag>RM_Inverter</tag>
+    <material>VVE_CarWiring</material>
+  </RoadMovie.RepairPartRuleDef>
+  <RoadMovie.RepairPartRuleDef MayRequire="korvet.roadmovie">
+    <defName>RM_Part_PLCServoDrive</defName>
+    <priority>110</priority>
+    <tag>RM_PLCServoDrive</tag>
+    <material>RM_PLCServoDrive</material>
+  </RoadMovie.RepairPartRuleDef>
+  <RoadMovie.RepairPartRuleDef MayRequire="korvet.roadmovie">
+    <defName>RM_Part_MotorWheel</defName>
+    <priority>110</priority>
+    <tag>RM_MotorWheel</tag>
+    <wheelTreadTag>Wheel</wheelTreadTag>
+    <material>RM_MotorWheel</material>
+  </RoadMovie.RepairPartRuleDef>
+  <RoadMovie.RepairPartRuleDef MayRequire="korvet.roadmovie">
+    <defName>RM_Part_ElectricMotor</defName>
+    <priority>110</priority>
+    <tag>RM_ElectricMotor</tag>
+    <material>RM_ElectricMotor</material>
+  </RoadMovie.RepairPartRuleDef>
+</Defs>

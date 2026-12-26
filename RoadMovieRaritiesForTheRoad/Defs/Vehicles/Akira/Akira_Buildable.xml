@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <Vehicles.VehicleBuildDef ParentName="VehicleBaseBuildable">
+    <defName>RM_Akira_Blueprint</defName>
+    <researchPrerequisites>
+      <li>EngineAdvanced</li>
+      <li>AdvancedFabrication</li>
+      <li MayRequire="OskarPotocki.VanillaVehiclesExpanded">VVE_ComplexVehicles</li>
+    </researchPrerequisites>
+    <label>Akira</label>
+    <description>A rare, powerful superbike with a reinforced frame, popular with glitterworld racers. It accelerates as fast as a sports car and beats it for top speed, but burns through fuel on long rides. Carries one rider and a little cargo.</description>
+    <designationCategory>VF_Vehicles</designationCategory>
+    <graphicData>
+      <texPath>Things/Vehicles/Akira/Akira_Build</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(3.4,3.4)</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>150</MaxHitPoints>
+      <WorkToBuild>3500</WorkToBuild>
+      <Flammability>0.05</Flammability>
+    </statBases>
+    <size>(1,2)</size>
+    <costList>
+      <EngineLight>1</EngineLight>
+      <ComponentWheelTire>2</ComponentWheelTire>
+      <ComponentFuelTank>1</ComponentFuelTank>
+      <Steel>210</Steel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+      <Silver>2</Silver>
+      <Gold>30</Gold>
+    </costList>
+    <soundImpactDefault>BulletImpact_Metal</soundImpactDefault>
+    <thingToSpawn>RM_Akira</thingToSpawn>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+    <techLevel>Spacer</techLevel>
+  </Vehicles.VehicleBuildDef>
+</Defs>

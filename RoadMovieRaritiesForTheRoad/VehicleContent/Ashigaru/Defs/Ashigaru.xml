@@ -1,0 +1,690 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <Vehicles.VehicleDef Name="RM_AshigaruBase" ParentName="BaseVehiclePawn" Abstract="True">
+    <thingClass>RoadMovie.BuggyTrailers.AshigaruPickup</thingClass>
+    <enabled>Everyone</enabled>
+    <size>(2,5)</size>
+    <vehicleCategory>Transport</vehicleCategory>
+    <vehicleType>Land</vehicleType>
+    <techLevel>Industrial</techLevel>
+    <fillPercent>0.8</fillPercent>
+    <vehicleStats>
+      <Mass>210</Mass>
+      <MoveSpeed>12.0</MoveSpeed>
+      <CargoCapacity>300</CargoCapacity>
+      <RepairRate>0.4</RepairRate>
+      <AccelerationRate>0.08</AccelerationRate>
+    </vehicleStats>
+    <statBases>
+      <MarketValue>2900</MarketValue>
+      <Flammability>0.5</Flammability>
+      <MaxHitPoints>500</MaxHitPoints>
+      <ArmorRating_Blunt>0.24</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.48</ArmorRating_Sharp>
+    </statBases>
+    <components>
+      <li>
+        <key>Frame</key>
+        <label>pickup frame</label>
+        <health>220</health>
+        <depth>External</depth>
+        <hitbox>
+          <fallthrough>true</fallthrough>
+        </hitbox>
+      </li>
+      <li>
+        <key>Engine</key>
+        <label>engine</label>
+        <health>95</health>
+        <depth>External</depth>
+        <hitbox>
+          <side>Front</side>
+        </hitbox>
+        <categories>
+          <li>MoveSpeed</li>
+        </categories>
+      </li>
+      <li>
+        <key>FrontLeftWheel</key><label>left front wheel</label><health>28</health><depth>External</depth>
+        <tags><li>Wheel</li></tags><categories><li>MoveSpeed</li></categories>
+        <hitbox><fallthrough>false</fallthrough><cells><li>(0,1)</li></cells></hitbox>
+      </li>
+      <li>
+        <key>FrontRightWheel</key><label>right front wheel</label><health>28</health><depth>External</depth>
+        <tags><li>Wheel</li></tags><categories><li>MoveSpeed</li></categories>
+        <hitbox><fallthrough>false</fallthrough><cells><li>(1,1)</li></cells></hitbox>
+      </li>
+      <li>
+        <key>BackLeftWheel</key><label>left rear wheel</label><health>28</health><depth>External</depth>
+        <tags><li>Wheel</li></tags><categories><li>MoveSpeed</li></categories>
+        <hitbox><fallthrough>false</fallthrough><cells><li>(0,-1)</li></cells></hitbox>
+      </li>
+      <li>
+        <key>BackRightWheel</key><label>right rear wheel</label><health>28</health><depth>External</depth>
+        <tags><li>Wheel</li></tags><categories><li>MoveSpeed</li></categories>
+        <hitbox><fallthrough>false</fallthrough><cells><li>(1,-1)</li></cells></hitbox>
+      </li>
+      <li>
+        <key>FrontLeftSuspension</key><label>left front suspension</label><health>16</health><depth>Internal</depth>
+        <categories><li>MoveSpeed</li></categories>
+        <hitbox><cells><li>(0,1)</li></cells></hitbox>
+      </li>
+      <li>
+        <key>FrontRightSuspension</key><label>right front suspension</label><health>16</health><depth>Internal</depth>
+        <categories><li>MoveSpeed</li></categories>
+        <hitbox><cells><li>(1,1)</li></cells></hitbox>
+      </li>
+      <li>
+        <key>BackLeftSuspension</key><label>left rear suspension</label><health>16</health><depth>Internal</depth>
+        <categories><li>MoveSpeed</li></categories>
+        <hitbox><cells><li>(0,-1)</li></cells></hitbox>
+      </li>
+      <li>
+        <key>BackRightSuspension</key><label>right rear suspension</label><health>16</health><depth>Internal</depth>
+        <categories><li>MoveSpeed</li></categories>
+        <hitbox><cells><li>(1,-1)</li></cells></hitbox>
+      </li>
+    </components>
+    <properties>
+      <diagonalRotation>true</diagonalRotation>
+      <worldSpeedMultiplier>1</worldSpeedMultiplier>
+      <roles Inherit="False">
+        <li>
+          <key>driver</key>
+          <label>driver</label>
+          <slots>1</slots>
+          <slotsToOperate>1</slotsToOperate>
+          <handlingTypes>Movement</handlingTypes>
+          <hitbox>
+            <cells>
+              <li>(0,1)</li>
+            </cells>
+          </hitbox>
+        </li>
+        <li>
+          <key>passenger</key>
+          <label>cab passenger</label>
+          <slots>3</slots>
+          <slotsToOperate>0</slotsToOperate>
+          <handlingTypes>None</handlingTypes>
+          <hitbox>
+            <cells>
+              <li>(1,1)</li>
+              <li>(0,0)</li>
+              <li>(1,0)</li>
+            </cells>
+          </hitbox>
+        </li>
+        <li>
+          <key>RM_CageFront</key>
+          <label>front of pickup bed</label>
+          <slots>2</slots>
+          <slotsToOperate>0</slotsToOperate>
+          <handlingTypes>None</handlingTypes>
+          <pawnRenderer>
+            <showBody>true</showBody>
+            <layer>8</layer>
+            <drawOffsetEast>(-1.326748,0,0.189046)</drawOffsetEast>
+            <drawOffsetWest>(1.326748,0,0.189046)</drawOffsetWest>
+            <drawOffsetNorth>(0.000000,0,-0.860312)</drawOffsetNorth>
+            <drawOffsetSouth>(0.000000,0,1.288355)</drawOffsetSouth>
+            <drawOffsetNorthEast>(-0.938152,0.000000,-0.582038)</drawOffsetNorthEast>
+            <drawOffsetSouthEast>(-0.938152,0.000000,0.983896)</drawOffsetSouthEast>
+            <drawOffsetSouthWest>(0.938152,0.000000,0.983896)</drawOffsetSouthWest>
+            <drawOffsetNorthWest>(0.938152,0.000000,-0.582038)</drawOffsetNorthWest>
+          </pawnRenderer>
+        </li>
+        <li>
+          <key>RM_CageRear</key>
+          <label>rear of pickup bed</label>
+          <slots>2</slots>
+          <slotsToOperate>0</slotsToOperate>
+          <handlingTypes>None</handlingTypes>
+          <pawnRenderer>
+            <showBody>true</showBody>
+            <layer>8</layer>
+            <drawOffsetEast>(-2.028875,0,0.189046)</drawOffsetEast>
+            <drawOffsetWest>(2.028875,0,0.189046)</drawOffsetWest>
+            <drawOffsetNorth>(0.000000,0,-1.428860)</drawOffsetNorth>
+            <drawOffsetSouth>(0.000000,0,1.856903)</drawOffsetSouth>
+            <drawOffsetNorthEast>(-1.434631,0.000000,-0.996391)</drawOffsetNorthEast>
+            <drawOffsetSouthEast>(-1.434632,0.000000,1.398250)</drawOffsetSouthEast>
+            <drawOffsetSouthWest>(1.434632,0.000000,1.398250)</drawOffsetSouthWest>
+            <drawOffsetNorthWest>(1.434631,0.000000,-0.996391)</drawOffsetNorthWest>
+          </pawnRenderer>
+        </li>
+      </roles>
+    </properties>
+    <comps>
+      <li Class="Vehicles.CompProperties_FueledTravel">
+        <fuelType>Chemfuel</fuelType>
+        <fuelConsumptionRate>21.5</fuelConsumptionRate>
+        <fuelCapacity>80</fuelCapacity>
+      </li>
+      <li Class="Vehicles.CompProperties_VehicleTurrets">
+        <turrets />
+      </li>
+      <li Class="RoadMovie.Ashigaru.WheelMovementProperties"/>
+      <li Class="RoadMovie.Ashigaru.AshigaruHitchProperties">
+        <supportedType>
+          <li>RM_BuggyDrawbar</li>
+          <li>lowTrailerMount</li>
+        </supportedType>
+        <flipWhenTrailer>false</flipWhenTrailer>
+        <pivotEast>(-2.539514,-0.25,-0.132333)</pivotEast>
+        <pivotWest>(2.539514,-0.25,-0.132333)</pivotWest>
+        <pivotNorth>(0.000000,-0.25,-2.206186)</pivotNorth>
+        <pivotSouth>(0.000000,-0.25,1.906556)</pivotSouth>
+        <pivotNorthEast>(-1.560009,-0.25,-1.560009)</pivotNorthEast>
+        <pivotNorthWest>(1.560009,-0.25,-1.560009)</pivotNorthWest>
+        <pivotSouthEast>(-1.348139,-0.25,1.348139)</pivotSouthEast>
+        <pivotSouthWest>(1.348139,-0.25,1.348139)</pivotSouthWest>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="RoadMovie.TrafficTrailer" MayRequire="korvet.roadmovie">
+        <trailer>RM_BuggyTrailerEmpty</trailer>
+        <chance>0.25</chance>
+        <randomBody>true</randomBody>
+      </li>
+      <li Class="RoadMovie.Quadro.MountedWeaponStation"><gunnerKey>RM_AshigaruGunner</gunnerKey><mountKey>RM_AshigaruMount</mountKey></li>
+      <li Class="RoadMovie.BuggyTrailers.DiagonalHitch">
+        <drawPivotNorthEast>(-1.795707,-0.250000,-1.639319)</drawPivotNorthEast>
+        <drawPivotSouthEast>(-1.795707,-0.250000,1.358019)</drawPivotSouthEast>
+        <drawPivotSouthWest>(1.795707,-0.250000,1.358019)</drawPivotSouthWest>
+        <drawPivotNorthWest>(1.795707,-0.250000,-1.639319)</drawPivotNorthWest>
+      </li>
+    </modExtensions>
+  </Vehicles.VehicleDef>
+  <Vehicles.VehicleDef ParentName="RM_AshigaruBase" Name="RM_AshigaruStockWheelProfile">
+    <defName>RM_Ashigaru</defName>
+    <label>Ashigaru pickup</label>
+    <description>A powerful pickup favored by road warriors and farmers alike. The bed can take a weapon such as a heavy machine gun. Unarmed, it seats four in the bed and another four in the cab, including the driver. Handy for taking pigs to the fair, too. It even has a hitch for a light trailer. More pigs!</description>
+    <buildDef>RM_Ashigaru_Blueprint</buildDef>
+    <graphicData>
+      <texPath>Things/Vehicles/Ashigaru/Civil</texPath>
+      <graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+      <shaderType>CutoutComplexPattern</shaderType>
+      <drawSize>(3.25,6)</drawSize>
+      <color>(255,255,255)</color>
+    </graphicData>
+    <drawProperties>
+      <graphicOverlays>
+        <li>
+          <identifier>PickupNearWall</identifier>
+          <renderUI>false</renderUI>
+          <graphicData>
+            <texPath>Things/Vehicles/Ashigaru/CivilWall</texPath>
+            <graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+            <shaderType>CutoutComplexPattern</shaderType>
+            <drawSize>(3.25,6)</drawSize>
+            <color>(255,255,255)</color>
+            <layer>22</layer>
+          </graphicData>
+        </li>
+      </graphicOverlays>
+    </drawProperties>
+    <comps>
+      <li Class="RoadMovie.Lighting.CompProperties_VehicleRoadLights">
+        <bodies>
+          <li>
+            <bodyPath>Things/Vehicles/Ashigaru/Civil</bodyPath>
+            <optics>RM_AshigaruHeadlamps</optics>
+            <lightFolder>Things/Vehicles/Ashigaru/Lights/Civil</lightFolder>
+            <lensLayer>23</lensLayer>
+          </li>
+          <li>
+            <bodyPath>Things/Vehicles/Ashigaru/MonsterCivil</bodyPath>
+            <optics>RM_AshigaruMonsterHeadlamps</optics>
+            <lightFolder>Things/Vehicles/Ashigaru/Lights/MonsterCivil</lightFolder>
+            <lensLayer>23</lensLayer>
+          </li>
+        </bodies>
+      </li>
+      <li Class="Vehicles.CompProperties_UpgradeTree">
+        <def>RM_AshigaruUpgrades</def>
+      </li>
+    </comps>
+  </Vehicles.VehicleDef>
+  <Vehicles.VehicleBuildDef ParentName="VehicleBaseBuildable">
+    <defName>RM_Ashigaru_Blueprint</defName>
+    <researchPrerequisites>
+      <li>EnginePlus</li>
+      <li MayRequire="OskarPotocki.VanillaVehiclesExpanded">VVE_BasicVehicles</li>
+    </researchPrerequisites>
+    <label>Ashigaru pickup</label>
+    <description>A powerful pickup favored by road warriors and farmers alike. The bed can take a weapon such as a heavy machine gun. Unarmed, it seats four in the bed and another four in the cab, including the driver. Handy for taking pigs to the fair, too. It even has a hitch for a light trailer. More pigs!</description>
+    <thingToSpawn>RM_Ashigaru</thingToSpawn>
+    <size>(2,5)</size>
+    <graphicData>
+      <texPath>Things/Vehicles/Ashigaru/Civil</texPath>
+      <drawSize>(3.25,6)</drawSize>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <designationCategory>VF_Vehicles</designationCategory>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+    <statBases>
+      <MaxHitPoints>500</MaxHitPoints>
+      <WorkToBuild>7500</WorkToBuild>
+    </statBases>
+    <costList>
+      <EngineMedium>1</EngineMedium>
+      <ComponentWheelTire>4</ComponentWheelTire>
+      <ComponentFuelTank>1</ComponentFuelTank>
+      <ComponentTransmission>1</ComponentTransmission>
+      <Steel>415</Steel>
+      <ComponentIndustrial>18</ComponentIndustrial>
+      <Silver>4</Silver>
+    </costList>
+  </Vehicles.VehicleBuildDef>
+  <Vehicles.VehicleDef ParentName="RM_AshigaruBase">
+    <defName>RM_AshigaruPolice</defName>
+    <label>police Ashigaru pickup</label>
+    <description>A powerful pickup favored by road warriors and farmers alike. The bed can take a weapon such as a heavy machine gun. Unarmed, it seats four in the bed and another four in the cab, including the driver. Handy for taking pigs to the fair, too. It even has a hitch for a light trailer. This one has a police paint job.</description>
+    <buildDef>RM_AshigaruPolice_Blueprint</buildDef>
+    <graphicData>
+      <texPath>Things/Vehicles/Ashigaru/Police</texPath>
+      <graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+      <shaderType>CutoutComplexRGB</shaderType>
+      <drawSize>(3.25,6)</drawSize>
+      <color>(255,255,255)</color>
+      <colorTwo>(245,122,30)</colorTwo>
+      <pattern>RM_AshigaruStripes</pattern>
+    </graphicData>
+    <drawProperties>
+      <graphicOverlays>
+        <li>
+          <identifier>PickupNearWall</identifier>
+          <renderUI>false</renderUI>
+          <graphicData>
+            <texPath>Things/Vehicles/Ashigaru/PoliceWall</texPath>
+            <graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+            <shaderType>CutoutComplexRGB</shaderType>
+            <drawSize>(3.25,6)</drawSize>
+            <color>(255,255,255)</color>
+            <layer>22</layer>
+            <colorTwo>(245,122,30)</colorTwo>
+            <pattern>RM_AshigaruStripes</pattern>
+          </graphicData>
+        </li>
+      </graphicOverlays>
+    </drawProperties>
+    <comps>
+      <li Class="RoadMovie.Lighting.CompProperties_VehicleRoadLights">
+        <bodies>
+          <li>
+            <bodyPath>Things/Vehicles/Ashigaru/Police</bodyPath>
+            <optics>RM_AshigaruPoliceHeadlamps</optics>
+            <lightFolder>Things/Vehicles/Ashigaru/Lights/Police</lightFolder>
+            <lensLayer>23</lensLayer>
+          </li>
+          <li>
+            <bodyPath>Things/Vehicles/Ashigaru/MonsterPolice</bodyPath>
+            <optics>RM_AshigaruMonsterPoliceHeadlamps</optics>
+            <lightFolder>Things/Vehicles/Ashigaru/Lights/MonsterPolice</lightFolder>
+            <lensLayer>23</lensLayer>
+          </li>
+        </bodies>
+      </li>
+      <li Class="Vehicles.CompProperties_UpgradeTree">
+        <def>RM_AshigaruPoliceUpgrades</def>
+      </li>
+      <li Class="RoadMovie.BuggyTrailers.CompProperties_VehicleBeacon">
+        <upgradeKey>RM_AshigaruLightbar</upgradeKey>
+        <overlayIdentifier>RM_AshigaruLightbar</overlayIdentifier>
+        <flashTexPath>Things/Vehicles/Ashigaru/Flash</flashTexPath>
+        <iconPath>UI/Stallion/LightbarOff</iconPath>
+        <activeIconPath>UI/Stallion/LightbarOn</activeIconPath>
+      </li>
+    </comps>
+  </Vehicles.VehicleDef>
+  <Vehicles.VehicleBuildDef ParentName="VehicleBaseBuildable">
+    <defName>RM_AshigaruPolice_Blueprint</defName>
+    <researchPrerequisites>
+      <li>EnginePlus</li>
+      <li MayRequire="OskarPotocki.VanillaVehiclesExpanded">VVE_BasicVehicles</li>
+    </researchPrerequisites>
+    <label>police Ashigaru pickup</label>
+    <description>A powerful pickup favored by road warriors and farmers alike. The bed can take a weapon such as a heavy machine gun. Unarmed, it seats four in the bed and another four in the cab, including the driver. Handy for taking pigs to the fair, too. It even has a hitch for a light trailer. This one has a police paint job.</description>
+    <thingToSpawn>RM_AshigaruPolice</thingToSpawn>
+    <size>(2,5)</size>
+    <graphicData>
+      <texPath>Things/Vehicles/Ashigaru/Police</texPath>
+      <drawSize>(3.25,6)</drawSize>
+      <graphicClass>Graphic_Multi</graphicClass>
+    </graphicData>
+    <designationCategory>VF_Vehicles</designationCategory>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+    <statBases>
+      <MaxHitPoints>500</MaxHitPoints>
+      <WorkToBuild>7500</WorkToBuild>
+    </statBases>
+    <costList>
+      <EngineMedium>1</EngineMedium>
+      <ComponentWheelTire>4</ComponentWheelTire>
+      <ComponentFuelTank>1</ComponentFuelTank>
+      <ComponentTransmission>1</ComponentTransmission>
+      <Steel>415</Steel>
+      <ComponentIndustrial>18</ComponentIndustrial>
+      <Silver>4</Silver>
+    </costList>
+  </Vehicles.VehicleBuildDef>
+  <Vehicles.VehicleTurretDef ParentName="RM_MountedKord">
+    <defName>RM_AshigaruMG</defName>
+    <label>Kord</label>
+    <description>A heavy machine gun. It can fire on the move at reduced accuracy. Covers a 120° arc in front of the vehicle.</description>
+    <graphicData>
+      <texPath>Things/Vehicles/Ashigaru/Gun</texPath>
+      <graphicClass>Vehicles.Graphic_Turret</graphicClass>
+      <shaderType>CutoutComplexPattern</shaderType>
+      <drawSize>(3,3)</drawSize>
+      <color>(255,255,255)</color>
+      <layer>1</layer>
+    </graphicData>
+    <graphics>
+      <li>
+        <graphicData>
+          <texPath>Things/Vehicles/Ashigaru/GunFront</texPath>
+          <graphicClass>Vehicles.Graphic_Turret</graphicClass>
+          <shaderType>CutoutComplexPattern</shaderType>
+          <drawSize>(3,3)</drawSize>
+          <color>(255,255,255)</color>
+          <!-- Above the bed rim, within the close camera's near plane. -->
+          <layer>13</layer>
+        </graphicData>
+        <recoil>
+          <distanceTotal>0.15</distanceTotal>
+          <distancePerTick>0.05</distancePerTick>
+          <speedMultiplierPostRecoil>0.1</speedMultiplierPostRecoil>
+        </recoil>
+      </li>
+    </graphics>
+    <projectileOffset>1.16</projectileOffset>
+    <projectileShifting Inherit="False">
+      <li>0</li>
+    </projectileShifting>
+  </Vehicles.VehicleTurretDef>
+  <Vehicles.VehicleTurretDef ParentName="RM_MountedCarlGustaf">
+    <defName>RM_AshigaruCarlGustaf</defName>
+    <label>Carl Gustaf</label>
+    <description>A recoilless rifle. The vehicle must stop to fire. Covers a 120° arc in front of the vehicle.</description>
+    <graphicData>
+      <texPath>Things/Vehicles/Ashigaru/CarlGustaf/Gun</texPath>
+      <graphicClass>Vehicles.Graphic_Turret</graphicClass>
+      <shaderType>CutoutComplexPattern</shaderType>
+      <drawSize>(4,4)</drawSize>
+      <color>(255,255,255)</color>
+      <layer>1</layer>
+    </graphicData>
+    <graphics>
+      <li>
+        <graphicData>
+          <texPath>Things/Vehicles/Ashigaru/CarlGustaf/GunFront</texPath>
+          <graphicClass>Vehicles.Graphic_Turret</graphicClass>
+          <shaderType>CutoutComplexPattern</shaderType>
+          <drawSize>(4,4)</drawSize>
+          <color>(255,255,255)</color>
+          <!-- Above the bed rim, within the close camera's near plane. -->
+          <layer>13</layer>
+        </graphicData>
+        <recoil>
+          <distanceTotal>0.15</distanceTotal>
+          <distancePerTick>0.05</distancePerTick>
+          <speedMultiplierPostRecoil>0.1</speedMultiplierPostRecoil>
+        </recoil>
+      </li>
+    </graphics>
+    <projectileOffset>1.16</projectileOffset>
+    <projectileShifting Inherit="False">
+      <li>0</li>
+    </projectileShifting>
+  </Vehicles.VehicleTurretDef>
+  <Vehicles.VehicleTurretDef ParentName="RM_MountedFagot">
+    <defName>RM_AshigaruFagot</defName>
+    <label>Fagot ATGM</label>
+    <description>An anti-tank guided missile. The gunner must keep the target in sight to guide the missile. The vehicle must stop to fire. Covers a 120° arc in front of the vehicle.</description>
+    <graphicData>
+      <texPath>Things/Vehicles/Ashigaru/Fagot/Gun</texPath>
+      <graphicClass>Vehicles.Graphic_Turret</graphicClass>
+      <shaderType>CutoutComplexPattern</shaderType>
+      <drawSize>(4,4)</drawSize>
+      <color>(255,255,255)</color>
+      <layer>1</layer>
+    </graphicData>
+    <graphics>
+      <li>
+        <graphicData>
+          <texPath>Things/Vehicles/Ashigaru/Fagot/GunFront</texPath>
+          <graphicClass>Vehicles.Graphic_Turret</graphicClass>
+          <shaderType>CutoutComplexPattern</shaderType>
+          <drawSize>(4,4)</drawSize>
+          <color>(255,255,255)</color>
+          <!-- Above the bed rim, within the close camera's near plane. -->
+          <layer>13</layer>
+        </graphicData>
+        <recoil>
+          <distanceTotal>0.15</distanceTotal>
+          <distancePerTick>0.05</distancePerTick>
+          <speedMultiplierPostRecoil>0.1</speedMultiplierPostRecoil>
+        </recoil>
+      </li>
+    </graphics>
+    <projectileOffset>1.16</projectileOffset>
+    <projectileShifting Inherit="False">
+      <li>0</li>
+    </projectileShifting>
+  </Vehicles.VehicleTurretDef>
+  <Vehicles.UpgradeTreeDef Name="RM_AshigaruUpgradeParent" Abstract="True">
+    <nodes>
+      <li>
+        <key>RM_AshigaruMount</key>
+        <researchPrerequisites><li>GasOperation</li></researchPrerequisites>
+        <label>Kord</label>
+        <description>A heavy machine gun. It can fire on the move, but hitting the target is harder. Requires a gunner and reduces passenger capacity in the bed.</description>
+        <gridCoordinate>(6,6)</gridCoordinate>
+        <icon>Things/Vehicles/Ashigaru/Gun</icon>
+        <work>300</work>
+        <ingredients>
+          <Steel>50</Steel>
+          <ComponentIndustrial>2</ComponentIndustrial>
+        </ingredients>
+        <upgrades>
+          <li Class="Vehicles.VehicleUpgrade" />
+          <li Class="Vehicles.TurretUpgrade">
+            <turrets>
+              <li Class="RoadMovie.Quadro.QuadroWeapon">
+                <key>RM_AshigaruMount</key>
+                <turretDef>RM_AshigaruMG</turretDef>
+              </li>
+            </turrets>
+          </li>
+        </upgrades>
+        <disableIfUpgradeNodesEnabled>
+          <li>RM_AshigaruCarlGustaf</li>
+          <li>RM_AshigaruFagot</li>
+        </disableIfUpgradeNodesEnabled>
+      </li>
+      <li>
+        <key>RM_AshigaruCharger</key>
+        <researchPrerequisites><li>EngineAdvanced</li></researchPrerequisites>
+        <label>Supercharger</label>
+        <description>A hood-mounted supercharger increases top speed and engine power at the cost of higher fuel consumption. The engine boosts top speed by 20% and acceleration by 60%. An extra 20% world speed bonus brings the total caravan speed increase to 44%. Fuel consumption rises by 40%.</description>
+        <icon>UI/Commands/RM_Supercharger</icon>
+        <gridCoordinate>(9,6)</gridCoordinate>
+        <work>180</work>
+        <ingredients>
+          <Steel>30</Steel>
+          <ComponentIndustrial>2</ComponentIndustrial>
+        </ingredients>
+        <graphicOverlays>
+          <li>
+            <identifier>RM_AshigaruCharger</identifier>
+            <graphicData>
+              <texPath>Things/Vehicles/Ashigaru/Charger</texPath>
+              <graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+              <shaderType>CutoutComplexPattern</shaderType>
+              <drawSize>(3.25,6)</drawSize>
+              <color>(255,255,255)</color>
+              <layer>30</layer>
+            </graphicData>
+          </li>
+        </graphicOverlays>
+        <upgrades>
+          <li Class="RoadMovie.VehicleRefits.SuperchargerUpgrade" />
+        </upgrades>
+      </li>
+      <li>
+        <key>RM_AshigaruCarlGustaf</key>
+        <researchPrerequisites><li>Mortars</li></researchPrerequisites>
+        <label>Carl Gustaf</label>
+        <description>A recoilless rifle. The vehicle must stop to fire. Requires a gunner and reduces passenger capacity in the bed.</description>
+        <gridCoordinate>(3,3)</gridCoordinate>
+        <icon>Things/Vehicles/Ashigaru/CarlGustaf/Gun</icon>
+        <work>420</work>
+        <ingredients>
+          <Steel>55</Steel>
+          <ComponentIndustrial>3</ComponentIndustrial>
+        </ingredients>
+        <upgrades>
+          <li Class="Vehicles.VehicleUpgrade" />
+          <li Class="Vehicles.TurretUpgrade">
+            <turrets>
+              <li Class="RoadMovie.Quadro.QuadroWeapon">
+                <key>RM_AshigaruMount</key>
+                <turretDef>RM_AshigaruCarlGustaf</turretDef>
+              </li>
+            </turrets>
+          </li>
+        </upgrades>
+        <disableIfUpgradeNodesEnabled>
+          <li>RM_AshigaruMount</li>
+          <li>RM_AshigaruFagot</li>
+        </disableIfUpgradeNodesEnabled>
+      </li>
+      <li>
+        <key>RM_AshigaruFagot</key>
+        <researchPrerequisites>
+          <li>PrecisionRifling</li>
+          <li>MultiAnalyzer</li>
+        </researchPrerequisites>
+        <label>Fagot ATGM</label>
+        <description>An anti-tank guided missile. The vehicle must stop to fire. Effective against individual armored targets. The missile tracks its target as long as the operator can see it. Requires a gunner and reduces passenger capacity in the bed.</description>
+        <gridCoordinate>(6,3)</gridCoordinate>
+        <icon>Things/Vehicles/Ashigaru/Fagot/Gun</icon>
+        <work>500</work>
+        <ingredients>
+          <Steel>70</Steel>
+          <ComponentIndustrial>4</ComponentIndustrial>
+        </ingredients>
+        <upgrades>
+          <li Class="Vehicles.VehicleUpgrade" />
+          <li Class="Vehicles.TurretUpgrade">
+            <turrets>
+              <li Class="RoadMovie.Quadro.QuadroWeapon">
+                <key>RM_AshigaruMount</key>
+                <turretDef>RM_AshigaruFagot</turretDef>
+              </li>
+            </turrets>
+          </li>
+        </upgrades>
+        <disableIfUpgradeNodesEnabled>
+          <li>RM_AshigaruMount</li>
+          <li>RM_AshigaruCarlGustaf</li>
+        </disableIfUpgradeNodesEnabled>
+      </li>
+    </nodes>
+  </Vehicles.UpgradeTreeDef>
+  <Vehicles.UpgradeTreeDef ParentName="RM_AshigaruUpgradeParent">
+    <defName>RM_AshigaruUpgrades</defName>
+    <nodes>
+      <li>
+        <key>RM_AshigaruMonsterChassis</key>
+        <researchPrerequisites><li>EnginePlus</li></researchPrerequisites>
+        <label>Monster truck chassis</label>
+        <description>The choice of road kings. Rework the chassis and suspension to take enormous wheels from farm machinery. The truck rolls over low obstacles and can even crush low-profile enemy vehicles. It takes up much more space and can no longer use its trailer hitch.</description>
+        <icon>Things/Vehicles/Ashigaru/MonsterCivil_east</icon>
+        <gridCoordinate>(6,10)</gridCoordinate>
+        <work>600</work>
+        <ingredients><Steel>100</Steel><ComponentIndustrial>4</ComponentIndustrial><ComponentWheelTire>4</ComponentWheelTire></ingredients>
+        <graphicOverlays>
+          <li>
+            <identifier>MonsterBedWall</identifier>
+            <renderUI>false</renderUI>
+            <graphicData>
+              <texPath>Things/Vehicles/Ashigaru/MonsterCivilWall</texPath>
+              <graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+              <shaderType>CutoutComplexPattern</shaderType>
+              <drawSize>(8,8)</drawSize><color>(255,255,255)</color><layer>22</layer>
+            </graphicData>
+          </li>
+        </graphicOverlays>
+        <upgrades><li Class="RoadMovie.Ashigaru.WheelUpgrade"><retextureDef>RM_AshigaruMonsterBody</retextureDef></li></upgrades>
+      </li>
+    </nodes>
+  </Vehicles.UpgradeTreeDef>
+  <Vehicles.UpgradeTreeDef ParentName="RM_AshigaruUpgradeParent">
+    <defName>RM_AshigaruPoliceUpgrades</defName>
+    <nodes>
+      <li>
+        <key>RM_AshigaruMonsterChassis</key>
+        <researchPrerequisites><li>EnginePlus</li></researchPrerequisites>
+        <label>Monster truck chassis</label>
+        <description>The choice of road kings. Rework the chassis and suspension to take enormous wheels from farm machinery. The truck rolls over low obstacles and can even crush low-profile enemy vehicles. It takes up much more space and can no longer use its trailer hitch.</description>
+        <icon>Things/Vehicles/Ashigaru/MonsterPolice_east</icon>
+        <gridCoordinate>(6,10)</gridCoordinate>
+        <work>600</work>
+        <ingredients><Steel>100</Steel><ComponentIndustrial>4</ComponentIndustrial><ComponentWheelTire>4</ComponentWheelTire></ingredients>
+        <graphicOverlays>
+          <li>
+            <identifier>MonsterBedWall</identifier>
+            <renderUI>false</renderUI>
+            <graphicData>
+              <texPath>Things/Vehicles/Ashigaru/MonsterPoliceWall</texPath>
+              <graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+              <shaderType>CutoutComplexRGB</shaderType><pattern>RM_AshigaruStripes</pattern>
+              <drawSize>(8,8)</drawSize><color>(255,255,255)</color><colorTwo>(245,122,30)</colorTwo><layer>22</layer>
+            </graphicData>
+          </li>
+        </graphicOverlays>
+        <upgrades><li Class="RoadMovie.Ashigaru.WheelUpgrade"><retextureDef>RM_AshigaruMonsterPoliceBody</retextureDef></li></upgrades>
+      </li>
+      <li>
+        <key>RM_AshigaruLightbar</key>
+        <researchPrerequisites><li>ColoredLights</li></researchPrerequisites>
+        <label>Emergency lightbar</label>
+        <description>Fit a switchable red and blue lightbar on the roof. People probably still won’t give way, but they might learn to respect and fear you.</description>
+        <icon>UI/Stallion/Lightbar</icon>
+        <gridCoordinate>(12,6)</gridCoordinate>
+        <work>180</work>
+        <ingredients>
+          <Steel>15</Steel>
+          <ComponentIndustrial>2</ComponentIndustrial>
+        </ingredients>
+        <graphicOverlays>
+          <li>
+            <identifier>RM_AshigaruLightbarEdge</identifier>
+            <graphicData>
+              <texPath>Things/Vehicles/Ashigaru/LightbarEdge</texPath>
+              <graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+              <shaderType>CutoutComplexPattern</shaderType>
+              <drawSize>(3.25,6)</drawSize>
+              <color>(255,255,255)</color>
+              <layer>-1</layer>
+            </graphicData>
+          </li>
+          <li>
+            <identifier>RM_AshigaruLightbar</identifier>
+            <graphicData>
+              <texPath>Things/Vehicles/Ashigaru/Lightbar</texPath>
+              <graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+              <shaderType>CutoutComplexPattern</shaderType>
+              <drawSize>(3.25,6)</drawSize>
+              <color>(255,255,255)</color>
+              <layer>30</layer>
+            </graphicData>
+          </li>
+        </graphicOverlays>
+      </li>
+    </nodes>
+  </Vehicles.UpgradeTreeDef>
+</Defs>

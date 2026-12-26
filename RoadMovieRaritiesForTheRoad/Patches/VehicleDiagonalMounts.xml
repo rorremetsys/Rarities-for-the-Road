@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAttributeAdd">
+    <xpath>Defs/*[defName="RM_Akira" or defName="RMBT_Angel" or defName="RM_SpriteBuggy" or defName="RM_Quadro" or defName="RM_BuggyTrailerUpgrades" or @Name="RM_AshigaruBase" or @Name="RM_AshigaruUpgradeParent"]//pawnRenderer[drawOffsetNorthEast]</xpath>
+    <attribute>Class</attribute>
+    <value>RoadMovie.Integrations.RoadMovieSeatRenderer</value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/Vehicles.VehicleDef[defName="RM_Quadro"]/properties/roles/li[key="rider"]/pawnRenderer</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/Vehicles.VehicleDef[defName="RM_Quadro"]/properties/roles/li[key="rider"]/pawnRenderer</xpath>
+      <value><uprightOffsetZ>0.20</uprightOffsetZ></value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/*[defName="RM_BuggyTrailerUpgrades" or @Name="RM_AshigaruUpgradeParent"]//turrets/li/renderProperties[northEast]</xpath>
+    <match Class="PatchOperationAttributeAdd">
+      <xpath>Defs/*[defName="RM_BuggyTrailerUpgrades" or @Name="RM_AshigaruUpgradeParent"]//turrets/li/renderProperties[northEast]</xpath>
+      <attribute>Class</attribute>
+      <value>RoadMovie.Integrations.RoadMovieTurretMount</value>
+    </match>
+  </Operation>
+</Patch>

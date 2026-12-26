@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- ElectricalBurn is a Core injury. The similarly named vanilla damage def requires Anomaly. -->
+  <DamageDef ParentName="Flame">
+    <defName>RM_TeslaBurn</defName>
+    <label>electrical burn</label>
+    <workerClass>DamageWorker_AddInjury</workerClass>
+    <hediff>ElectricalBurn</hediff>
+    <deathMessage>{0} died from electrical burns.</deathMessage>
+    <scaleDamageToBuildingsBasedOnFlammability>false</scaleDamageToBuildingsBasedOnFlammability>
+  </DamageDef>
+
+  <!-- VF reads projectile metadata for targeting and stats. The discharge is instantaneous. -->
+  <ThingDef ParentName="BaseBullet">
+    <defName>RM_TeslaPulse</defName>
+    <label>Thunder Cannon discharge</label>
+    <graphicData>
+      <texPath>Things/Projectile/Predator/PlasmaLanceBolt</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>RM_TeslaBurn</damageDef>
+      <damageAmountBase>32</damageAmountBase>
+      <armorPenetrationBase>0.45</armorPenetrationBase>
+      <speed>150</speed>
+    </projectile>
+  </ThingDef>
+
+  <Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
+    <defName>RM_RimTankTeslaCannon</defName>
+    <label>Thunder Cannon</label>
+    <description>Perun's Arrow mode requires the Tesla turret.</description>
+    <turretType>Rotatable</turretType>
+    <projectile>RM_TeslaPulse</projectile>
+    <shotSound>PsychicShockLanceCast</shotSound>
+    <warmUpTimer>1.5</warmUpTimer>
+    <reloadTimer>0</reloadTimer>
+    <rotationSpeed>2.5</rotationSpeed>
+    <autoSnapTargeting>false</autoSnapTargeting>
+    <minRange>3</minRange>
+    <maxRange>40</maxRange>
+    <restrictionType>RimTankSprites.TeslaPower</restrictionType>
+    <projectileOffset>2.5390625</projectileOffset>
+    <modExtensions>
+      <li Class="RimTankSprites.TeslaPulse">
+        <arcRadius>15</arcRadius>
+        <arcChance>0.20</arcChance>
+        <arcDamage>12</arcDamage>
+        <stunTicks>240</stunTicks>
+        <arcStunTicks>120</arcStunTicks>
+        <shotCost>1</shotCost>
+        <drivingReserve>0.2</drivingReserve>
+        <lightningEnergy>8</lightningEnergy>
+        <stormCapacity>5</stormCapacity>
+        <stormMultiplier>1.5</stormMultiplier>
+      </li>
+    </modExtensions>
+    <fireModes>
+      <li>
+        <label>battery</label>
+        <texPath>UI/Gizmos/FireRate_Single</texPath>
+        <canMiss>false</canMiss>
+        <shotsPerBurst>1</shotsPerBurst>
+        <ticksBetweenShots>1</ticksBetweenShots>
+        <ticksBetweenBursts>180</ticksBetweenBursts>
+        <burstsTillWarmup>1</burstsTillWarmup>
+      </li>
+      <li>
+        <label>Perun's Arrow</label>
+        <texPath>UI/Commands/DesirePower</texPath>
+        <canMiss>false</canMiss>
+        <shotsPerBurst>1</shotsPerBurst>
+        <ticksBetweenShots>1</ticksBetweenShots>
+        <ticksBetweenBursts>2160</ticksBetweenBursts>
+        <burstsTillWarmup>1</burstsTillWarmup>
+      </li>
+    </fireModes>
+    <graphicData>
+      <texPath>Things/Vehicles/FieldEquipment/RimTank/Turrets/Thunder</texPath>
+      <graphicClass>Vehicles.Graphic_Turret</graphicClass>
+      <shaderType>CutoutComplexPattern</shaderType>
+      <drawSize>(5.75,5.75)</drawSize>
+      <color>(255,255,255)</color>
+    </graphicData>
+  </Vehicles.VehicleTurretDef>
+
+  <ThingDef>
+    <defName>RM_PerunInterceptor</defName>
+    <label>interceptor rocket</label>
+    <thingClass>RimTankSprites.InterceptorFlight</thingClass>
+    <category>Ethereal</category>
+    <tickerType>Normal</tickerType>
+    <drawerType>RealtimeOnly</drawerType>
+    <drawOffscreen>true</drawOffscreen>
+    <altitudeLayer>Skyfaller</altitudeLayer>
+    <useHitPoints>false</useHitPoints>
+    <graphicData>
+      <texPath>Things/Projectile/Perun/Interceptor</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <drawSize>(0.98,1.25)</drawSize>
+    </graphicData>
+  </ThingDef>
+
+  <Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
+    <defName>RM_RimTankRocketPods</defName>
+    <gizmoIconTexPath>UI/Perun/InterceptorMissiles</gizmoIconTexPath>
+    <label>interceptor missiles</label>
+    <description>Two banks of eight missiles automatically intercept incoming missiles, mortar shells, drop pods and hostile aircraft.</description>
+    <turretType>Rotatable</turretType>
+    <restrictionType>RimTankSprites.PerunBearing</restrictionType>
+    <!-- VF reads native projectile metadata. The rack launches its own flight thing. -->
+    <projectile>Bullet_Rocket</projectile>
+    <shotSound>RM_PerunLaunch</shotSound>
+    <warmUpTimer>0</warmUpTimer>
+    <reloadTimer>5</reloadTimer>
+    <rotationSpeed>3</rotationSpeed>
+    <autoSnapTargeting>false</autoSnapTargeting>
+    <minRange>0</minRange>
+    <maxRange>32</maxRange>
+    <magazineCapacity>16</magazineCapacity>
+    <!-- Road Movie preserves partial magazines and deep-saves the vehicle's VF firing queue. -->
+    <modExtensions>
+      <li Class="RoadMovie.Integrations.VehicleBeltFeed"><loader>External</loader><gunnerRole>gunner</gunnerRole></li>
+    </modExtensions>
+    <genericAmmo>true</genericAmmo>
+    <ammunition><thingDefs><li>Shell_HighExplosive</li></thingDefs></ammunition>
+    <fireModes>
+      <li>
+        <label>single rocket</label>
+        <texPath>UI/Gizmos/FireRate_Single</texPath>
+        <shotsPerBurst>1</shotsPerBurst><ticksBetweenShots>1</ticksBetweenShots>
+        <ticksBetweenBursts>30</ticksBetweenBursts>
+      </li>
+    </fireModes>
+    <graphicData>
+      <texPath>Things/Vehicles/FieldEquipment/RimTank/Turrets/RocketPods</texPath>
+      <graphicClass>Vehicles.Graphic_Turret</graphicClass>
+      <shaderType>CutoutComplexPattern</shaderType>
+      <drawSize>(1.5,1.5)</drawSize>
+      <color>(255,255,255)</color>
+    </graphicData>
+  </Vehicles.VehicleTurretDef>
+</Defs>

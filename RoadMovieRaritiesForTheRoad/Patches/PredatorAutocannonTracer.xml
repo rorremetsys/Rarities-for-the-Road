@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAttributeAdd">
+    <xpath>Defs/ThingDef[defName="Bullet_AutocannonTurret"]</xpath>
+    <attribute>Name</attribute>
+    <value>RM_PredatorAutocannonSource</value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs</xpath>
+    <value>
+      <ThingDef ParentName="RM_PredatorAutocannonSource">
+        <defName>RM_PredatorAutocannonTracer</defName>
+        <projectile>
+          <armorPenetrationBase>0.55</armorPenetrationBase>
+        </projectile>
+        <graphicData>
+          <texPath>Things/Projectile/Autocannon/Short</texPath>
+          <shaderType>TransparentPostLight</shaderType>
+          <drawSize>(1.25,2.12)</drawSize>
+        </graphicData>
+      </ThingDef>
+    </value>
+  </Operation>
+</Patch>

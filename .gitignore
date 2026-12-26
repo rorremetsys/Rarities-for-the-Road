@@ -1,0 +1,14 @@
+**/bin/
+**/obj/
+**/.vs/
+**/.idea/
+**/*.user
+**/*.suo
+**/*.building
+**/*.pdb
+**/*.log
+**/Tests/Assemblies/
+**/Tests/Build/
+**/About/PublishedFileId.txt
+Thumbs.db
+.DS_Store

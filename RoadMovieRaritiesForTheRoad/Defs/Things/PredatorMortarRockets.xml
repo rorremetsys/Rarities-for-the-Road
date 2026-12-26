@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RM_PredatorAmmoBase">
+    <defName>RM_PredatorIncendiaryRound</defName>
+    <label>M577 incendiary rocket</label>
+    <description>An orange-banded rocket that starts fires and scatters burning fuel.</description>
+    <graphicData><color>(247,139,57)</color></graphicData>
+    <uiIconPath>Things/Projectile/Predator/RoundIncendiary</uiIconPath>
+    <projectileWhenLoaded>RM_PredatorIncendiaryRocket</projectileWhenLoaded>
+    <statBases><Mass>68</Mass></statBases>
+    <costList><Prometheum>40</Prometheum></costList>
+    <recipeMaker>
+      <researchPrerequisites><li>BiofuelRefining</li></researchPrerequisites>
+      <skillRequirements><Crafting>5</Crafting></skillRequirements>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="RM_PredatorMortarPayloadIncendiary">
+    <defName>RM_PredatorIncendiaryRocket</defName>
+    <label>M577 incendiary rocket</label>
+    <thingClass>RoadMovie.PredatorRocket</thingClass>
+    <graphicData Inherit="False">
+      <texPath>Things/Projectile/Predator/Rocket</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>1.892442</drawSize>
+      <color>(247,139,57)</color>
+    </graphicData>
+    <projectile><speed>31.2</speed><explosionRadius>8.7</explosionRadius></projectile>
+    <drawOffscreen>true</drawOffscreen>
+  </ThingDef>
+  <ThingDef ParentName="RM_PredatorAmmoBase">
+    <defName>RM_PredatorEMPRound</defName>
+    <label>M577 EMP rocket</label>
+    <description>A steel-blue band marks a rocket that stuns mechanoids and disrupts susceptible electronics.</description>
+    <graphicData><color>(141,190,220)</color></graphicData>
+    <uiIconPath>Things/Projectile/Predator/RoundEMP</uiIconPath>
+    <projectileWhenLoaded>RM_PredatorEMPRocket</projectileWhenLoaded>
+    <statBases><Mass>50</Mass></statBases>
+    <costList><ComponentIndustrial>8</ComponentIndustrial></costList>
+    <recipeMaker>
+      <researchPrerequisites><li>ChargedShot</li></researchPrerequisites>
+      <skillRequirements><Crafting>7</Crafting></skillRequirements>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="RM_PredatorMortarPayloadEMP">
+    <defName>RM_PredatorEMPRocket</defName>
+    <label>M577 EMP rocket</label>
+    <thingClass>RoadMovie.PredatorRocket</thingClass>
+    <graphicData Inherit="False">
+      <texPath>Things/Projectile/Predator/Rocket</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>1.892442</drawSize>
+      <color>(141,190,220)</color>
+    </graphicData>
+    <projectile><speed>31.2</speed></projectile>
+    <drawOffscreen>true</drawOffscreen>
+  </ThingDef>
+  <ThingDef ParentName="RM_PredatorAmmoBase">
+    <defName>RM_PredatorSmokeRound</defName>
+    <label>M577 smoke rocket</label>
+    <description>A white-banded rocket that covers the impact area in smoke and obscures targeting.</description>
+    <graphicData><color>(255,255,255)</color></graphicData>
+    <uiIconPath>Things/Projectile/Predator/RoundSmoke</uiIconPath>
+    <projectileWhenLoaded>RM_PredatorSmokeRocket</projectileWhenLoaded>
+    <statBases><Mass>48</Mass></statBases>
+    <costList><Neutroamine>6</Neutroamine></costList>
+    <recipeMaker>
+      <researchPrerequisites><li>SmokepopBelt</li></researchPrerequisites>
+      <skillRequirements><Crafting>5</Crafting></skillRequirements>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="RM_PredatorMortarPayloadSmoke">
+    <defName>RM_PredatorSmokeRocket</defName>
+    <label>M577 smoke rocket</label>
+    <thingClass>RoadMovie.PredatorRocket</thingClass>
+    <graphicData Inherit="False">
+      <texPath>Things/Projectile/Predator/Rocket</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>1.892442</drawSize>
+      <color>(255,255,255)</color>
+    </graphicData>
+    <projectile><speed>31.2</speed></projectile>
+    <drawOffscreen>true</drawOffscreen>
+  </ThingDef>
+  <ThingDef ParentName="RM_PredatorAmmoBase">
+    <defName>RM_PredatorFirefoamRound</defName>
+    <label>M577 firefoam rocket</label>
+    <description>A pale mint band marks a rocket that extinguishes fires and spreads firefoam. Can reveal a hidden creature.</description>
+    <graphicData><color>(177,222,189)</color></graphicData>
+    <uiIconPath>Things/Projectile/Predator/RoundFirefoam</uiIconPath>
+    <projectileWhenLoaded>RM_PredatorFirefoamRocket</projectileWhenLoaded>
+    <statBases><Mass>48</Mass></statBases>
+    <costList><Neutroamine>6</Neutroamine></costList>
+    <recipeMaker>
+      <researchPrerequisites><li>Firefoam</li></researchPrerequisites>
+      <skillRequirements><Crafting>5</Crafting></skillRequirements>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="RM_PredatorMortarPayloadFirefoam">
+    <defName>RM_PredatorFirefoamRocket</defName>
+    <label>M577 firefoam rocket</label>
+    <thingClass>RoadMovie.PredatorRocket</thingClass>
+    <graphicData Inherit="False">
+      <texPath>Things/Projectile/Predator/Rocket</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>1.892442</drawSize>
+      <color>(177,222,189)</color>
+    </graphicData>
+    <projectile><speed>31.2</speed><explosionRadius>15</explosionRadius></projectile>
+    <drawOffscreen>true</drawOffscreen>
+  </ThingDef>
+  <ThingDef ParentName="RM_PredatorAmmoBase">
+    <defName>RM_PredatorAntigrainRound</defName>
+    <statBases><MarketValue>1235</MarketValue></statBases>
+    <label>M577 antigrain rocket</label>
+    <description>A rare and devastating black-banded rocket fitted with an antigrain warhead. It leaves a big crater at the impact point.</description>
+    <graphicData><color>(16,16,18)</color></graphicData>
+    <uiIconPath>Things/Projectile/Predator/RoundAntigrain</uiIconPath>
+    <projectileWhenLoaded>RM_PredatorAntigrainRocket</projectileWhenLoaded>
+    <statBases><Mass>55</Mass></statBases>
+    <costList><Shell_AntigrainWarhead>1</Shell_AntigrainWarhead></costList>
+    <recipeMaker>
+      <researchPrerequisites><li>AdvancedFabrication</li></researchPrerequisites>
+      <skillRequirements><Crafting>10</Crafting></skillRequirements>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="RM_PredatorMortarPayloadAntigrain">
+    <defName>RM_PredatorAntigrainRocket</defName>
+    <label>M577 antigrain rocket</label>
+    <thingClass>RoadMovie.PredatorRocket</thingClass>
+    <graphicData Inherit="False">
+      <texPath>Things/Projectile/Predator/Rocket</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>1.892442</drawSize>
+      <color>(16,16,18)</color>
+    </graphicData>
+    <projectile><speed>31.2</speed></projectile>
+    <drawOffscreen>true</drawOffscreen>
+  </ThingDef>
+  <ThingDef ParentName="RM_PredatorAmmoBase" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>RM_PredatorToxicRound</defName>
+    <label>M577 tox gas rocket</label>
+    <description>A yellow-green band marks a rocket that releases tox gas over ten seconds.</description>
+    <graphicData><color>(192,224,99)</color></graphicData>
+    <uiIconPath>Things/Projectile/Predator/RoundToxic</uiIconPath>
+    <projectileWhenLoaded>RM_PredatorToxicRocket</projectileWhenLoaded>
+    <statBases><Mass>48</Mass></statBases>
+    <costList><Neutroamine>20</Neutroamine></costList>
+    <recipeMaker>
+      <researchPrerequisites><li>ToxGas</li></researchPrerequisites>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="RM_PredatorMortarPayloadToxic" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>RM_PredatorToxicRocket</defName>
+    <label>M577 tox gas rocket</label>
+    <thingClass>RoadMovie.PredatorRocket</thingClass>
+    <graphicData Inherit="False">
+      <texPath>Things/Projectile/Predator/Rocket</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>1.892442</drawSize>
+      <color>(192,224,99)</color>
+    </graphicData>
+    <projectile>
+      <speed>31.2</speed>
+      <postExplosionSpawnThingDef>RM_PredatorToxCapsule</postExplosionSpawnThingDef>
+      <postExplosionSpawnThingDefWater>RM_PredatorToxCapsuleWater</postExplosionSpawnThingDefWater>
+    </projectile>
+    <drawOffscreen>true</drawOffscreen>
+  </ThingDef>
+  <ThingDef Name="RM_PredatorToxCapsuleBase" ParentName="Shell_Toxic_Releasing_Base" Abstract="True" MayRequire="Ludeon.RimWorld.Biotech">
+    <graphicData><graphicClass>Graphic_Single</graphicClass><shaderType>Transparent</shaderType></graphicData>
+    <comps Inherit="False">
+      <li Class="CompProperties_ReleaseGas">
+        <gasType>ToxGas</gasType>
+        <!-- The gas diffuses during release. This capacity gives a 1.5x exposed radius at ten seconds in open terrain. -->
+        <cellsToFill>67</cellsToFill>
+        <durationSeconds>10</durationSeconds>
+        <effecterReleasing>ToxGasReleasing</effecterReleasing>
+      </li>
+      <li Class="CompProperties_DestroyAfterDelay"><delayTicks>30000</delayTicks></li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="RM_PredatorToxCapsuleBase" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>RM_PredatorToxCapsule</defName>
+    <graphicData><texPath>Things/Item/Resource/Shell/ToxLanded</texPath></graphicData>
+  </ThingDef>
+  <ThingDef ParentName="RM_PredatorToxCapsuleBase" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>RM_PredatorToxCapsuleWater</defName>
+    <graphicData><texPath>Things/Item/Resource/Shell/ToxLanded_Water</texPath></graphicData>
+  </ThingDef>
+  <ThingDef ParentName="RM_PredatorAmmoBase" MayRequire="Ludeon.RimWorld.Anomaly">
+    <defName>RM_PredatorDeadlifeRound</defName>
+    <label>M577 deadlife dust rocket</label>
+    <description>A violet band marks a rocket that releases deadlife dust, raising nearby corpses as shamblers.</description>
+    <graphicData><color>(177,85,245)</color></graphicData>
+    <uiIconPath>Things/Projectile/Predator/RoundDeadlife</uiIconPath>
+    <projectileWhenLoaded>RM_PredatorDeadlifeRocket</projectileWhenLoaded>
+    <statBases><Mass>55</Mass></statBases>
+    <costList><Bioferrite>30</Bioferrite></costList>
+    <recipeMaker>
+      <researchPrerequisites><li>DeadlifeDust</li></researchPrerequisites>
+      <skillRequirements><Crafting>8</Crafting></skillRequirements>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="RM_PredatorMortarPayloadDeadlife" MayRequire="Ludeon.RimWorld.Anomaly">
+    <defName>RM_PredatorDeadlifeRocket</defName>
+    <label>M577 deadlife dust rocket</label>
+    <thingClass>RoadMovie.PredatorRocket</thingClass>
+    <graphicData Inherit="False">
+      <texPath>Things/Projectile/Predator/Rocket</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>1.892442</drawSize>
+      <color>(177,85,245)</color>
+    </graphicData>
+    <projectile><speed>31.2</speed></projectile>
+    <drawOffscreen>true</drawOffscreen>
+  </ThingDef>
+</Defs>

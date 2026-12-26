@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- The kit protects four lift units, both sides and the front. -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.UpgradeTreeDef[defName="RM_APCUpgrades"]/nodes/li[key="RM_APCArmor"]/upgrades/li/armor/li/statModifiers</xpath>
+    <value><statModifiers><ArmorRating_Sharp>4</ArmorRating_Sharp><ArmorRating_Blunt>8</ArmorRating_Blunt></statModifiers></value>
+  </Operation>
+</Patch>

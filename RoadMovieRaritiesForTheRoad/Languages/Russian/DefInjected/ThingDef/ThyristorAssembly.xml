@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_ThyristorAssembly.label>тиристорная сборка</RM_ThyristorAssembly.label>
+  <RM_ThyristorAssembly.description>Базовый компонент силовой электроники. Шесть тиристоров на радиаторах управляют током в электроприводах и энергетическом оружии.</RM_ThyristorAssembly.description>
+</LanguageData>

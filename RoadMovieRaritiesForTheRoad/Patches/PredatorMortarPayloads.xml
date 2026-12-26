@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Inherit the actual mortar payload, including DLC gas emitters and water behavior. -->
+  <Operation Class="PatchOperationAttributeAdd">
+    <xpath>Defs/ThingDef[defName="Bullet_Shell_Incendiary"]</xpath>
+    <attribute>Name</attribute>
+    <value>RM_PredatorMortarPayloadIncendiary</value>
+  </Operation>
+  <Operation Class="PatchOperationAttributeAdd">
+    <xpath>Defs/ThingDef[defName="Bullet_Shell_EMP"]</xpath>
+    <attribute>Name</attribute>
+    <value>RM_PredatorMortarPayloadEMP</value>
+  </Operation>
+  <Operation Class="PatchOperationAttributeAdd">
+    <xpath>Defs/ThingDef[defName="Bullet_Shell_Smoke"]</xpath>
+    <attribute>Name</attribute>
+    <value>RM_PredatorMortarPayloadSmoke</value>
+  </Operation>
+  <Operation Class="PatchOperationAttributeAdd">
+    <xpath>Defs/ThingDef[defName="Bullet_Shell_Firefoam"]</xpath>
+    <attribute>Name</attribute>
+    <value>RM_PredatorMortarPayloadFirefoam</value>
+  </Operation>
+  <Operation Class="PatchOperationAttributeAdd">
+    <xpath>Defs/ThingDef[defName="Bullet_Shell_AntigrainWarhead"]</xpath>
+    <attribute>Name</attribute>
+    <value>RM_PredatorMortarPayloadAntigrain</value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Bullet_Shell_Tox"]</xpath>
+    <match Class="PatchOperationAttributeAdd">
+      <xpath>Defs/ThingDef[defName="Bullet_Shell_Tox"]</xpath>
+      <attribute>Name</attribute>
+      <value>RM_PredatorMortarPayloadToxic</value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Bullet_Shell_Deadlife"]</xpath>
+    <match Class="PatchOperationAttributeAdd">
+      <xpath>Defs/ThingDef[defName="Bullet_Shell_Deadlife"]</xpath>
+      <attribute>Name</attribute>
+      <value>RM_PredatorMortarPayloadDeadlife</value>
+    </match>
+  </Operation>
+</Patch>

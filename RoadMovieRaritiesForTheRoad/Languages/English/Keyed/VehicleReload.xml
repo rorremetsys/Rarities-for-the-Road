@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_AnyVehicleAmmo>Any compatible ammunition</RM_AnyVehicleAmmo>
+  <RM_UnloadVehicleAmmo>Unload {0} into cargo</RM_UnloadVehicleAmmo>
+  <RM_SmokeOutsideReload>Smoke obscures fire and breaks missile locks. Missiles can still hit the last known position.</RM_SmokeOutsideReload>
+  <RM_SmokeEmpty>Smoke launchers empty.</RM_SmokeEmpty>
+  <RM_OutsideReload>Click to select ammunition. Unload the current rounds before switching types.\n\nSelected: {0}</RM_OutsideReload>
+  <RM_ReloadNeedsGunner>Reloading paused. A gunner is required.</RM_ReloadNeedsGunner>
+</LanguageData>

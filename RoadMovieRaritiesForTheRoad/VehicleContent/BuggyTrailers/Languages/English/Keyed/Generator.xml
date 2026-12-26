@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_TrailerGeneratorToggle>Generator</RM_TrailerGeneratorToggle>
+  <RM_TrailerGeneratorDescription>Order a colonist to start or stop the generator.</RM_TrailerGeneratorDescription>
+  <RM_TrailerGeneratorStartPending>Waiting for a colonist to start the generator</RM_TrailerGeneratorStartPending>
+  <RM_TrailerGeneratorStopPending>Waiting for a colonist to stop the generator</RM_TrailerGeneratorStopPending>
+  <RM_TrailerGeneratorRefuel>Refuel the generator with chemfuel.</RM_TrailerGeneratorRefuel>
+  <RM_TrailerGeneratorOff>Generator off</RM_TrailerGeneratorOff>
+  <RM_TrailerGeneratorDisconnected>Generator running without a power connection</RM_TrailerGeneratorDisconnected>
+  <RM_TrailerGeneratorOutput>Generator supplying {0} W</RM_TrailerGeneratorOutput>
+  <RM_TrailerGeneratorUnload>Unload the trailer and cancel any loading orders before installing the generator.</RM_TrailerGeneratorUnload>
+  <RM_TrailerGeneratorNoCargo>This generator trailer cannot carry cargo or passengers.</RM_TrailerGeneratorNoCargo>
+</LanguageData>

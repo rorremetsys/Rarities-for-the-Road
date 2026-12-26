@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<loadFolders>
+  <v1.7>
+    <li>/</li>
+    <li>1.7</li>
+    <li IfModActive="Ludeon.RimWorld.Biotech">1.7/Compat/Biotech</li>
+    <li IfModActive="Ludeon.RimWorld.Anomaly">1.7/Compat/Anomaly</li>
+    <li IfModActive="Dubwise.DubsBadHygiene,Dubwise.Rimefeller">1.7/Compat/TankerPump</li>
+    <li IfModActive="Korvet.RoadMovie">1.7/Compat/RoadMovie</li>
+    <li>VehicleContent/Buggy</li>
+    <li>VehicleContent/BuggyTrailers</li>
+    <li>VehicleContent/Quadro</li>
+    <li>VehicleContent/Ashigaru</li>
+    <li>VehicleContent/Stallion</li>
+    <li>VehicleContent/Werebull</li>
+    <li>VehicleContent/Perun</li>
+    <li>VehicleContent/RimAPC</li>
+    <li>VehicleContent/RimMGS</li>
+    <li>VehicleContent/Pazik</li>
+    <li>VehicleContent/Michel</li>
+    <li IfModActive="OskarPotocki.VanillaVehiclesExpanded">1.7/Compat/VanillaVehiclesExpanded</li>
+    <li IfModActive="Farxmai2.VanillaDeconstructableVehicles">1.7/Compat/DeconstructableVehiclesJunk</li>
+    <li IfModActive="CETeam.CombatExtended,CETeam.CombatExtended_steam">1.7/Compat/CombatExtended</li>
+    <li IfModActive="CETeam.CombatExtended,CETeam.CombatExtended_steam">VehicleContent/Quadro/Compat/CombatExtended</li>
+    <li IfModActive="CETeam.CombatExtended,CETeam.CombatExtended_steam">VehicleContent/Stallion/Compat/CombatExtended</li>
+    <li IfModActive="CETeam.CombatExtended,CETeam.CombatExtended_steam">VehicleContent/Werebull/Compat/CombatExtended</li>
+    <li IfModActive="CETeam.CombatExtended,CETeam.CombatExtended_steam">VehicleContent/Perun/Compat/CombatExtended</li>
+    <li IfModActive="CETeam.CombatExtended,CETeam.CombatExtended_steam">VehicleContent/RimAPC/Compat/CombatExtended</li>
+    <li IfModActive="CETeam.CombatExtended,CETeam.CombatExtended_steam">VehicleContent/RimMGS/Compat/CombatExtended</li>
+  </v1.7>
+</loadFolders>

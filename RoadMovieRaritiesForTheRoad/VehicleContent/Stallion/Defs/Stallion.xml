@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <Vehicles.VehicleDef Name="RM_StallionArtBase" ParentName="RM_RoadCar" Abstract="True">
+    <enabled>Everyone</enabled>
+    <statBases><MarketValue>2600</MarketValue></statBases>
+    <vehicleStats>
+      <Mass>180</Mass>
+      <MoveSpeed>15.2</MoveSpeed>
+      <AccelerationRate>0.14</AccelerationRate>
+      <CargoCapacity>240</CargoCapacity>
+    </vehicleStats>
+    <properties><diagonalRotation>true</diagonalRotation></properties>
+    <comps>
+      <li Class="Vehicles.CompProperties_VehicleTurrets" />
+      <li Class="Vehicles.CompProperties_FueledTravel">
+        <fuelType>Chemfuel</fuelType>
+        <leakDef>Filth_Fuel</leakDef>
+        <fuelConsumptionRate>22.5</fuelConsumptionRate>
+        <fuelCapacity>80</fuelCapacity>
+      </li>
+    </comps>
+  </Vehicles.VehicleDef>
+  <RoadMovie.BuggyTrailers.PoliceLiveryPattern>
+    <defName>RM_StallionStripes</defName>
+    <label>Stallion racing stripes</label>
+    <path>Graphics/Patterns/Default/Default</path>
+    <properties><equalize>false</equalize></properties>
+    <exclusiveFor><li>RM_StallionPolice</li></exclusiveFor>
+  </RoadMovie.BuggyTrailers.PoliceLiveryPattern>
+
+  <Vehicles.VehicleDef ParentName="RM_StallionArtBase">
+    <defName>RM_Stallion</defName>
+    <label>Stallion</label>
+    <description>A two-door fastback. The Big Foot chassis gives it larger rear wheels and side exhausts.</description>
+    <buildDef>RM_Stallion_Blueprint</buildDef>
+    <graphicData>
+      <texPath>Things/Vehicles/Stallion/Standard/Body</texPath>
+      <graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+      <shaderType>CutoutComplexPattern</shaderType>
+      <drawSize>(3,5)</drawSize>
+      <color>(255,255,255)</color>
+    </graphicData>
+    <comps>
+      <li Class="Vehicles.CompProperties_UpgradeTree">
+        <compClass>RoadMovie.VehicleRefits.LayeredBodyTree</compClass>
+        <def>RM_Stallion_Fittings</def>
+      </li>
+      <li Class="RoadMovie.Lighting.CompProperties_VehicleRoadLights">
+        <bodies>
+          <li>
+            <bodyPath>Things/Vehicles/Stallion/Standard/Body</bodyPath>
+            <optics>RM_StallionHeadlamps</optics>
+          </li>
+          <li>
+            <bodyPath>Things/Vehicles/Stallion/BigFoot/Body</bodyPath>
+            <optics>RM_StallionBigFootHeadlamps</optics>
+          </li>
+        </bodies>
+      </li>
+    </comps>
+  </Vehicles.VehicleDef>
+  <Vehicles.VehicleBuildDef ParentName="RM_RoadCarBuild">
+    <defName>RM_Stallion_Blueprint</defName>
+    <researchPrerequisites>
+      <li>EnginePlus</li>
+      <li>MicroelectronicsBasics</li>
+    </researchPrerequisites>
+    <label>Stallion</label>
+    <description>Build a Stallion with standard suspension.</description>
+    <thingToSpawn>RM_Stallion</thingToSpawn>
+    <graphicData><texPath>Things/Vehicles/Stallion/Standard/Body</texPath></graphicData>
+  </Vehicles.VehicleBuildDef>
+
+  <Vehicles.VehicleDef ParentName="RM_StallionArtBase">
+    <defName>RM_StallionPolice</defName>
+    <label>police Stallion</label>
+    <description>A two-door police fastback with two stripes running the length of the body. The Big Foot chassis gives it larger rear wheels and side exhausts.</description>
+    <buildDef>RM_StallionPolice_Blueprint</buildDef>
+    <graphicData>
+      <texPath>Things/Vehicles/Stallion/StandardPolice/Body</texPath>
+      <graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+      <shaderType>CutoutComplexRGB</shaderType>
+      <drawSize>(3,5)</drawSize>
+      <color>(255,255,255)</color>
+      <colorTwo>(245,122,30)</colorTwo>
+      <pattern>RM_StallionStripes</pattern>
+    </graphicData>
+    <comps>
+      <li Class="RoadMovie.Lighting.CompProperties_VehicleRoadLights">
+        <bodies>
+          <li>
+            <bodyPath>Things/Vehicles/Stallion/StandardPolice/Body</bodyPath>
+            <optics>RM_StallionStandardPoliceHeadlamps</optics>
+          </li>
+          <li>
+            <bodyPath>Things/Vehicles/Stallion/BigFootPolice/Body</bodyPath>
+            <optics>RM_StallionBigFootPoliceHeadlamps</optics>
+          </li>
+        </bodies>
+      </li>
+      <li Class="Vehicles.CompProperties_UpgradeTree">
+        <compClass>RoadMovie.VehicleRefits.LayeredBodyTree</compClass>
+        <def>RM_StallionPolice_Fittings</def>
+      </li>
+      <li Class="RoadMovie.BuggyTrailers.CompProperties_VehicleBeacon">
+        <upgradeKey>RM_StallionLightbar</upgradeKey>
+        <overlayIdentifier>RM_StallionLightbar</overlayIdentifier>
+        <flashTexPath>Things/Vehicles/Stallion/StandardPolice/Flash</flashTexPath>
+        <iconPath>UI/Stallion/LightbarOff</iconPath>
+        <activeIconPath>UI/Stallion/LightbarOn</activeIconPath>
+        <alternateArtwork>
+          <li>
+            <overlayPath>Things/Vehicles/Stallion/BigFootPolice/Lightbar</overlayPath>
+            <flashTexPath>Things/Vehicles/Stallion/BigFootPolice/Flash</flashTexPath>
+          </li>
+        </alternateArtwork>
+      </li>
+    </comps>
+  </Vehicles.VehicleDef>
+  <Vehicles.VehicleBuildDef ParentName="RM_RoadCarBuild">
+    <defName>RM_StallionPolice_Blueprint</defName>
+    <researchPrerequisites>
+      <li>EnginePlus</li>
+      <li>MicroelectronicsBasics</li>
+    </researchPrerequisites>
+    <label>police Stallion</label>
+    <description>Build a police Stallion with standard suspension.</description>
+    <thingToSpawn>RM_StallionPolice</thingToSpawn>
+    <graphicData><texPath>Things/Vehicles/Stallion/StandardPolice/Body</texPath></graphicData>
+  </Vehicles.VehicleBuildDef>
+</Defs>

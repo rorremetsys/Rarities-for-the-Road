@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_TeslaTractionBattery>traction battery</RM_TeslaTractionBattery>
+  <RM_TeslaInverter>power inverter</RM_TeslaInverter>
+  <RM_TeslaNoStorm>No storm charge. Select Battery or wait for lightning under open sky with a full battery.</RM_TeslaNoStorm>
+  <RM_TeslaNoBattery>Not enough battery above the driving reserve. Connect to a charged grid or select Perun's Arrow.</RM_TeslaNoBattery>
+  <RM_TeslaBatteryTip>Select standard discharge. Each shot costs one unit of traction power. The last 20% is reserved for driving. Changing mode cancels the current aim.</RM_TeslaBatteryTip>
+  <RM_TeslaStormTip>Select Perun's Arrow. Each shot uses one storm charge. Each natural thunderstorm strike has a 25% chance to reach one exposed sphere. A bolt restores up to 8 battery units or, if already full, adds one of five storm charges. Switching cancels aim. Charging takes 2 seconds after alignment. The minimum interval between storm shots is 38 seconds, including charging. Range is 12 to 40 cells. The 8-cell blast also hits allies. Mechanoids take 72 damage to the chassis (108 in water). Other targets take 48 damage (72 in water).</RM_TeslaStormTip>
+</LanguageData>

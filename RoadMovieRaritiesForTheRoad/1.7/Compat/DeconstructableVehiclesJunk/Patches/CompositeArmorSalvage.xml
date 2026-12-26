@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[
+      defName="AncientAPC" or defName="VVE_LightArmoredVehicleWreck"
+      or defName="VVEW_HighwaymanWreck" or defName="VVEW_TangoWreck"
+    ]/costList[not(RM_CompositeArmorPlate)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[
+        defName="AncientAPC" or defName="VVE_LightArmoredVehicleWreck"
+        or defName="VVEW_HighwaymanWreck" or defName="VVEW_TangoWreck"
+      ]/costList[not(RM_CompositeArmorPlate)]</xpath>
+      <value>
+        <RM_CompositeArmorPlate>2</RM_CompositeArmorPlate>
+      </value>
+    </match>
+  </Operation>
+
+  <!-- The standard 50% resource return gives two to four plates depending on the tank. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VVEW_BunsenWreck" or defName="VVEW_RoadkillWreck"]/costList[not(RM_CompositeArmorPlate)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VVEW_BunsenWreck" or defName="VVEW_RoadkillWreck"]/costList[not(RM_CompositeArmorPlate)]</xpath>
+      <value><RM_CompositeArmorPlate>4</RM_CompositeArmorPlate></value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="AncientTank" or defName="VVEW_BulldogWreck"]/costList[not(RM_CompositeArmorPlate)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="AncientTank" or defName="VVEW_BulldogWreck"]/costList[not(RM_CompositeArmorPlate)]</xpath>
+      <value><RM_CompositeArmorPlate>6</RM_CompositeArmorPlate></value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="VVE_BattleTankWreck"]/costList[not(RM_CompositeArmorPlate)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/ThingDef[defName="VVE_BattleTankWreck"]/costList[not(RM_CompositeArmorPlate)]</xpath>
+      <value><RM_CompositeArmorPlate>8</RM_CompositeArmorPlate></value>
+    </match>
+  </Operation>
+</Patch>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <SoundDef>
+    <defName>RM_PerunLaunch</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>3</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>Weapon/RocketswarmLauncher/Cast</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>68~74</volumeRange>
+        <pitchRange>0.78~0.87</pitchRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>RM_PerunAirburst</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>4</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>Weapon/RocketswarmLauncher/Explosion</clipFolderPath>
+            <forceToMono>false</forceToMono>
+          </li>
+        </grains>
+        <volumeRange>96~100</volumeRange>
+        <pitchRange>0.83~0.94</pitchRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <FleckDef ParentName="FleckBase_Thrown">
+    <defName>RM_PerunTrail</defName>
+    <graphicData>
+      <texPath>Things/Mote/Smoke</texPath>
+      <shaderType>TransparentPostLight</shaderType>
+      <color>(0.87,0.86,0.83,0.78)</color>
+      <renderInstanced>true</renderInstanced>
+    </graphicData>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <fadeInTime>0</fadeInTime>
+    <solidTime>0.16</solidTime>
+    <fadeOutTime>1.15</fadeOutTime>
+    <growthRate>0.85</growthRate>
+  </FleckDef>
+
+  <FleckDef ParentName="FleckBase_Thrown">
+    <defName>RM_PerunSpark</defName>
+    <graphicData>
+      <texPath>Things/Projectile/Tracer30mm</texPath>
+      <shaderType>TransparentPostLight</shaderType>
+      <renderInstanced>true</renderInstanced>
+    </graphicData>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <solidTime>0.07</solidTime>
+    <fadeOutTime>0.27</fadeOutTime>
+    <growthRate>-1.4</growthRate>
+  </FleckDef>
+
+  <FleckDef ParentName="FleckBase_Thrown">
+    <defName>RM_PerunDebris</defName>
+    <graphicData>
+      <texPath>Things/Mote/ThrownDebris</texPath>
+      <color>(0.28,0.23,0.2,1)</color>
+      <renderInstanced>true</renderInstanced>
+    </graphicData>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <solidTime>0.16</solidTime>
+    <fadeOutTime>0.35</fadeOutTime>
+    <growthRate>-0.3</growthRate>
+  </FleckDef>
+</Defs>

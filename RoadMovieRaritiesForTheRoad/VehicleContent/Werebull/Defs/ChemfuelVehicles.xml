@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <Vehicles.VehicleDef ParentName="RM_RoadCar">
+    <defName>RM_ChemfuelTruck</defName>
+    <label>Werebull</label>
+    <description>A tractor unit for tanker and box semitrailers. The cab seats a driver and a passenger. A supercharger can be fitted on the hood. Fitting a roof-mounted machine gun turns the passenger seat into a gunner’s seat.</description>
+    <thingClass>Motorization.VehiclePawn_Tractor</thingClass>
+    <buildDef>RM_ChemfuelTruck_Blueprint</buildDef>
+    <enabled>Everyone</enabled>
+    <size>(3,6)</size>
+    <statBases>
+      <MarketValue>4300</MarketValue><ArmorRating_Blunt>0.2</ArmorRating_Blunt><ArmorRating_Sharp>0.3</ArmorRating_Sharp>
+      <ArmorRating_Heat>0.8</ArmorRating_Heat><Flammability>0</Flammability>
+    </statBases>
+    <vehicleStats>
+      <Mass>400</Mass><MoveSpeed>8</MoveSpeed><AccelerationRate>0.06</AccelerationRate>
+      <CargoCapacity>800</CargoCapacity><RM_TowingCapacity>4000</RM_TowingCapacity><RepairRate>0.5</RepairRate>
+    </vehicleStats>
+    <race><baseBodySize>3.5</baseBodySize></race>
+    <properties>
+      <diagonalRotation>true</diagonalRotation>
+      <worldSpeedMultiplier>1.2</worldSpeedMultiplier><offRoadMultiplier>1</offRoadMultiplier><winterCost>1</winterCost>
+      <customRoadCosts AssignDefaults="0.3" />
+      <customHillinessCosts><SmallHills>0.4</SmallHills><LargeHills>1.2</LargeHills><Mountainous>2</Mountainous></customHillinessCosts>
+      <roles Inherit="False">
+        <li><key>driver</key><label>driver</label><slots>1</slots><slotsToOperate>1</slotsToOperate>
+          <handlingTypes><li>Movement</li></handlingTypes>
+          <hitbox><cells><li>(-1,0)</li><li>(-1,1)</li></cells></hitbox>
+        </li>
+        <li><key>passenger</key><label>passenger</label><slots>1</slots>
+          <hitbox><cells><li>(1,0)</li><li>(1,1)</li></cells></hitbox>
+        </li>
+      </roles>
+    </properties>
+    <!-- VF restores saved part health by list index. Keep the RM_RoadCar keys and order. -->
+    <components Inherit="False">
+      <li>
+        <key>Engine</key><label>engine</label><health>80</health><depth>Internal</depth>
+        <priorityStatEfficiency>true</priorityStatEfficiency><categories><li>MoveSpeed</li></categories>
+        <hitbox><cells><li>(0,2)</li></cells></hitbox>
+        <reactors>
+          <li Class="Vehicles.Reactor_Explosive">
+            <indicator>VF_Explosive</indicator><chance>0.25</chance><maxHealth>0.2</maxHealth><radius>3</radius><damageDef>Flame</damageDef>
+            <drawOffsets><north>(0,0,1.2)</north><east>(0.85,0,0.45)</east><south>(0,0,-0.5)</south></drawOffsets>
+          </li>
+        </reactors>
+      </li>
+      <li>
+        <key>FrontLeftWheel</key><label>left front wheel</label><health>60</health><depth>External</depth><hitWeight>2</hitWeight>
+        <armor><ArmorRating_Blunt>0</ArmorRating_Blunt><ArmorRating_Sharp>0</ArmorRating_Sharp></armor>
+        <tags><li>Wheel</li></tags><categories><li>MoveSpeed</li></categories>
+        <hitbox><fallthrough>false</fallthrough><cells><li>(-1,2)</li></cells></hitbox>
+      </li>
+      <li>
+        <key>FrontRightWheel</key><label>right front wheel</label><health>60</health><depth>External</depth><hitWeight>2</hitWeight>
+        <armor><ArmorRating_Blunt>0</ArmorRating_Blunt><ArmorRating_Sharp>0</ArmorRating_Sharp></armor>
+        <tags><li>Wheel</li></tags><categories><li>MoveSpeed</li></categories>
+        <hitbox><fallthrough>false</fallthrough><cells><li>(1,2)</li></cells></hitbox>
+      </li>
+      <li>
+        <key>BackLeftWheel</key><label>left rear wheels</label><health>90</health><depth>External</depth><hitWeight>2</hitWeight>
+        <armor><ArmorRating_Blunt>0</ArmorRating_Blunt><ArmorRating_Sharp>0</ArmorRating_Sharp></armor>
+        <tags><li>Wheel</li></tags><categories><li>MoveSpeed</li></categories>
+        <hitbox><fallthrough>false</fallthrough><cells><li>(-1,-2)</li></cells></hitbox>
+      </li>
+      <li>
+        <key>BackRightWheel</key><label>right rear wheels</label><health>90</health><depth>External</depth><hitWeight>2</hitWeight>
+        <armor><ArmorRating_Blunt>0</ArmorRating_Blunt><ArmorRating_Sharp>0</ArmorRating_Sharp></armor>
+        <tags><li>Wheel</li></tags><categories><li>MoveSpeed</li></categories>
+        <hitbox><fallthrough>false</fallthrough><cells><li>(1,-2)</li></cells></hitbox>
+      </li>
+      <li>
+        <key>FrontLeftSuspension</key><label>left front suspension</label><health>60</health><depth>Internal</depth>
+        <categories><li>MoveSpeed</li></categories><hitbox><cells><li>(-1,2)</li></cells></hitbox>
+      </li>
+      <li>
+        <key>FrontRightSuspension</key><label>right front suspension</label><health>60</health><depth>Internal</depth>
+        <categories><li>MoveSpeed</li></categories><hitbox><cells><li>(1,2)</li></cells></hitbox>
+      </li>
+      <li>
+        <key>BackLeftSuspension</key><label>left rear suspension</label><health>80</health><depth>Internal</depth>
+        <categories><li>MoveSpeed</li></categories><hitbox><cells><li>(-1,-2)</li></cells></hitbox>
+      </li>
+      <li>
+        <key>BackRightSuspension</key><label>right rear suspension</label><health>80</health><depth>Internal</depth>
+        <categories><li>MoveSpeed</li></categories><hitbox><cells><li>(1,-2)</li></cells></hitbox>
+      </li>
+      <li>
+        <key>Gearbox</key><label>gearbox</label><health>45</health><depth>Internal</depth>
+        <categories><li>MoveSpeed</li></categories><hitbox><cells><li>(0,2)</li><li>(0,1)</li></cells></hitbox>
+      </li>
+      <li>
+        <key>LeftSidePanel</key><label>left side panel</label><health>90</health><depth>External</depth><hitWeight>3</hitWeight>
+        <hitbox><side>Left</side></hitbox>
+      </li>
+      <li>
+        <key>RightSidePanel</key><label>right side panel</label><health>90</health><depth>External</depth><hitWeight>3</hitWeight>
+        <hitbox><side>Right</side></hitbox>
+      </li>
+      <li>
+        <key>Chemtank</key><label>fuel tank</label><health>40</health><depth>Internal</depth>
+        <hitbox><cells><li>(-1,0)</li><li>(1,0)</li></cells></hitbox>
+        <reactors>
+          <li Class="Vehicles.Reactor_FuelLeak" />
+          <li Class="Vehicles.Reactor_Explosive">
+            <indicator>VF_Explosive</indicator><chance>0.25</chance><maxHealth>0.2</maxHealth><radius>3</radius><damageDef>Flame</damageDef>
+          </li>
+        </reactors>
+      </li>
+      <li>
+        <key>FrontBumper</key><label>front bumper</label><health>100</health><depth>External</depth><hitWeight>5</hitWeight>
+        <hitbox><side>Front</side></hitbox>
+      </li>
+      <li>
+        <key>RearBumper</key><label>rear bumper</label><health>100</health><depth>External</depth><hitWeight>5</hitWeight>
+        <hitbox><side>Back</side></hitbox>
+      </li>
+      <li><key>Upholstery</key><label>upholstery</label><health>30</health><depth>Internal</depth></li>
+      <li><key>Dashboard</key><label>dashboard</label><health>45</health><depth>Internal</depth></li>
+      <li><key>SteeringWheel</key><label>steering wheel</label><health>20</health><depth>Internal</depth></li>
+      <li><key>Alternator</key><label>alternator</label><health>20</health><depth>Internal</depth></li>
+      <li>
+        <key>Hood</key><label>hood</label><health>90</health><depth>External</depth><hitWeight>3</hitWeight>
+        <hitbox><from>(-1,2)</from><to>(1,3)</to></hitbox>
+      </li>
+      <li>
+        <key>Roof</key><label>roof</label><health>90</health><depth>External</depth>
+        <hitbox><side>Body</side></hitbox>
+      </li>
+      <li>
+        <key>MiddleLeftWheel</key><label>left middle wheels</label><health>90</health><depth>External</depth><hitWeight>2</hitWeight>
+        <armor><ArmorRating_Blunt>0</ArmorRating_Blunt><ArmorRating_Sharp>0</ArmorRating_Sharp></armor>
+        <tags><li>Wheel</li></tags><categories><li>MoveSpeed</li></categories>
+        <hitbox><fallthrough>false</fallthrough><cells><li>(-1,-1)</li></cells></hitbox>
+      </li>
+      <li>
+        <key>MiddleRightWheel</key><label>right middle wheels</label><health>90</health><depth>External</depth><hitWeight>2</hitWeight>
+        <armor><ArmorRating_Blunt>0</ArmorRating_Blunt><ArmorRating_Sharp>0</ArmorRating_Sharp></armor>
+        <tags><li>Wheel</li></tags><categories><li>MoveSpeed</li></categories>
+        <hitbox><fallthrough>false</fallthrough><cells><li>(1,-1)</li></cells></hitbox>
+      </li>
+      <li>
+        <key>MiddleLeftSuspension</key><label>left middle suspension</label><health>80</health><depth>Internal</depth>
+        <categories><li>MoveSpeed</li></categories><hitbox><cells><li>(-1,-1)</li></cells></hitbox>
+      </li>
+      <li>
+        <key>MiddleRightSuspension</key><label>right middle suspension</label><health>80</health><depth>Internal</depth>
+        <categories><li>MoveSpeed</li></categories><hitbox><cells><li>(1,-1)</li></cells></hitbox>
+      </li>
+    </components>
+    <graphicData>
+      <texPath>Things/Vehicles/ChemfuelTruck/Regular/Body</texPath>
+      <graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+      <shaderType>CutoutComplexPattern</shaderType>
+      <drawSize>(5,9)</drawSize>
+      <color>(235,235,230)</color>
+    </graphicData>
+    <drawProperties><graphicOverlays>
+      <li>
+        <identifier>RM_ChemfuelCab</identifier>
+        <graphicData>
+          <texPath>Things/Vehicles/ChemfuelTruck/Regular/Cab</texPath>
+          <graphicClass>Vehicles.Graphic_Vehicle</graphicClass><shaderType>CutoutComplexPattern</shaderType>
+          <drawSize>(5,9)</drawSize><layer>18</layer>
+        </graphicData>
+      </li>
+    </graphicOverlays></drawProperties>
+    <comps>
+      <li Class="RoadMovie.Lighting.CompProperties_VehicleRoadLights">
+        <bodies>
+          <li>
+            <bodyPath>Things/Vehicles/ChemfuelTruck/Regular/Body</bodyPath>
+            <optics>RM_WerebullHeadlamps</optics>
+            <lightFolder>Things/Vehicles/ChemfuelTruck/Lights</lightFolder>
+            <alternateBodyPaths><li>Things/Vehicles/ChemfuelTruck/Raider/Body</li></alternateBodyPaths>
+            <cabLightLayer>19</cabLightLayer>
+          </li>
+        </bodies>
+      </li>
+      <li Class="RoadMovie.BuggyTrailers.CompProperties_VehicleStartingExhaust">
+        <smoke>RM_WerebullDieselSmoke</smoke>
+        <!-- Centres of the two open stack lips in sprite space, in VF Rot8 order. -->
+        <outlets>
+          <li><left>(-0.791376,0.444931)</left><right>(0.791376,0.444931)</right></li>
+          <li><left>(-0.665088,1.545501)</left><right>(-0.665088,0.191935)</right></li>
+          <li><left>(0.791376,1.522040)</left><right>(-0.791376,1.522040)</right></li>
+          <li><left>(0.665088,0.191935)</left><right>(0.665088,1.545501)</right></li>
+          <li><left>(-0.022645,1.433819)</left><right>(0.108262,-0.018027)</right></li>
+          <li><left>(-1.197514,1.323802)</left><right>(-1.328421,-0.128043)</right></li>
+          <li><left>(1.328420,-0.128043)</left><right>(1.197514,1.323803)</right></li>
+          <li><left>(-0.108262,-0.018027)</left><right>(0.022645,1.433819)</right></li>
+        </outlets>
+      </li>
+      <li Class="Vehicles.CompProperties_FueledTravel">
+        <fuelType>Chemfuel</fuelType><leakDef>Filth_Fuel</leakDef>
+        <fuelConsumptionRate>20</fuelConsumptionRate><fuelConsumptionWorldMultiplier>0.5</fuelConsumptionWorldMultiplier><fuelCapacity>200</fuelCapacity>
+      </li>
+      <li Class="Vehicles.CompProperties_VehicleTurrets"><turrets /></li>
+      <li Class="RoadMovie.CompProperties_MountedTankerLoading"><trailers><li>RM_ChemfuelTanker</li><li>RM_WerebullSemiTrailer</li></trailers></li>
+      <li Class="Vehicles.CompProperties_UpgradeTree">
+        <def>RM_ChemfuelTruck_Upgrades</def><compClass>RoadMovie.VehicleRefits.LayeredBodyTree</compClass>
+      </li>
+      <li Class="Motorization.CompProperties_TrailerMount">
+        <supportedType><li>RM_ChemfuelFifthWheel</li></supportedType>
+        <flipWhenTrailer>false</flipWhenTrailer>
+        <pivotNorth>(0.000000,0.050000,-1.758922)</pivotNorth>
+        <pivotEast>(-1.847070,0.050000,-0.232537)</pivotEast>
+        <pivotSouth>(0.000000,0.050000,1.232406)</pivotSouth>
+        <pivotWest>(1.847070,0.050000,-0.232537)</pivotWest>
+        <pivotNorthEast>(-1.243746,0.050000,-1.243746)</pivotNorthEast>
+        <pivotSouthEast>(-0.871443,0.050000,0.871443)</pivotSouthEast>
+        <pivotSouthWest>(0.871443,0.050000,0.871443)</pivotSouthWest>
+        <pivotNorthWest>(1.243746,0.050000,-1.243746)</pivotNorthWest>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="RoadMovie.TrafficTrailer" MayRequire="korvet.roadmovie">
+        <trailer>RM_ChemfuelTanker</trailer>
+        <chance>1</chance>
+      </li>
+      <li Class="RoadMovie.BuggyTrailers.DiagonalHitch">
+        <drawPivotNorthEast>(-1.306075,0.050000,-1.337183)</drawPivotNorthEast>
+        <drawPivotSouthEast>(-1.306075,0.050000,0.842877)</drawPivotSouthEast>
+        <drawPivotSouthWest>(1.306075,0.050000,0.842877)</drawPivotSouthWest>
+        <drawPivotNorthWest>(1.306075,0.050000,-1.337183)</drawPivotNorthWest>
+      </li>
+    </modExtensions>
+  </Vehicles.VehicleDef>
+  <Vehicles.VehicleBuildDef ParentName="RM_RoadCarBuild">
+    <defName>RM_ChemfuelTruck_Blueprint</defName>
+    <researchPrerequisites>
+      <li>EnginePlus</li>
+      <li>Fabrication</li>
+    </researchPrerequisites>
+    <label>Werebull</label>
+    <description>A tractor unit for a semitrailer. The cab seats a driver and a passenger.</description>
+    <thingToSpawn>RM_ChemfuelTruck</thingToSpawn>
+    <size>(3,6)</size>
+    <statBases><WorkToBuild>90000</WorkToBuild></statBases>
+    <graphicData><texPath>Things/Vehicles/ChemfuelTruck/Regular/Body</texPath><graphicClass>Graphic_Multi</graphicClass><drawSize>(5,9)</drawSize></graphicData>
+    <costList Inherit="False">
+      <EngineHeavy>1</EngineHeavy>
+      <ComponentWheelTire>10</ComponentWheelTire>
+      <ComponentFuelTank>1</ComponentFuelTank>
+      <ComponentTransmission>1</ComponentTransmission>
+      <Steel>540</Steel>
+      <ComponentIndustrial>21</ComponentIndustrial>
+      <Silver>6</Silver>
+    </costList>
+  </Vehicles.VehicleBuildDef>
+  <Vehicles.VehicleDef ParentName="BaseVehiclePawn">
+    <defName>RM_ChemfuelTanker</defName>
+    <label>Werebull tanker</label>
+    <description>A three-axle tanker for chemfuel and other liquids. It carries one type of liquid at a time. Empty the tank completely before switching liquids. The tanker can be transferred to another tractor with its cargo still aboard.</description>
+    <thingClass>Motorization.VehiclePawn_Trailer</thingClass>
+    <buildDef>RM_ChemfuelTanker_Blueprint</buildDef>
+    <enabled>Player</enabled>
+    <vehicleCategory>Transport</vehicleCategory>
+    <size>(3,8)</size><fillPercent>1</fillPercent>
+    <vehicleStats><Mass>400</Mass><MoveSpeed>0.5</MoveSpeed><CargoCapacity>2000</CargoCapacity><RepairRate>1</RepairRate></vehicleStats>
+    <statBases><MarketValue>2050</MarketValue><Flammability>0.2</Flammability><MaxHitPoints>400</MaxHitPoints></statBases>
+    <properties><diagonalRotation>true</diagonalRotation></properties>
+    <components>
+      <li><key>Tank</key><label>tank shell</label><health>240</health><depth>External</depth><hitbox><side>Body</side><fallthrough>true</fallthrough></hitbox></li>
+      <li><key>WheelsLeft</key><label>left wheels</label><health>100</health><depth>External</depth><hitbox><side>Left</side></hitbox></li>
+      <li><key>WheelsRight</key><label>right wheels</label><health>100</health><depth>External</depth><hitbox><side>Right</side></hitbox></li>
+      <li><key>Kingpin</key><label>kingpin</label><health>110</health><depth>External</depth><hitbox><side>Front</side></hitbox></li>
+    </components>
+    <graphicData>
+      <texPath>Things/Vehicles/ChemfuelTruck/Regular/Tanker</texPath>
+      <graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+      <shaderType>CutoutComplexPattern</shaderType>
+      <drawSize>(6,11)</drawSize>
+      <color>(235,235,230)</color>
+    </graphicData>
+    <comps>
+      <li Class="Motorization.CompProperties_TrailerMount">
+        <supportedType><li>RM_ChemfuelFifthWheel</li></supportedType>
+        <flipWhenTrailer>false</flipWhenTrailer>
+        <pivotNorth>(0.000000,0.000000,2.095487)</pivotNorth>
+        <pivotEast>(2.912930,0.000000,-0.232537)</pivotEast>
+        <pivotSouth>(0.000000,0.000000,-2.622001)</pivotSouth>
+        <pivotWest>(-2.912930,0.000000,-0.232537)</pivotWest>
+        <pivotNorthEast>(1.481733,0.000000,1.481733)</pivotNorthEast>
+        <pivotSouthEast>(1.854035,0.000000,-1.854035)</pivotSouthEast>
+        <pivotSouthWest>(-1.854035,0.000000,-1.854035)</pivotSouthWest>
+        <pivotNorthWest>(-1.481733,0.000000,1.481733)</pivotNorthWest>
+      </li>
+      <li Class="Vehicles.CompProperties_UpgradeTree"><def>RM_ChemfuelTanker_Upgrades</def><compClass>RoadMovie.VehicleRefits.RefitUpgradeTree</compClass></li>
+      <li><compClass>RoadMovie.TankerGauge</compClass></li>
+      <li MayRequireAnyOf="Dubwise.DubsBadHygiene,Dubwise.Rimefeller"><compClass>RoadMovie.TankerPump</compClass></li>
+    </comps>
+    <modExtensions>
+      <li Class="RoadMovie.TankerLiquids">
+        <liquids>
+          <li>Chemfuel</li>
+          <li MayRequire="Dubwise.Rimefeller">OilBarrel</li>
+        </liquids>
+      </li>
+      <li Class="RoadMovie.BuggyTrailers.DiagonalHitch">
+        <drawPivotNorthEast>(2.059752,0.000000,1.471883)</drawPivotNorthEast>
+        <drawPivotSouthEast>(2.059752,0.000000,-1.966190)</drawPivotSouthEast>
+        <drawPivotSouthWest>(-2.059752,0.000000,-1.966190)</drawPivotSouthWest>
+        <drawPivotNorthWest>(-2.059752,0.000000,1.471883)</drawPivotNorthWest>
+      </li>
+    </modExtensions>
+  </Vehicles.VehicleDef>
+  <Vehicles.VehicleBuildDef ParentName="RM_BuggyTrailerBlueprint">
+    <defName>RM_ChemfuelTanker_Blueprint</defName>
+    <researchPrerequisites>
+      <li>EnginePlus</li>
+      <li>Fabrication</li>
+    </researchPrerequisites>
+    <label>Werebull tanker</label>
+    <description>A three-axle tanker for chemfuel and other liquids. It carries one type of liquid at a time. Empty the tank completely before switching liquids. The tanker can be transferred to another tractor with its cargo still aboard.</description>
+    <thingToSpawn>RM_ChemfuelTanker</thingToSpawn>
+    <size>(3,8)</size>
+    <graphicData><texPath>Things/Vehicles/ChemfuelTruck/Regular/Tanker</texPath><graphicClass>Graphic_Multi</graphicClass><drawSize>(6,11)</drawSize></graphicData>
+    <costList Inherit="False">
+      <ComponentWheelTire>12</ComponentWheelTire>
+      <Steel>380</Steel>
+      <ComponentIndustrial>11</ComponentIndustrial>
+      <Silver>3</Silver>
+    </costList>
+  </Vehicles.VehicleBuildDef>
+  <FleckDef ParentName="FleckBase_Thrown">
+    <defName>RM_WerebullDieselSmoke</defName>
+    <graphicData>
+      <texPath>Things/Mote/Smoke</texPath>
+      <renderInstanced>true</renderInstanced>
+    </graphicData>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <fadeInTime>0.045</fadeInTime>
+    <solidTime>0.18</solidTime>
+    <fadeOutTime>0.90</fadeOutTime>
+    <growthRate>0.85</growthRate>
+  </FleckDef>
+</Defs>

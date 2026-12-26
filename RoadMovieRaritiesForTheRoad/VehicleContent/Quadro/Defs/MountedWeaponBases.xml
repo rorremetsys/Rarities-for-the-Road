@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <Vehicles.VehicleTurretDef Name="RM_QuadroWeaponBase" ParentName="VehicleTurretBase" Abstract="True">
+    <turretType>Rotatable</turretType>
+    <restrictionType>RoadMovie.Quadro.QuadroFireRestriction</restrictionType>
+    <graphicData>
+      <graphicClass>Vehicles.Graphic_Turret</graphicClass>
+      <shaderType>CutoutComplexPattern</shaderType>
+      <drawSize>(4,4)</drawSize>
+    </graphicData>
+    <rotationSpeed>2</rotationSpeed>
+    <projectileOffset>0.9</projectileOffset>
+    <genericAmmo>true</genericAmmo>
+    <chargePerAmmoCount>1</chargePerAmmoCount>
+  </Vehicles.VehicleTurretDef>
+  <Vehicles.VehicleTurretDef Name="RM_MountedKord" ParentName="RM_QuadroWeaponBase" Abstract="True">
+    <label>Kord</label>
+    <description>A heavy machine gun. It can fire on the move at reduced accuracy.</description>
+    <restrictionType>RoadMovie.Quadro.MobileFireRestriction</restrictionType>
+    <projectile>RM_HeavyMachineGunBullet</projectile>
+    <shotSound>GunShotA</shotSound>
+    <minRange>0</minRange>
+    <maxRange>37.9</maxRange>
+    <warmUpTimer>1.4</warmUpTimer>
+    <reloadTimer>4</reloadTimer>
+    <magazineCapacity>50</magazineCapacity>
+    <ammunition><thingDefs><li>Steel</li></thingDefs></ammunition>
+    <fireModes>
+      <li>
+        <label>burst</label>
+        <texPath>UI/Gizmos/FireRate_Burst</texPath>
+        <shotsPerBurst>5</shotsPerBurst>
+        <ticksBetweenShots>6</ticksBetweenShots>
+        <ticksBetweenBursts>34</ticksBetweenBursts>
+        <accuracyTouch>0.85</accuracyTouch><accuracyShort>0.78</accuracyShort>
+        <accuracyMedium>0.64</accuracyMedium><accuracyLong>0.50</accuracyLong>
+      </li>
+    </fireModes>
+  </Vehicles.VehicleTurretDef>
+  <Vehicles.VehicleTurretDef Name="RM_MountedCarlGustaf" ParentName="RM_QuadroWeaponBase" Abstract="True">
+    <label>Carl Gustaf</label>
+    <description>A recoilless rifle. The vehicle must stop to fire.</description>
+    <projectile>RM_CarlGustafRound</projectile>
+    <shotSound>InfernoCannon_Fire</shotSound>
+    <minRange>4</minRange>
+    <maxRange>31.9</maxRange>
+    <warmUpTimer>2.05</warmUpTimer>
+    <reloadTimer>5.6</reloadTimer>
+    <magazineCapacity>1</magazineCapacity>
+    <ammunition><thingDefs><li>Shell_HighExplosive</li></thingDefs></ammunition>
+    <fireModes>
+      <li>
+        <label>single shot</label>
+        <texPath>UI/Gizmos/FireRate_Single</texPath>
+        <shotsPerBurst>1</shotsPerBurst>
+        <ticksBetweenShots>1</ticksBetweenShots>
+        <ticksBetweenBursts>90</ticksBetweenBursts>
+        <accuracyTouch>0.94</accuracyTouch><accuracyShort>0.90</accuracyShort>
+        <accuracyMedium>0.84</accuracyMedium><accuracyLong>0.76</accuracyLong>
+      </li>
+    </fireModes>
+  </Vehicles.VehicleTurretDef>
+  <Vehicles.VehicleTurretDef Name="RM_MountedFagot" ParentName="RM_QuadroWeaponBase" Abstract="True">
+    <label>Fagot ATGM</label>
+    <description>An anti-tank guided missile. The gunner must keep the target in sight to guide the missile. The vehicle must stop to fire.</description>
+    <projectile>RM_FagotMissile</projectile>
+    <shotSound>InfernoCannon_Fire</shotSound>
+    <minRange>5</minRange>
+    <maxRange>47.9</maxRange>
+    <warmUpTimer>1.5</warmUpTimer>
+    <reloadTimer>4.8</reloadTimer>
+    <magazineCapacity>1</magazineCapacity>
+    <ammunition><thingDefs><li>Shell_HighExplosive</li></thingDefs></ammunition>
+    <fireModes>
+      <li>
+        <label>single shot</label>
+        <texPath>UI/Gizmos/FireRate_Single</texPath>
+        <shotsPerBurst>1</shotsPerBurst>
+        <ticksBetweenShots>1</ticksBetweenShots>
+        <ticksBetweenBursts>90</ticksBetweenBursts>
+        <accuracyTouch>0.94</accuracyTouch><accuracyShort>0.90</accuracyShort>
+        <accuracyMedium>0.84</accuracyMedium><accuracyLong>0.76</accuracyLong>
+      </li>
+    </fireModes>
+  </Vehicles.VehicleTurretDef>
+</Defs>

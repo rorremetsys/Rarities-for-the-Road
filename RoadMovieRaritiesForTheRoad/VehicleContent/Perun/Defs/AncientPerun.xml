@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="NonDeconstructibleAncientBuildingBase">
+    <defName>RM_AncientPerun</defName>
+    <label>ancient assault tank</label>
+    <description>The wreck of a light assault tank from the ancient wars against the mechanoids. It can be restored to a working Perun.</description>
+    <rotatable>false</rotatable>
+    <graphicData>
+      <texPath>Things/Building/Ruins/RuinedPerun</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <!-- Preserve edge coverage and write depth so the volume shadow stays below the hull. -->
+      <shaderType>CutoutFlying</shaderType>
+      <drawSize>(6.25,6.25)</drawSize>
+      <shadowData>
+        <volume>(3.58,0.32,2.01)</volume>
+        <offset>(-0.13,0,-0.27)</offset>
+      </shadowData>
+    </graphicData>
+    <size>(5,4)</size>
+    <fillPercent>0.5</fillPercent>
+    <castEdgeShadows>false</castEdgeShadows>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <statBases>
+      <MaxHitPoints>2000</MaxHitPoints>
+    </statBases>
+    <!-- Restoration and salvage patches can run in either order. -->
+    <comps />
+    <killedLeavings>
+      <ChunkSlagSteel>6</ChunkSlagSteel>
+    </killedLeavings>
+  </ThingDef>
+</Defs>

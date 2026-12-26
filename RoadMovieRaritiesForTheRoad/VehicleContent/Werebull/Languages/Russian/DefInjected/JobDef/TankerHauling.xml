@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_ConnectTankerHose.reportString>подсоединяет шланг цистерны.</RM_ConnectTankerHose.reportString>
+  <RM_FillTankerCan.reportString>набирает канистру из цистерны.</RM_FillTankerCan.reportString>
+  <RM_LoadMountedTanker.reportString>загружает TargetA в полуприцеп тягача TargetB.</RM_LoadMountedTanker.reportString>
+</LanguageData>

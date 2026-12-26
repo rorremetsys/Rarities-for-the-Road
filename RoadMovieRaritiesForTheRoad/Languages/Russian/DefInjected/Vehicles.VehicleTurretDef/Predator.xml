@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_PredatorBowTurret.label>спаренный носовой огнемёт</RM_PredatorBowTurret.label>
+  <RM_PredatorBowTurret.description>Носовой стрелок управляет спаренным огнемётом.</RM_PredatorBowTurret.description>
+  <RM_PredatorBowTurret.fireModes.0.label>парные струи</RM_PredatorBowTurret.fireModes.0.label>
+  <RM_PredatorBowMachineGunTurret.label>спаренный носовой пулемёт</RM_PredatorBowMachineGunTurret.label>
+  <RM_PredatorBowMachineGunTurret.description>Носовой стрелок ведёт огонь очередями, чередуя стволы.</RM_PredatorBowMachineGunTurret.description>
+  <RM_PredatorBowMachineGunTurret.fireModes.0.label>поочерёдная очередь</RM_PredatorBowMachineGunTurret.fireModes.0.label>
+  <RM_PredatorDorsalTurret.label>спаренная 30-мм автопушка</RM_PredatorDorsalTurret.label>
+  <RM_PredatorDorsalTurret.description>Кормовой стрелок управляет двуствольной 30-мм автопушкой.</RM_PredatorDorsalTurret.description>
+  <RM_PredatorDorsalTurret.fireModes.0.label>поочерёдный огонь</RM_PredatorDorsalTurret.fireModes.0.label>
+  <RM_PredatorDorsalTurretExpanded.label>спаренная 30-мм автопушка</RM_PredatorDorsalTurretExpanded.label>
+  <RM_PredatorDorsalTurretExpanded.description>Кормовой стрелок управляет двуствольной 30-мм автопушкой.</RM_PredatorDorsalTurretExpanded.description>
+  <RM_PredatorDorsalTurretExpanded.fireModes.0.label>поочерёдный огонь</RM_PredatorDorsalTurretExpanded.fireModes.0.label>
+  <RM_PredatorPlasmaLanceTurret.label>Плазменное Копьё</RM_PredatorPlasmaLanceTurret.label>
+  <RM_PredatorPlasmaLanceTurret.description>Кормовой стрелок заряжает копьё 1,5 секунды. Быстрый сгусток плазмы испаряет ткани при попадании и создаёт тепловую волну. Жар может поджечь живых существ и горючие предметы, в том числе зацепить союзников. Охлаждение занимает 3 секунды. Каждый выстрел расходует единицу заряда батареи машины. Не менее 20% остаётся на движение.</RM_PredatorPlasmaLanceTurret.description>
+  <RM_PredatorPlasmaLanceTurret.fireModes.0.label>одиночный импульс</RM_PredatorPlasmaLanceTurret.fireModes.0.label>
+</LanguageData>

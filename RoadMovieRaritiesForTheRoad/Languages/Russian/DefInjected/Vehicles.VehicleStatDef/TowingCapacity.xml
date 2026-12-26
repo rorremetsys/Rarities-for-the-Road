@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_TowingCapacity.label>допустимая масса полуприцепа</RM_TowingCapacity.label>
+  <RM_TowingCapacity.description>Предельная масса полуприцепа вместе с грузом. Для буксировки на тросе действует отдельное ограничение.</RM_TowingCapacity.description>
+  <RM_TowingCapacity.formatString>{0} кг</RM_TowingCapacity.formatString>
+</LanguageData>

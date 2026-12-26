@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- The trailer owns the artwork, hit points and footprint. Only the work
+       surface is registered here so vanilla cooks and haulers can reserve it. -->
+  <ThingDef>
+    <defName>RM_BuggyFieldStove</defName>
+    <label>field kitchen</label>
+    <description>A wood-fired stove on a light trailer. Detach the trailer to cook.</description>
+    <thingClass>RoadMovie.BuggyTrailers.FieldStove</thingClass>
+    <category>Building</category>
+    <drawerType>None</drawerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <useHitPoints>false</useHitPoints>
+    <selectable>false</selectable>
+    <passability>Standable</passability>
+    <surfaceType>Item</surfaceType>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <building>
+      <isEdifice>false</isEdifice>
+      <isTargetable>false</isTargetable>
+      <deconstructible>false</deconstructible>
+      <isMealSource>true</isMealSource>
+      <heatPerTickWhileWorking>0.10</heatPerTickWhileWorking>
+      <workTableRoomRole>Kitchen</workTableRoomRole>
+      <workTableNotInRoomRoleFactor>0.8</workTableNotInRoomRoleFactor>
+    </building>
+    <comps>
+      <li Class="CompProperties_Refuelable">
+        <fuelConsumptionRate>160</fuelConsumptionRate>
+        <fuelCapacity>50</fuelCapacity>
+        <fuelFilter>
+          <thingDefs><li>WoodLog</li></thingDefs>
+        </fuelFilter>
+        <consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed>
+        <showAllowAutoRefuelToggle>true</showAllowAutoRefuelToggle>
+        <canEjectFuel>true</canEjectFuel>
+        <drawOutOfFuelOverlay>false</drawOutOfFuelOverlay>
+      </li>
+    </comps>
+  </ThingDef>
+</Defs>

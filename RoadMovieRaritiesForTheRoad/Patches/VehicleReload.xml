@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_PredatorBowTurret" or defName="RM_PredatorBowMachineGunTurret"]</xpath>
+    <value>
+      <li Class="RoadMovie.Integrations.VehicleBeltFeed"><gunnerRole>bowGunner</gunnerRole></li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_BuggyTrailerArmored_Cupola" or defName="RM_BuggyTrailerRaiderArmored_Cupola"]</xpath>
+    <value>
+      <li Class="RoadMovie.Integrations.VehicleBeltFeed"><gunnerRole>RM_BuggyTrailerGunner</gunnerRole></li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_QuadroKord" or defName="RM_QuadroCarlGustaf" or defName="RM_QuadroFagot"]</xpath>
+    <value>
+      <li Class="RoadMovie.Integrations.VehicleReload"><gunnerRole>RM_QuadroGunner</gunnerRole></li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_AshigaruMG" or defName="RM_AshigaruCarlGustaf" or defName="RM_AshigaruFagot"]</xpath>
+    <value>
+      <li Class="RoadMovie.Integrations.VehicleReload"><gunnerRole>RM_AshigaruGunner</gunnerRole></li>
+    </value>
+  </Operation>
+</Patch>

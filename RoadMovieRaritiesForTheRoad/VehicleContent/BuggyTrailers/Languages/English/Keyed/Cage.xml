@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_BuggyCageSpace>Cage space used: {0} / {1}</RM_BuggyCageSpace>
+  <RM_BuggyCageFull>There is not enough room for this load. The cage holds {1} spaces, with {0} already occupied. Reduce the order or unload an occupant.</RM_BuggyCageFull>
+  <RM_TrailerRemoveTurretFirst>Remove the turret before removing its armored van body.</RM_TrailerRemoveTurretFirst>
+  <RM_TrailerClearCage>Unload the cage and cancel outstanding pawn loading orders before removing it.</RM_TrailerClearCage>
+  <RM_TrailerClearGunner>Disembark the gunner and cancel any order to board the turret before removing it.</RM_TrailerClearGunner>
+  <RM_TrailerCageNoFreight>The cage carries people and animals only.</RM_TrailerCageNoFreight>
+  <RM_TrailerClearFreight>Unload the freight and cancel outstanding freight orders before fitting the cage.</RM_TrailerClearFreight>
+  <RM_TrailerSeatsFull>The trailer seats {1} people. {0} are aboard. Free a place or cancel a boarding order.</RM_TrailerSeatsFull>
+  <RM_TrailerClearSeats>Unload the passengers and cancel their boarding or loading orders before removing this body.</RM_TrailerClearSeats>
+  <RM_TrailerFreeGunnerSeat>Free one passenger place and cancel any order to occupy it before fitting the turret.</RM_TrailerFreeGunnerSeat>
+  <RM_TrailerFreightLimit>This body allows {0} kg of freight. Unload the excess or reduce the loading order.</RM_TrailerFreightLimit>
+</LanguageData>

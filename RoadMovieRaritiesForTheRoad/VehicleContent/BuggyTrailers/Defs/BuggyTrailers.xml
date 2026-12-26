@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <Vehicles.VehicleTurretDef Name="RM_RoadMountBase" ParentName="VehicleTurretBase" Abstract="True">
+    <turretType>Rotatable</turretType>
+    <shotSound>GunShotA</shotSound>
+    <projectile>Bullet_MiniTurret</projectile>
+    <reloadTimer>2.4</reloadTimer>
+    <warmUpTimer>1.2</warmUpTimer>
+    <chargePerAmmoCount>0.25</chargePerAmmoCount>
+    <magazineCapacity>75</magazineCapacity>
+    <genericAmmo>true</genericAmmo>
+    <rotationSpeed>2</rotationSpeed>
+    <projectileOffset>2.1</projectileOffset>
+    <projectileShifting>
+      <li>0.2</li>
+      <li>-0.2</li>
+    </projectileShifting>
+    <maxRange>28.9</maxRange>
+    <recoil>
+      <distanceTotal>0.15</distanceTotal>
+      <distancePerTick>0.05</distancePerTick>
+      <speedMultiplierPostRecoil>0.1</speedMultiplierPostRecoil>
+    </recoil>
+    <attachProjectileFlag MayRequire="oskarpotocki.vanillavehiclesexpanded">VVE_ArmoredVehicle</attachProjectileFlag>
+    <fireModes>
+      <li>
+        <shotsPerBurst>4</shotsPerBurst>
+        <ticksBetweenShots>6</ticksBetweenShots>
+        <ticksBetweenBursts>60</ticksBetweenBursts>
+        <label>burst</label>
+        <texPath>UI/Gizmos/FireRate_Burst</texPath>
+        <accuracyTouch>0.77</accuracyTouch>
+        <accuracyShort>0.7</accuracyShort>
+        <accuracyMedium>0.45</accuracyMedium>
+        <accuracyLong>0.24</accuracyLong>
+      </li>
+    </fireModes>
+    <ammunition>
+      <thingDefs>
+        <li>Steel</li>
+      </thingDefs>
+    </ammunition>
+  </Vehicles.VehicleTurretDef>
+  <Vehicles.VehicleDef ParentName="BaseVehiclePawn" Name="RM_BuggyTrailerBase" Abstract="True">
+    <thingClass>RoadMovie.BuggyTrailers.BuggyTrailer</thingClass>
+    <size>(2,4)</size>
+    <vehicleCategory>Transport</vehicleCategory>
+    <fillPercent>1</fillPercent>
+    <enabled>Player</enabled>
+    <vehicleStats>
+      <Mass>50</Mass>
+      <MoveSpeed>0.5</MoveSpeed>
+      <CargoCapacity>320</CargoCapacity>
+      <RepairRate>1</RepairRate>
+    </vehicleStats>
+    <statBases>
+      <MarketValue>675</MarketValue>
+      <Flammability>0.15</Flammability>
+      <MaxHitPoints>250</MaxHitPoints>
+    </statBases>
+    <properties>
+      <diagonalRotation>true</diagonalRotation>
+    </properties>
+    <components>
+      <li>
+        <key>Frame</key>
+        <label>trailer frame</label>
+        <health>100</health>
+        <depth>External</depth>
+        <hitbox>
+          <side>Body</side>
+          <fallthrough>true</fallthrough>
+        </hitbox>
+      </li>
+      <li>
+        <key>WheelsLeft</key>
+        <label>left wheels</label>
+        <health>100</health>
+        <depth>External</depth>
+        <hitbox>
+          <side>Left</side>
+        </hitbox>
+      </li>
+      <li>
+        <key>WheelsRight</key>
+        <label>right wheels</label>
+        <health>100</health>
+        <depth>External</depth>
+        <hitbox>
+          <side>Right</side>
+        </hitbox>
+      </li>
+      <li>
+        <key>Drawbar</key>
+        <label>drawbar</label>
+        <health>100</health>
+        <depth>External</depth>
+        <hitbox>
+          <side>Front</side>
+        </hitbox>
+      </li>
+    </components>
+    <comps>
+      <li Class="Motorization.CompProperties_TrailerMount">
+        <supportedType>
+          <li>RM_BuggyDrawbar</li>
+          <li>lowTrailerMount</li>
+        </supportedType>
+        <flipWhenTrailer>false</flipWhenTrailer>
+        <pivotEast>(2.779106,0,-0.316845)</pivotEast>
+        <pivotWest>(-2.779106,0,-0.316845)</pivotWest>
+        <pivotNorth>(0.000000,0,1.891677)</pivotNorth>
+        <pivotSouth>(-0.000000,0,-2.609085)</pivotSouth>
+        <!-- VF draws the longitudinal sprite at 45 degrees while the trailer follows a turn. -->
+        <pivotNorthEast>(1.337618,0,1.337618)</pivotNorthEast>
+        <pivotSouthEast>(1.844902,0,-1.844902)</pivotSouthEast>
+        <pivotSouthWest>(-1.844902,0,-1.844902)</pivotSouthWest>
+        <pivotNorthWest>(-1.337618,0,1.337618)</pivotNorthWest>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="RoadMovie.BuggyTrailers.DiagonalHitch">
+        <drawPivotNorthEast>(1.965124,0.000000,1.303300)</drawPivotNorthEast>
+        <drawPivotSouthEast>(2.053513,0.000000,-2.065211)</drawPivotSouthEast>
+        <drawPivotSouthWest>(-2.053513,0.000000,-2.065211)</drawPivotSouthWest>
+        <drawPivotNorthWest>(-1.965124,0.000000,1.303300)</drawPivotNorthWest>
+      </li>
+    </modExtensions>
+  </Vehicles.VehicleDef>
+  <Vehicles.VehicleBuildDef ParentName="VehicleBaseBuildable" Name="RM_BuggyTrailerBlueprint" Abstract="True">
+    <size>(2,4)</size>
+    <designationCategory>VF_Vehicles</designationCategory>
+    <statBases>
+      <WorkToBuild>3200</WorkToBuild>
+      <MaxHitPoints>250</MaxHitPoints>
+    </statBases>
+    <costList>
+      <ComponentWheelTire>4</ComponentWheelTire>
+      <Steel>115</Steel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+      <Silver>2</Silver>
+    </costList>
+  </Vehicles.VehicleBuildDef>
+  <Vehicles.VehicleDef ParentName="RM_BuggyTrailerBase">
+    <defName>RM_BuggyTrailerEmpty</defName>
+    <label>light trailer</label>
+    <description>A basic twin-axle platform for further modifications.</description>
+    <buildDef>RM_BuggyTrailerEmpty_Blueprint</buildDef>
+    <inspectorTabs>
+      <li>RoadMovie.BuggyTrailers.KitchenBills</li>
+    </inspectorTabs>
+    <graphicData>
+      <texPath>Things/Vehicles/BuggyTrailers/Shared/Empty</texPath>
+      <graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+      <shaderType>CutoutComplexPattern</shaderType>
+      <drawSize>(4,6)</drawSize>
+      <color>(92, 103, 104)</color>
+    </graphicData>
+    <comps>
+      <li Class="Vehicles.CompProperties_VehicleTurrets">
+        <turrets />
+      </li>
+      <li Class="CompProperties_Refuelable">
+        <compClass>RoadMovie.BuggyTrailers.TrailerTank</compClass>
+        <fuelCapacity>100</fuelCapacity>
+        <fuelConsumptionRate>9</fuelConsumptionRate>
+        <fuelFilter>
+          <thingDefs>
+            <li>Chemfuel</li>
+          </thingDefs>
+        </fuelFilter>
+        <consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed>
+        <showAllowAutoRefuelToggle>true</showAllowAutoRefuelToggle>
+        <canEjectFuel>true</canEjectFuel>
+        <drawOutOfFuelOverlay>false</drawOutOfFuelOverlay>
+      </li>
+      <li Class="CompProperties_Power">
+        <compClass>RoadMovie.BuggyTrailers.TrailerGenerator</compClass>
+        <basePowerConsumption>-2000</basePowerConsumption>
+        <showPowerNeededIfOff>false</showPowerNeededIfOff>
+      </li>
+      <li Class="CompProperties_HeatPusher">
+        <compClass>RoadMovie.BuggyTrailers.TrailerGeneratorHeat</compClass>
+        <heatPerSecond>6</heatPerSecond>
+      </li>
+      <li Class="CompProperties_Flickable">
+        <compClass>RoadMovie.BuggyTrailers.GeneratorStarter</compClass>
+        <commandLabelKey>RM_TrailerGeneratorToggle</commandLabelKey>
+        <commandDescKey>RM_TrailerGeneratorDescription</commandDescKey>
+        <commandTexture>Things/Vehicles/BuggyTrailers/Generator/Run_east</commandTexture>
+      </li>
+      <li>
+        <compClass>RoadMovie.BuggyTrailers.TrailerKitchen</compClass>
+      </li>
+      <li Class="Vehicles.CompProperties_UpgradeTree">
+        <compClass>RoadMovie.BuggyTrailers.TrailerUpgradeTree</compClass>
+        <def>RM_BuggyTrailerUpgrades</def>
+      </li>
+    </comps>
+  </Vehicles.VehicleDef>
+  <Vehicles.VehicleBuildDef ParentName="RM_BuggyTrailerBlueprint">
+    <defName>RM_BuggyTrailerEmpty_Blueprint</defName>
+    <researchPrerequisites>
+      <li>Machining</li>
+      <li MayRequire="OskarPotocki.VanillaVehiclesExpanded">VVE_BasicVehicles</li>
+    </researchPrerequisites>
+    <label>light trailer</label>
+    <description>A basic twin-axle platform for further modifications.</description>
+    <thingToSpawn>RM_BuggyTrailerEmpty</thingToSpawn>
+    <graphicData>
+      <texPath>Things/Vehicles/BuggyTrailers/Shared/Empty</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(4,6)</drawSize>
+    </graphicData>
+  </Vehicles.VehicleBuildDef>
+  <Vehicles.VehicleTurretDef ParentName="RM_RoadMountBase">
+    <defName>RM_BuggyTrailerArmored_Cupola</defName>
+    <label>trailer cupola</label>
+    <description>An open turret for the buggy trailer gunner.</description>
+    <graphicData>
+      <texPath>Things/Vehicles/BuggyTrailers/Regular/Turret</texPath>
+      <graphicClass>Vehicles.Graphic_Turret</graphicClass>
+      <shaderType>CutoutComplexPattern</shaderType>
+      <drawSize>(3,3)</drawSize>
+      <color>(92, 103, 104)</color>
+      <layer>1</layer>
+    </graphicData>
+    <graphics Inherit="False">
+      <li>
+        <graphicData>
+          <texPath>Things/Vehicles/BuggyTrailers/Regular/TurretRim</texPath>
+          <graphicClass>Vehicles.Graphic_Turret</graphicClass>
+          <shaderType>CutoutComplexPattern</shaderType>
+          <drawSize>(3,3)</drawSize>
+          <color>(92, 103, 104)</color>
+          <layer>29</layer>
+        </graphicData>
+      </li>
+    </graphics>
+  </Vehicles.VehicleTurretDef>
+  <Vehicles.VehicleTurretDef ParentName="RM_RoadMountBase">
+    <defName>RM_BuggyTrailerRaiderArmored_Cupola</defName>
+    <label>trailer cupola</label>
+    <description>An open turret for the buggy trailer gunner.</description>
+    <graphicData>
+      <texPath>Things/Vehicles/BuggyTrailers/Raider/Turret</texPath>
+      <graphicClass>Vehicles.Graphic_Turret</graphicClass>
+      <shaderType>CutoutComplexPattern</shaderType>
+      <drawSize>(3,3)</drawSize>
+      <color>(150, 154, 151)</color>
+      <layer>1</layer>
+    </graphicData>
+    <graphics Inherit="False">
+      <li>
+        <graphicData>
+          <texPath>Things/Vehicles/BuggyTrailers/Raider/TurretRim</texPath>
+          <graphicClass>Vehicles.Graphic_Turret</graphicClass>
+          <shaderType>CutoutComplexPattern</shaderType>
+          <drawSize>(3,3)</drawSize>
+          <color>(150, 154, 151)</color>
+          <layer>29</layer>
+        </graphicData>
+      </li>
+    </graphics>
+  </Vehicles.VehicleTurretDef>
+</Defs>

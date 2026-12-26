@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/Vehicles.UpgradeTreeDef[defName="RM_Stallion_Fittings" or defName="RM_StallionPolice_Fittings"]/nodes/li[key="RM_StallionMachineGuns"]</xpath>
+    <value>
+      <upgrades>
+        <li Class="Vehicles.VehicleUpgrade">
+          <roles>
+            <li>
+              <key>driver</key><editKey>RM_StallionGunControls</editKey><label>driver</label>
+              <handlingTypes>Movement, Turret</handlingTypes>
+              <turretIds><li>RM_StallionFenderGuns</li></turretIds>
+            </li>
+          </roles>
+        </li>
+        <li Class="RoadMovie.StallionGunUpgrade">
+          <turrets>
+            <li Class="RoadMovie.StallionMachineGun">
+              <key>RM_StallionFenderGuns</key>
+              <def>RM_StallionMachineGunTurret</def>
+              <angleRestricted>(330,30)</angleRestricted><autoTargeting>false</autoTargeting>
+            </li>
+          </turrets>
+        </li>
+      </upgrades>
+    </value>
+  </Operation>
+</Patch>

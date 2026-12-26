@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.UpgradeTreeDef/nodes/li[key="RM_QuadroCarlGustaf" or key="RM_AshigaruCarlGustaf"]/researchPrerequisites/li[.="Mortars"]</xpath>
+    <value><li>CE_Launchers</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.UpgradeTreeDef/nodes/li[key="RM_QuadroFagot" or key="RM_AshigaruFagot" or key="RM_APCMissiles"]/researchPrerequisites/li[.="MultiAnalyzer"]</xpath>
+    <value><li>CE_AdvancedLaunchers</li></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/Vehicles.UpgradeTreeDef/nodes/li[key="PerunInterceptorMount" or key="PredatorRoofLauncher"]/researchPrerequisites</xpath>
+    <value><li>CE_AdvancedLaunchers</li></value>
+  </Operation>
+</Patch>

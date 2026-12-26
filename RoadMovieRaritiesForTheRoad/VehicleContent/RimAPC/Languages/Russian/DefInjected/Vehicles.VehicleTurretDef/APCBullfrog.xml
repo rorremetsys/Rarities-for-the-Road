@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_APCSmoke.label>дымовая завеса</RM_APCSmoke.label>
+  <RM_APCSmoke.description>Штатные дымовые гранатомёты с тремя зарядами.</RM_APCSmoke.description>
+  <RM_APCSmoke.fireModes.0.label>ожидание</RM_APCSmoke.fireModes.0.label>
+  <RM_APCMain.label>30-мм автопушка</RM_APCMain.label>
+  <RM_APCMain.description>Стрелок управляет всеми установленными модулями с одного места.</RM_APCMain.description>
+  <RM_APCMain.fireModes.0.label>очередь</RM_APCMain.fireModes.0.label>
+  <RM_APCMissiles.label>ПТУР Фагот</RM_APCMissiles.label>
+  <RM_APCMissiles.description>ПТУР. Стрелок должен видеть цель, чтобы вести ракету. Требует остановки для стрельбы.</RM_APCMissiles.description>
+</LanguageData>

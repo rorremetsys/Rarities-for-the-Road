@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_HoseConnect>Подключить шланг</RM_HoseConnect>
+  <RM_HoseConnectDesc>Выберите бак, водопровод или пресный водоём в пределах {0} клеток от центра цистерны. Грузчик подключит шланг. Затем выберите направление перекачки.</RM_HoseConnectDesc>
+  <RM_HoseDisconnect>Отсоединить шланг</RM_HoseDisconnect>
+  <RM_HoseDisconnectDesc>Убрать шланг и закрыть ящики с клапанами. После этого можно выбрать другую точку подключения.</RM_HoseDisconnectDesc>
+  <RM_HoseReady>Шланг подключён · {0}. Выберите направление перекачки.</RM_HoseReady>
+  <RM_HoseWaterSource>пресный водоём</RM_HoseWaterSource>
+  <RM_HoseIntakeOnly>Из водоёма можно только набирать воду.</RM_HoseIntakeOnly>
+  <RM_HoseUnsupported>Эта точка не поддерживает выбранное направление.</RM_HoseUnsupported>
+  <RM_HoseNoRoom>В подключённой ёмкости нет места для жидкости.</RM_HoseNoRoom>
+  <RM_HoseNoSupply>В подключённом источнике нет доступной жидкости.</RM_HoseNoSupply>
+  <RM_HoseBatchUnavailable>Для перекачки нужна целая порция жидкости.</RM_HoseBatchUnavailable>
+  <RM_HoseCancel>Отменить подключение</RM_HoseCancel>
+  <RM_HoseCancelDesc>Отменить приказ. Для подключения нужен грузчик с доступом к клапанам и выбранной точке.</RM_HoseCancelDesc>
+  <RM_HoseWaiting>Ожидает подключения шланга. {0}</RM_HoseWaiting>
+  <RM_HoseBlocked>Нет доступа к клапанам или точке подключения</RM_HoseBlocked>
+  <RM_HoseLost>Не удалось выполнить приказ. Проверьте шланг, запас жидкости и свободное место.</RM_HoseLost>
+  <RM_HoseProgress>{0} · {1} · {2} / {3}</RM_HoseProgress>
+  <RM_PumpUnlimited>Без отсечки</RM_PumpUnlimited>
+  <RM_HoseAmount>{0} · Доступно до {1} ед.</RM_HoseAmount>
+  <RM_HoseCutoff>Перекачать за этот раз, ед.</RM_HoseCutoff>
+  <RM_HoseOrder>Дать приказ</RM_HoseOrder>
+  <RM_HoseWater>{0} ({1} л)</RM_HoseWater>
+  <RM_HoseWillMove>Насос остановится после перекачки {0} ед. или раньше, если закончится жидкость или место.</RM_HoseWillMove>
+  <RM_HoseStep>Введите количество от {0} до {1} с шагом {0}.</RM_HoseStep>
+  <RM_FillTankerCan>Набрать канистру ({0} ×{1})</RM_FillTankerCan>
+  <RM_CanBusy>Цистерна занята</RM_CanBusy>
+  <RM_CanNoDrop>Рядом нет места для канистры. Жидкость осталась в цистерне.</RM_CanNoDrop>
+  <RM_TankerGauge>{0} ×{1} ({2})</RM_TankerGauge>
+  <RM_TankerGaugeEmpty>Пусто (0%)</RM_TankerGaugeEmpty>
+  <RM_LoadMountedTanker>Загрузить полуприцеп</RM_LoadMountedTanker>
+  <RM_LoadMountedTankerDesc>Выберите груз для полуприцепа. Грузчики доставят его, пока тягач стоит.</RM_LoadMountedTankerDesc>
+  <RM_CancelTankerLoading>Отменить загрузку полуприцепа</RM_CancelTankerLoading>
+  <RM_TankerLoadingRemaining>Прекратить погрузку. Осталось доставить предметов: {0}. Доставленный груз останется в полуприцепе.</RM_TankerLoadingRemaining>
+  <RM_TankerCargoMass>Выбрано: {0} / доступно: {1}</RM_TankerCargoMass>
+  <RM_TankerCargoOverweight>С учётом вместимости полуприцепа и тяги Веребулла можно загрузить ещё {0}. Уменьшите количество груза.</RM_TankerCargoOverweight>
+  <RM_TankerLoadingStopped>Грузчики пропустили груз, который пропал или больше не помещается в полуприцеп с учётом допустимой массы сцепки.</RM_TankerLoadingStopped>
+  <RM_Refrigerator>Охлаждение груза</RM_Refrigerator>
+  <RM_RefrigeratorDesc>Груз не портится только в этом полуприцепе. Из бака Веребулла расходуется {0} ед. химтоплива в сутки, в том числе на стоянке. После заправки или повторной сцепки охлаждение возобновится автоматически.</RM_RefrigeratorDesc>
+  <RM_RefrigeratorOff>Охлаждение выключено</RM_RefrigeratorOff>
+  <RM_RefrigeratorRunning>Груз охлаждается</RM_RefrigeratorRunning>
+  <RM_RefrigeratorDisconnected>Охлаждение приостановлено. Подсоедините полуприцеп к Веребуллу.</RM_RefrigeratorDisconnected>
+  <RM_RefrigeratorDry>Охлаждение приостановлено. Заправьте тягач.</RM_RefrigeratorDry>
+  <RM_TankerOneLiquid>Цистерна вмещает только один вид жидкости. Для смены груза отмените погрузку и полностью опустошите цистерну.</RM_TankerOneLiquid>
+  <RM_PumpFill>В цистерну</RM_PumpFill>
+  <RM_PumpFillDesc>Набрать жидкость из подключённого источника. Выберите количество или запустите насос без отсечки.</RM_PumpFillDesc>
+  <RM_PumpDrain>Из цистерны</RM_PumpDrain>
+  <RM_PumpDrainDesc>Перекачать жидкость в подключённую ёмкость или водопровод. Загрязнённая вода может испортить содержимое резервуаров.</RM_PumpDrainDesc>
+  <RM_PumpStop>Остановить насос</RM_PumpStop>
+  <RM_PumpStopDesc>Прекратить перекачку. Шланг останется подключённым до отсоединения или отъезда.</RM_PumpStopDesc>
+  <RM_PumpPark>Остановите машину и завершите переоборудование.</RM_PumpPark>
+  <RM_PumpEmpty>Цистерна пуста.</RM_PumpEmpty>
+  <RM_PumpFull>В цистерне нет места для жидкости.</RM_PumpFull>
+  <RM_PumpNoRoom>Перекачка остановлена. Проверьте подключение и свободное место в ёмкости.</RM_PumpNoRoom>
+  <RM_PumpDry>Перекачка остановлена. Проверьте подключение и запас жидкости.</RM_PumpDry>
+</LanguageData>

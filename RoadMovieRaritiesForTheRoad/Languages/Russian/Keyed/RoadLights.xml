@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_RoadLights_Low>Ближний свет</RM_RoadLights_Low>
+  <RM_RoadLights_LowDesc>Включить или выключить ближний свет.</RM_RoadLights_LowDesc>
+  <RM_RoadLights_Hazards>Аварийка</RM_RoadLights_Hazards>
+  <RM_RoadLights_HazardsDesc>Включить или выключить мигание передних и задних фонарей. Аварийка включается сама при пустом баке или потере подвижности.</RM_RoadLights_HazardsDesc>
+  <RM_RoadLights_Roof>Прожекторы</RM_RoadLights_Roof>
+  <RM_RoadLights_RoofDesc>Включить или выключить прожекторы на крыше.</RM_RoadLights_RoofDesc>
+  <RM_RoadLights_Automatic>Вернуть автоматический режим</RM_RoadLights_Automatic>
+</LanguageData>

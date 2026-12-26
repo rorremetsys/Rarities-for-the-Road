@@ -1,0 +1,5 @@
+# Preserve the original game files byte for byte on every checkout.
+* -text
+*.dll binary
+*.ogg binary
+*.png binary

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RMBT_Angel.properties.roles.0.label>водитель</RMBT_Angel.properties.roles.0.label>
+  <RMBT_Angel.properties.roles.1.label>пассажир</RMBT_Angel.properties.roles.1.label>
+  <RMBT_Angel.description>Надёжный дорожный мотоцикл с местом для пассажира за водителем и небольшим багажником, популярный среди байкеров и рейдеров. Быстро движется по дорогам и экономно расходует топливо. Зимой и на пересечённой местности его скорость снижается.</RMBT_Angel.description>
+  <RMBT_Angel.components.0.label>переднее колесо</RMBT_Angel.components.0.label>
+  <RMBT_Angel.components.1.label>заднее колесо</RMBT_Angel.components.1.label>
+  <RMBT_Angel.components.2.label>двигатель</RMBT_Angel.components.2.label>
+  <RMBT_Angel.components.3.label>передняя подвеска</RMBT_Angel.components.3.label>
+  <RMBT_Angel.components.4.label>задняя подвеска</RMBT_Angel.components.4.label>
+</LanguageData>

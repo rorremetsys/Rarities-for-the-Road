@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- A minified Fagot needs the same storage, delivery and return path as on Quadro. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName='ATGM_FagotLauncher']</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/Vehicles.VehicleDef[defName='RM_RimAPC']/comps</xpath>
+          <value><li><compClass>RoadMovie.Quadro.MountedWeaponHolder</compClass></li></value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/Vehicles.UpgradeTreeDef[defName='RM_APCUpgrades']/nodes/li[key='RM_APCMissiles']/upgrades</xpath>
+          <value><li Class="RoadMovie.Quadro.PackedEquipment"><item>ATGM_FagotLauncher</item></li></value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/Vehicles.UpgradeTreeDef/nodes/li[key='RM_QuadroFagot' or key='RM_AshigaruFagot' or key='RM_APCMissiles']/ingredients</xpath>
+          <value><ATGM_FagotLauncher>1</ATGM_FagotLauncher></value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/Vehicles.VehicleDef[modExtensions/li[@Class='RoadMovie.Quadro.MountedWeaponStation']]/comps</xpath>
+    <value><li><compClass>RoadMovie.Quadro.MountedWeaponHolder</compClass></li></value>
+  </Operation>
+  <Operation Class="PatchOperationAttributeSet">
+    <xpath>Defs/Vehicles.UpgradeTreeDef/nodes/li/upgrades/li[@Class='Vehicles.TurretUpgrade' and turrets/li[@Class='RoadMovie.Quadro.QuadroWeapon']]</xpath>
+    <attribute>Class</attribute><value>RoadMovie.Quadro.CE.WeaponInstall</value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName='CE_Gun_KordPortable']</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/Vehicles.UpgradeTreeDef/nodes/li[key='RM_QuadroKord' or key='RM_AshigaruMount']/ingredients</xpath>
+      <value><CE_Gun_KordPortable>1</CE_Gun_KordPortable></value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName='CE_Gun_CarlGustaf']</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/Vehicles.UpgradeTreeDef/nodes/li[key='RM_QuadroCarlGustaf' or key='RM_AshigaruCarlGustaf']/ingredients</xpath>
+      <value><CE_Gun_CarlGustaf>1</CE_Gun_CarlGustaf></value>
+    </match>
+  </Operation>
+</Patch>

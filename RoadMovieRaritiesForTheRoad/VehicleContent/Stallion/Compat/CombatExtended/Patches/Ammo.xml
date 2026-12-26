@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_StallionMachineGunTurret"]/projectile</xpath>
+    <value><projectile>Bullet_762x51mmNATO_FMJ</projectile></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_StallionMachineGunTurret"]/chargePerAmmoCount</xpath>
+    <value><chargePerAmmoCount>1</chargePerAmmoCount></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_StallionMachineGunTurret"]/genericAmmo</xpath>
+    <value><genericAmmo>false</genericAmmo></value>
+  </Operation>
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_StallionMachineGunTurret"]</xpath>
+    <value>
+      <li Class="Vehicles.CETurretDataDefModExtension">
+        <ammoSet>AmmoSet_762x51mmNATO</ammoSet>
+        <shotHeight>0.8</shotHeight><speed>156</speed><sway>0.96</sway><spread>0.04</spread><recoil>0</recoil>
+      </li>
+    </value>
+  </Operation>
+</Patch>

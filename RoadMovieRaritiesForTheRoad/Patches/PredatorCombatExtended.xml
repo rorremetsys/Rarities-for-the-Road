@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Combat Extended</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationAttributeAdd">
+          <xpath>Defs/ThingDef[defName="Bullet_30x173mmNATO_AP"]</xpath>
+          <attribute>Name</attribute>
+          <value>RM_Tracer30mmCEAPSource</value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs</xpath>
+          <value>
+            <ThingDef ParentName="RM_Tracer30mmCEAPSource">
+              <defName>RM_Tracer30mmCE_AP</defName>
+              <graphicData>
+                <texPath>Things/Projectile/Autocannon/Long</texPath>
+                <shaderType>TransparentPostLight</shaderType>
+                <drawSize>(1.25,4.1)</drawSize>
+              </graphicData>
+              <projectile Class="CombatExtended.ProjectilePropertiesCE">
+                <castShadow>false</castShadow>
+              </projectile>
+            </ThingDef>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_PredatorBowMachineGunTurret"]/projectile</xpath>
+          <value><projectile>Bullet_50BMG_FMJ</projectile></value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_PredatorDorsalTurret"]/projectile</xpath>
+          <value><projectile>RM_Tracer30mmCE_AP</projectile></value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_PredatorDorsalTurret"]/magazineCapacity</xpath>
+          <value><magazineCapacity>400</magazineCapacity></value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_PredatorDorsalTurretExpanded"]/magazineCapacity</xpath>
+          <value><magazineCapacity>800</magazineCapacity></value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_PredatorDorsalTurret"]/fireModes/li/shotsPerBurst</xpath>
+          <value><shotsPerBurst>400</shotsPerBurst></value>
+        </li>
+        <!-- The expanded belt needs its own burst length. A nested li cannot
+             inherit a named mode through RimWorld's top-level Def resolver. -->
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_PredatorDorsalTurretExpanded"]</xpath>
+          <value>
+            <fireModes Inherit="False">
+              <li>
+                <label>alternating fire</label>
+                <texPath>UI/Gizmos/FireRate_Burst</texPath>
+                <shotsPerBurst>800</shotsPerBurst>
+                <ticksBetweenShots>1</ticksBetweenShots>
+                <ticksBetweenBursts>1</ticksBetweenBursts>
+                <accuracyTouch>0.28</accuracyTouch>
+                <accuracyShort>0.72</accuracyShort>
+                <accuracyMedium>0.66</accuracyMedium>
+                <accuracyLong>0.50</accuracyLong>
+              </li>
+            </fireModes>
+          </value>
+        </li>
+        <!-- VF adds one tick. PredatorAutocannon shortens every third interval. -->
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_PredatorDorsalTurret"]/fireModes/li/ticksBetweenShots</xpath>
+          <value><ticksBetweenShots>1</ticksBetweenShots></value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_PredatorDorsalTurret"]/fireModes/li/ticksBetweenBursts</xpath>
+          <value><ticksBetweenBursts>1</ticksBetweenBursts></value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="RM_PredatorPlasmaBolt"]/thingClass</xpath>
+          <value><thingClass>CombatExtended.BulletCE</thingClass></value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="RM_PredatorPlasmaBolt"]/projectile</xpath>
+          <value>
+            <projectile Class="CombatExtended.ProjectilePropertiesCE">
+              <damageDef>RM_PredatorPlasma</damageDef>
+              <damageAmountBase>200</damageAmountBase>
+              <armorPenetrationSharp>125</armorPenetrationSharp>
+              <armorPenetrationBlunt>2800</armorPenetrationBlunt>
+              <speed>150</speed>
+            </projectile>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="RM_PredatorPlasmaBolt"]</xpath>
+          <value>
+            <comps>
+              <li Class="CombatExtended.CompProperties_ExplosiveCE">
+                <explosiveDamageType>RM_PredatorPlasmaHeat</explosiveDamageType>
+                <explosiveRadius>4.9</explosiveRadius>
+                <damageFalloff>true</damageFalloff>
+                <chanceToStartFire>0.55</chanceToStartFire>
+              </li>
+            </comps>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="RM_PredatorRocket"]/projectile/damageAmountBase</xpath>
+          <value><damageAmountBase>650</damageAmountBase></value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="RM_PredatorRocket"]/projectile/armorPenetrationBase</xpath>
+          <value><armorPenetrationBase>800</armorPenetrationBase></value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="RM_PredatorClusterRocket"]</xpath>
+          <value><projectile><armorPenetrationBase>11.2</armorPenetrationBase></projectile></value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[@Name="RM_PredatorWideBlast"]/projectile</xpath>
+          <value><armorPenetrationBase>16.8</armorPenetrationBase></value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

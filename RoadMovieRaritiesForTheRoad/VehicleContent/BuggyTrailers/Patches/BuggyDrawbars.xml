@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/Vehicles.VehicleDef[defName="RM_SpriteBuggy"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/Vehicles.VehicleDef[defName="RM_SpriteBuggy"]</xpath>
+          <value>
+            <thingClass>Motorization.VehiclePawn_Tractor</thingClass>
+            <modExtensions>
+              <li Class="RoadMovie.TrafficTrailer" MayRequire="korvet.roadmovie">
+                <trailer>RM_BuggyTrailerEmpty</trailer>
+                <chance>0.25</chance>
+                <randomBody>true</randomBody>
+              </li>
+            </modExtensions>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/Vehicles.VehicleDef[defName="RM_SpriteBuggy"]/comps</xpath>
+          <value>
+            <li Class="Motorization.CompProperties_TrailerMount">
+              <supportedType>
+                <li>RM_BuggyDrawbar</li>
+                <li>lowTrailerMount</li>
+              </supportedType>
+              <flipWhenTrailer>false</flipWhenTrailer>
+              <!-- Rear bumper in the four buggy sprites. Render the coupling below the body and its near panels. -->
+              <pivotEast>(-1.953125,-0.25,0.062500)</pivotEast>
+              <pivotWest>(1.953125,-0.25,0.062500)</pivotWest>
+              <pivotNorth>(0,-0.25,-1.726563)</pivotNorth>
+              <pivotSouth>(0,-0.25,1.820313)</pivotSouth>
+              <pivotNorthEast>(-1.220864,-0.25,-1.220864)</pivotNorthEast>
+              <pivotSouthEast>(-1.287155,-0.25,1.287155)</pivotSouthEast>
+              <pivotSouthWest>(1.287155,-0.25,1.287155)</pivotSouthWest>
+              <pivotNorthWest>(1.220864,-0.25,-1.220864)</pivotNorthWest>
+            </li>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

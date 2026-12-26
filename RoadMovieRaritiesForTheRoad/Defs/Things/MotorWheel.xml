@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef Name="RM_DrivePartBase" ParentName="ResourceBase" Abstract="True">
+    <graphicData>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>70</MaxHitPoints>
+      <Flammability>0.6</Flammability>
+      <DeteriorationRate>1</DeteriorationRate>
+      <Beauty>-4</Beauty>
+    </statBases>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Cook</effectWorking>
+      <soundWorking>Recipe_Machining</soundWorking>
+      <recipeUsers><li>TableMachining</li></recipeUsers>
+      <skillRequirements><Crafting>8</Crafting></skillRequirements>
+    </recipeMaker>
+    <thingCategories><li>Manufactured</li></thingCategories>
+  </ThingDef>
+  <ThingDef ParentName="RM_DrivePartBase">
+    <defName>RM_MotorWheel</defName>
+    <recipeMaker>
+      <researchPrerequisites>
+        <li>Machining</li>
+        <li>Batteries</li>
+      </researchPrerequisites>
+    </recipeMaker>
+    <label>motor wheel</label>
+    <description>A wheel with a built-in electric traction motor.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/MotorWheels</texPath>
+      <graphicClass>RoadMovie.Graphic_ExactStackCount</graphicClass>
+      <drawSize>(1.25,1.25)</drawSize>
+    </graphicData>
+    <uiIconPath>Things/Item/Resource/MotorWheel</uiIconPath>
+    <stackLimit>3</stackLimit>
+    <statBases>
+      <MarketValue>150</MarketValue>
+      <Mass>10</Mass>
+      <WorkToMake>600</WorkToMake>
+    </statBases>
+    <costList>
+      <ComponentWheelRoad>1</ComponentWheelRoad>
+      <!-- Raw cost of the alternator when VVE is absent. -->
+      <Steel>10</Steel>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+  </ThingDef>
+  <ThingDef ParentName="RM_DrivePartBase">
+    <defName>RM_ElectricMotor</defName>
+    <recipeMaker>
+      <researchPrerequisites>
+        <li>Machining</li>
+        <li>MicroelectronicsBasics</li>
+      </researchPrerequisites>
+    </recipeMaker>
+    <label>electric motor</label>
+    <description>A powerful induction motor designed for electric traction.</description>
+    <graphicData>
+      <texPath>Things/Item/Resource/ElectricMotor</texPath>
+      <drawSize>(1.25,1.25)</drawSize>
+    </graphicData>
+    <stackLimit>1</stackLimit>
+    <statBases>
+      <MarketValue>350</MarketValue>
+      <Mass>12</Mass>
+      <WorkToMake>1200</WorkToMake>
+    </statBases>
+    <costList>
+      <ComponentHeavyCasting>1</ComponentHeavyCasting>
+      <!-- Raw cost of the alternator and wiring when VVE is absent. -->
+      <Steel>20</Steel>
+      <ComponentIndustrial>2</ComponentIndustrial>
+      <Gold>1</Gold>
+    </costList>
+  </ThingDef>
+</Defs>

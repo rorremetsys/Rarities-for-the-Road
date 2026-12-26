@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs[ThingDef[defName="FSX"] and ThingDef[defName="Prometheum"]]</xpath>
+    <nomatch Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[@Name="RM_PredatorAmmoBase"]/costList/FSX</xpath>
+          <value><Chemfuel>20</Chemfuel></value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="RM_PredatorClusterRound"]/costList/FSX</xpath>
+          <value><Chemfuel>40</Chemfuel></value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="RM_PredatorIncendiaryRound"]/costList/Prometheum</xpath>
+          <value><Chemfuel>60</Chemfuel></value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="RM_PredatorThermobaricRound"]/costList</xpath>
+          <value><costList><Chemfuel>84</Chemfuel></costList></value>
+        </li>
+      </operations>
+    </nomatch>
+  </Operation>
+</Patch>

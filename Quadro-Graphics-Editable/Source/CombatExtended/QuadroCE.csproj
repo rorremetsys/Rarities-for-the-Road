@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="../../../RoadMovie/Tools/ModProject.props" />
+  <PropertyGroup>
+    <AssemblyName>RoadMovie.Quadro.CE</AssemblyName>
+    <!-- CE 17's public AmmoSet API references the CoreCLR assemblies shipped with RimWorld. -->
+    <DisableImplicitFrameworkReferences>true</DisableImplicitFrameworkReferences>
+    <OutputPath>../../../RoadMovieRaritiesForTheRoad/VehicleContent/Quadro/Compat/CombatExtended/Assemblies/</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(GameRoot)/System.Runtime.dll;$(GameRoot)/System.Private.CoreLib.dll;$(GameRoot)/System.Collections.dll;$(GameRoot)/System.Linq.dll;$(GameRoot)/netstandard.dll;$(GameRoot)/mscorlib.dll" />
+    <ProjectReference Include="../Weapons/Quadro.csproj" />
+    <Reference Include="CombatExtended" HintPath="$(CE_ASSEMBLY)" />
+  </ItemGroup>
+</Project>

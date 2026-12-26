@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/Vehicles.UpgradeTreeDef[defName="RM_PerunUpgrades"]/nodes/li[key="PerunCoilMount"]/ingredients</xpath>
+    <value>
+      <VVE_CarWiring>1</VVE_CarWiring>
+      <RM_PLCServoDrive>1</RM_PLCServoDrive>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/Vehicles.UpgradeTreeDef[defName="RM_PerunUpgrades"]/nodes/li[key="PerunRadarMount"]/ingredients</xpath>
+    <value>
+      <RM_ElectricMotor>1</RM_ElectricMotor>
+      <Plasteel>40</Plasteel>
+    </value>
+  </Operation>
+</Patch>

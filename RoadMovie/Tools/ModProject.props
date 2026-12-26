@@ -1,0 +1,30 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <GenerateTargetFrameworkAttribute>false</GenerateTargetFrameworkAttribute>
+    <EnableNETAnalyzers>true</EnableNETAnalyzers>
+    <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+    <ErrorLog Condition="'$(QualityReport)' == 'true'">$(MSBuildProjectDirectory)/obj/quality.sarif,version=2.1</ErrorLog>
+    <GameRoot Condition="'$(GameRoot)' == ''">C:\Program Files (x86)\Steam\steamapps\common\RimWorld</GameRoot>
+    <WorkshopRoot Condition="'$(WorkshopRoot)' == ''">C:\Program Files (x86)\Steam\steamapps\workshop\content\294100</WorkshopRoot>
+    <VehicleAssemblies>$(WorkshopRoot)/3014915404/1.7/Assemblies</VehicleAssemblies>
+  </PropertyGroup>
+  <ItemDefinitionGroup>
+    <Reference><Private>false</Private></Reference>
+    <ProjectReference><Private>false</Private></ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ProjectReference Include="$(MSBuildThisFileDirectory)../../quality/GameCallbacks/GameCallbacks.csproj"
+                      OutputItemType="Analyzer" ReferenceOutputAssembly="false" />
+    <Reference Include="Assembly-CSharp" HintPath="$(GameRoot)/Assembly-CSharp.dll" />
+    <Reference Include="UnityStubs" HintPath="$(GameRoot)/UnityStubs.dll" />
+    <Reference Include="Waylith" HintPath="$(GameRoot)/Waylith.dll" />
+    <Reference Include="0Harmony" HintPath="$(WorkshopRoot)/2009463077/1.7/Assemblies/0Harmony.dll" />
+    <Reference Include="Vehicles" HintPath="$(VehicleAssemblies)/Vehicles.dll" />
+    <Reference Include="CoreLib" HintPath="$(VehicleAssemblies)/CoreLib.dll" />
+    <Reference Include="SmashTools" HintPath="$(VehicleAssemblies)/SmashTools.dll" />
+    <Reference Include="SmashTools.PathFinder" HintPath="$(VehicleAssemblies)/SmashTools.PathFinder.dll" />
+    <Reference Include="SmashTools.Rendering" HintPath="$(VehicleAssemblies)/SmashTools.Rendering.dll" Condition="Exists('$(VehicleAssemblies)/SmashTools.Rendering.dll')" />
+  </ItemGroup>
+</Project>

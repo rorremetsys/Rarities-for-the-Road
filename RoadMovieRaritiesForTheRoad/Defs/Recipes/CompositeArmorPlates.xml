@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RecipeDef>
+    <defName>RM_MakeCompositeArmorPlates</defName>
+    <label>make composite armor plates</label>
+    <description>Make two composite armor plates at an electric smelter.</description>
+    <jobString>Making composite armor plates.</jobString>
+    <workAmount>300</workAmount>
+    <workSpeedStat>SmeltingSpeed</workSpeedStat>
+    <workSkill>Crafting</workSkill>
+    <skillRequirements>
+      <Crafting>9</Crafting>
+    </skillRequirements>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Smelt</soundWorking>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>Steel</li></thingDefs></filter>
+        <count>30</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>Uranium</li></thingDefs></filter>
+        <count>6</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>Plasteel</li></thingDefs></filter>
+        <count>10</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>Uranium</li>
+        <li>Plasteel</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <RM_CompositeArmorPlate>2</RM_CompositeArmorPlate>
+    </products>
+    <researchPrerequisites>
+      <li>FlakArmor</li>
+      <li>Fabrication</li>
+    </researchPrerequisites>
+    <recipeUsers>
+      <li>ElectricSmelter</li>
+    </recipeUsers>
+  </RecipeDef>
+</Defs>

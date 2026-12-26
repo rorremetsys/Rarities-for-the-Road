@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <Vehicles.VehicleDef ParentName="BaseVehiclePawn">
+    <defName>RM_Quadro</defName>
+    <label>Quadro ATV</label>
+    <description>A large ATV. The open cargo bed can take a weapon mount with a separate seat for the gunner.</description>
+    <enabled>Everyone</enabled>
+    <buildDef>RM_Quadro_Blueprint</buildDef>
+    <vehicleCategory>Transport</vehicleCategory>
+    <vehicleType>Land</vehicleType>
+    <techLevel>Industrial</techLevel>
+    <size>(1,3)</size>
+    <fillPercent>0.2</fillPercent>
+    <graphicData>
+      <texPath>Things/Vehicles/Quadro/Quadro</texPath>
+      <graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+      <shaderType>CutoutComplexPattern</shaderType>
+      <drawSize>(3,4.5)</drawSize>
+      <color>(255,255,255)</color>
+    </graphicData>
+    <drawProperties>
+      <graphicOverlays>
+        <li>
+          <identifier>QuadroRiderForeground</identifier>
+          <renderUI>false</renderUI>
+          <graphicData>
+            <texPath>Things/Vehicles/Quadro/Rider/Foreground</texPath>
+            <graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+            <shaderType>CutoutComplexPattern</shaderType>
+            <drawSize>(3,4.5)</drawSize>
+            <color>(255,255,255)</color>
+            <layer>14</layer>
+          </graphicData>
+        </li>
+        <li>
+          <identifier>QuadroSignalGlass</identifier>
+          <graphicData>
+            <texPath>Things/Vehicles/Quadro/Lights/ParkedGlass</texPath>
+            <graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+            <shaderType>Cutout</shaderType>
+            <drawSize>(3,4.5)</drawSize>
+            <layer>15</layer>
+          </graphicData>
+        </li>
+      </graphicOverlays>
+    </drawProperties>
+    <properties>
+      <diagonalRotation>true</diagonalRotation>
+      <worldSpeedMultiplier>1.1</worldSpeedMultiplier>
+      <roles>
+        <li>
+          <key>rider</key>
+          <label>rider</label>
+          <slots>1</slots>
+          <slotsToOperate>1</slotsToOperate>
+          <exposed>true</exposed>
+          <hitbox><side>Body</side></hitbox>
+          <handlingTypes><li>Movement</li></handlingTypes>
+          <pawnRenderer>
+            <showBody>true</showBody>
+            <layer>1</layer>
+            <angleNorth>0</angleNorth>
+            <angleSouth>0</angleSouth>
+            <angleEast>0</angleEast>
+            <angleNorthEast>0</angleNorthEast>
+            <angleSouthEast>0</angleSouthEast>
+            <drawOffsetNorth>(-0.001108,0,0.113708)</drawOffsetNorth>
+            <drawOffsetNorthEast>(0.001819,0,0.176659)</drawOffsetNorthEast>
+            <drawOffsetEast>(-0.181690,0,0.254680)</drawOffsetEast>
+            <drawOffsetSouthEast>(0.042701,0,0.351752)</drawOffsetSouthEast>
+            <drawOffsetSouth>(0.001108,0,0.407954)</drawOffsetSouth>
+            <drawOffsetSouthWest>(-0.041133,0,0.350444)</drawOffsetSouthWest>
+            <drawOffsetWest>(0.181690,0,0.252784)</drawOffsetWest>
+            <drawOffsetNorthWest>(-0.003386,0,0.175351)</drawOffsetNorthWest>
+          </pawnRenderer>
+        </li>
+      </roles>
+    </properties>
+    <vehicleStats>
+      <Mass>80</Mass>
+      <MoveSpeed>11.6</MoveSpeed>
+      <CargoCapacity>60</CargoCapacity>
+      <RepairRate>0.8</RepairRate>
+      <AccelerationRate>0.08</AccelerationRate>
+    </vehicleStats>
+    <statBases>
+      <MarketValue>1250</MarketValue>
+      <Flammability>0.5</Flammability>
+      <ArmorRating_Blunt>0.18</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.22</ArmorRating_Sharp>
+    </statBases>
+    <components>
+      <li>
+        <key>Frame</key><label>frame</label><health>100</health><depth>External</depth>
+        <hitbox><fallthrough>true</fallthrough></hitbox>
+      </li>
+      <li>
+        <key>FrontWheels</key><label>front wheels</label><health>25</health><depth>External</depth>
+        <hitbox><side>Front</side></hitbox><tags><li>Wheel</li></tags><categories><li>MoveSpeed</li></categories>
+      </li>
+      <li>
+        <key>RearWheels</key><label>rear wheels</label><health>25</health><depth>External</depth>
+        <hitbox><side>Back</side></hitbox><tags><li>Wheel</li></tags><categories><li>MoveSpeed</li></categories>
+      </li>
+      <li>
+        <key>Engine</key><label>engine</label><health>50</health><depth>Internal</depth>
+        <hitbox><side>Front</side></hitbox><categories><li>MoveSpeed</li></categories>
+      </li>
+    </components>
+    <comps>
+      <li Class="RoadMovie.Lighting.CompProperties_VehicleRoadLights">
+        <bodies>
+          <li>
+            <bodyPath>Things/Vehicles/Quadro/Quadro</bodyPath>
+            <optics>RM_QuadroHeadlamps</optics>
+            <lightFolder>Things/Vehicles/Quadro/Lights</lightFolder>
+            <lensLayer>16</lensLayer>
+          </li>
+        </bodies>
+      </li>
+      <li Class="Vehicles.CompProperties_VehicleTurrets"><turrets /></li>
+      <li Class="Vehicles.CompProperties_UpgradeTree"><def>RM_QuadroUpgrades</def></li>
+      <li Class="Vehicles.CompProperties_FueledTravel">
+        <fuelType>Chemfuel</fuelType>
+        <fuelCapacity>50</fuelCapacity>
+        <fuelConsumptionRate>15.5</fuelConsumptionRate>
+        <fuelConsumptionWorldMultiplier>0.8</fuelConsumptionWorldMultiplier>
+      </li>
+    </comps>
+    <modExtensions><li Class="RoadMovie.Quadro.MountedWeaponStation" /></modExtensions>
+  </Vehicles.VehicleDef>
+  <Vehicles.VehicleBuildDef ParentName="VehicleBaseBuildable">
+    <defName>RM_Quadro_Blueprint</defName>
+    <researchPrerequisites>
+      <li>EngineBasis</li>
+      <li MayRequire="OskarPotocki.VanillaVehiclesExpanded">VVE_BasicVehicles</li>
+    </researchPrerequisites>
+    <label>Quadro ATV</label>
+    <description>A large ATV. The open cargo bed can take a weapon mount with a separate seat for the gunner.</description>
+    <thingToSpawn>RM_Quadro</thingToSpawn>
+    <size>(1,3)</size>
+    <designationCategory>VF_Vehicles</designationCategory>
+    <graphicData>
+      <texPath>Things/Vehicles/Quadro/Quadro</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(3,4.5)</drawSize>
+    </graphicData>
+    <statBases><MaxHitPoints>150</MaxHitPoints><WorkToBuild>3500</WorkToBuild></statBases>
+    <costList>
+      <EngineLight>1</EngineLight>
+      <ComponentWheelTire>4</ComponentWheelTire>
+      <ComponentFuelTank>1</ComponentFuelTank>
+      <Steel>120</Steel>
+      <ComponentIndustrial>6</ComponentIndustrial>
+      <Silver>2</Silver>
+    </costList>
+  </Vehicles.VehicleBuildDef>
+</Defs>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_APCPredator.description>Высокотехнологичный бронетранспортёр с электрической ходовой частью. В древние времена был разработан специально для войны с инсектоидами и способен нести большой арсенал оружия, эффективного в туннелях и против больших групп биологических противников. Пары таких машин с десантом было более чем достаточно для зачистки даже крупного улья.</RM_APCPredator.description>
+  <RM_APCPredator.properties.roles.0.label>пилот</RM_APCPredator.properties.roles.0.label>
+  <RM_APCPredator.properties.roles.1.label>пассажир</RM_APCPredator.properties.roles.1.label>
+  <RM_APCPredator.properties.roles.2.label>носовой стрелок</RM_APCPredator.properties.roles.2.label>
+  <RM_APCPredator.properties.roles.3.label>кормовой стрелок</RM_APCPredator.properties.roles.3.label>
+  <RM_APCPredator.components.0.label>двигатель</RM_APCPredator.components.0.label>
+  <RM_APCPredator.components.1.label>переднее левое колесо</RM_APCPredator.components.1.label>
+  <RM_APCPredator.components.2.label>переднее правое колесо</RM_APCPredator.components.2.label>
+  <RM_APCPredator.components.3.label>заднее левое колесо</RM_APCPredator.components.3.label>
+  <RM_APCPredator.components.4.label>заднее правое колесо</RM_APCPredator.components.4.label>
+  <RM_APCPredator.components.5.label>передняя левая подвеска</RM_APCPredator.components.5.label>
+  <RM_APCPredator.components.6.label>передняя правая подвеска</RM_APCPredator.components.6.label>
+  <RM_APCPredator.components.7.label>задняя левая подвеска</RM_APCPredator.components.7.label>
+  <RM_APCPredator.components.8.label>задняя правая подвеска</RM_APCPredator.components.8.label>
+  <RM_APCPredator.components.9.label>коробка передач</RM_APCPredator.components.9.label>
+  <RM_APCPredator.components.10.label>левый бронелист</RM_APCPredator.components.10.label>
+  <RM_APCPredator.components.11.label>правый бронелист</RM_APCPredator.components.11.label>
+  <RM_APCPredator.components.12.label>аккумуляторный отсек</RM_APCPredator.components.12.label>
+  <RM_APCPredator.components.13.label>лобовой бронелист</RM_APCPredator.components.13.label>
+  <RM_APCPredator.components.14.label>кормовой бронелист</RM_APCPredator.components.14.label>
+  <RM_APCPredator.components.15.label>обивка</RM_APCPredator.components.15.label>
+  <RM_APCPredator.components.16.label>приборная панель</RM_APCPredator.components.16.label>
+  <RM_APCPredator.components.17.label>руль</RM_APCPredator.components.17.label>
+  <RM_APCPredator.components.18.label>инвертор</RM_APCPredator.components.18.label>
+  <RM_APCPredator.components.19.label>верхний лобовой бронелист</RM_APCPredator.components.19.label>
+  <RM_APCPredator.components.20.label>броня крыши</RM_APCPredator.components.20.label>
+  <RM_APCPredator.label>БТР Хищник</RM_APCPredator.label>
+  <RM_APCPredator.components.21.label>сервопривод PLC</RM_APCPredator.components.21.label>
+</LanguageData>

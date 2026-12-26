@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/Vehicles.UpgradeTreeDef[@ParentName="RM_AshigaruUpgradeParent"]/nodes/li[key="RM_AshigaruMonsterChassis"]/upgrades</xpath>
+    <value>
+      <li Class="Vehicles.StatUpgrade">
+        <vehicleStats>
+          <li><def>MoveSpeed</def><value>-1.2</value></li>
+          <li><def>AccelerationRate</def><value>-0.02</value></li>
+        </vehicleStats>
+        <statCategories>
+          <li><def>FuelConsumptionRate</def><value>5</value></li>
+        </statCategories>
+      </li>
+    </value>
+  </Operation>
+</Patch>

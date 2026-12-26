@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_Michel.description>Низкий пятиосный автомобиль на одного водителя и десятерых пассажиров. На крыше можно установить дополнительный багажник. Нагнетатель на капоте улучшает ходовые характеристики и увеличивает расход топлива.</RM_Michel.description>
+  <RM_Michel.properties.roles.0.label>водитель</RM_Michel.properties.roles.0.label>
+  <RM_Michel.properties.roles.1.label>пассажир</RM_Michel.properties.roles.1.label>
+  <RM_Michel.components.0.label>двигатель</RM_Michel.components.0.label>
+  <RM_Michel.components.1.label>левое колесо первой оси</RM_Michel.components.1.label>
+  <RM_Michel.components.2.label>правое колесо первой оси</RM_Michel.components.2.label>
+  <RM_Michel.components.3.label>левое колесо второй оси</RM_Michel.components.3.label>
+  <RM_Michel.components.4.label>правое колесо второй оси</RM_Michel.components.4.label>
+  <RM_Michel.components.5.label>левое колесо третьей оси</RM_Michel.components.5.label>
+  <RM_Michel.components.6.label>правое колесо третьей оси</RM_Michel.components.6.label>
+  <RM_Michel.components.7.label>левое колесо четвёртой оси</RM_Michel.components.7.label>
+  <RM_Michel.components.8.label>правое колесо четвёртой оси</RM_Michel.components.8.label>
+  <RM_Michel.components.9.label>левое колесо пятой оси</RM_Michel.components.9.label>
+  <RM_Michel.components.10.label>правое колесо пятой оси</RM_Michel.components.10.label>
+  <RM_Michel.components.11.label>подвеска первой оси</RM_Michel.components.11.label>
+  <RM_Michel.components.12.label>подвеска второй оси</RM_Michel.components.12.label>
+  <RM_Michel.components.13.label>подвеска третьей оси</RM_Michel.components.13.label>
+  <RM_Michel.components.14.label>подвеска четвёртой оси</RM_Michel.components.14.label>
+  <RM_Michel.components.15.label>подвеска пятой оси</RM_Michel.components.15.label>
+  <RM_Michel.components.16.label>коробка передач</RM_Michel.components.16.label>
+  <RM_Michel.components.17.label>топливный бак</RM_Michel.components.17.label>
+  <RM_Michel.components.18.label>капот</RM_Michel.components.18.label>
+  <RM_Michel.components.19.label>левая бортовая панель</RM_Michel.components.19.label>
+  <RM_Michel.components.20.label>правая бортовая панель</RM_Michel.components.20.label>
+  <RM_Michel.components.21.label>задний бампер</RM_Michel.components.21.label>
+  <RM_Michel.components.22.label>крыша</RM_Michel.components.22.label>
+  <RM_Michel.components.23.label>пассажирские сиденья</RM_Michel.components.23.label>
+</LanguageData>

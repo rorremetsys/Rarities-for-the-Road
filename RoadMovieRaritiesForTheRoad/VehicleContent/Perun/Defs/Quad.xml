@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
+    <defName>RM_PerunQuad</defName>
+    <label>quad autocannon</label>
+    <description>Intercepts incoming missiles, mortar shells, drop pods and hostile aircraft.</description>
+    <turretType>Rotatable</turretType>
+    <restrictionType>RimTankSprites.PerunBearing</restrictionType>
+    <projectile>Bullet_Minigun</projectile>
+    <shotSound>Shot_Minigun</shotSound>
+    <projectileOffset>0.6875</projectileOffset>
+    <warmUpTimer>0</warmUpTimer>
+    <reloadTimer>3</reloadTimer>
+    <rotationSpeed>3</rotationSpeed>
+    <autoSnapTargeting>false</autoSnapTargeting>
+    <minRange>0</minRange>
+    <maxRange>32</maxRange>
+    <magazineCapacity>60</magazineCapacity>
+    <modExtensions>
+      <li Class="RoadMovie.Integrations.VehicleBeltFeed"><loader>External</loader><gunnerRole>gunner</gunnerRole></li>
+    </modExtensions>
+    <genericAmmo>true</genericAmmo>
+    <ammunition><thingDefs><li>Steel</li></thingDefs></ammunition>
+    <fireModes>
+      <li>
+        <label>burst</label>
+        <texPath>UI/Gizmos/FireRate_Burst</texPath>
+        <shotsPerBurst>1</shotsPerBurst>
+        <ticksBetweenShots>3</ticksBetweenShots>
+        <ticksBetweenBursts>4</ticksBetweenBursts>
+      </li>
+    </fireModes>
+    <graphicData>
+      <texPath>Things/Vehicles/FieldEquipment/RimTank/Turrets/MachineGun</texPath>
+      <graphicClass>Vehicles.Graphic_Turret</graphicClass>
+      <shaderType>CutoutComplexPattern</shaderType>
+      <drawSize>(1.75,1.75)</drawSize>
+      <color>(255,255,255)</color>
+    </graphicData>
+  </Vehicles.VehicleTurretDef>
+</Defs>

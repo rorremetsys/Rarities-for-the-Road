@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_RoadLights_Low>Low beams</RM_RoadLights_Low>
+  <RM_RoadLights_LowDesc>Switch the low beams on or off.</RM_RoadLights_LowDesc>
+  <RM_RoadLights_Hazards>Hazard lights</RM_RoadLights_Hazards>
+  <RM_RoadLights_HazardsDesc>Flash the front and rear signals together. An empty tank or loss of mobility switches them on automatically.</RM_RoadLights_HazardsDesc>
+  <RM_RoadLights_Roof>Roof lights</RM_RoadLights_Roof>
+  <RM_RoadLights_RoofDesc>Switch the roof floodlights on or off.</RM_RoadLights_RoofDesc>
+  <RM_RoadLights_Automatic>Restore automatic operation</RM_RoadLights_Automatic>
+</LanguageData>

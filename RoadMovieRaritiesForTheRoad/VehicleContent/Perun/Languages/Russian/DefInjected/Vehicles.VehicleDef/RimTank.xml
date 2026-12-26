@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_Perun.description>Древняя модель лёгкого и высокомобильного танка, созданная для войны с механоидами. Когда-то десятки таких машин шли в бой на ульи механоидов, выжигая их импульсами ЭМИ и разрывая на куски автопушками, но технология производства таких машин давно утрачена. После восстановления танк оснащён 90-мм пушкой и пулемётом на крыше. Башню, основное орудие и пулемёт можно заменять независимо друг от друга.</RM_Perun.description>
+  <RM_Perun.properties.roles.0.label>водитель</RM_Perun.properties.roles.0.label>
+  <RM_Perun.properties.roles.1.label>стрелок</RM_Perun.properties.roles.1.label>
+  <RM_Perun.components.0.label>переднее левое мотор-колесо</RM_Perun.components.0.label>
+  <RM_Perun.components.1.label>переднее правое мотор-колесо</RM_Perun.components.1.label>
+  <RM_Perun.components.2.label>среднее левое мотор-колесо</RM_Perun.components.2.label>
+  <RM_Perun.components.3.label>среднее правое мотор-колесо</RM_Perun.components.3.label>
+  <RM_Perun.components.4.label>заднее левое мотор-колесо</RM_Perun.components.4.label>
+  <RM_Perun.components.5.label>заднее правое мотор-колесо</RM_Perun.components.5.label>
+  <RM_Perun.components.6.label>передняя левая подвеска</RM_Perun.components.6.label>
+  <RM_Perun.components.7.label>передняя правая подвеска</RM_Perun.components.7.label>
+  <RM_Perun.components.8.label>средняя левая подвеска</RM_Perun.components.8.label>
+  <RM_Perun.components.9.label>средняя правая подвеска</RM_Perun.components.9.label>
+  <RM_Perun.components.10.label>задняя левая подвеска</RM_Perun.components.10.label>
+  <RM_Perun.components.11.label>задняя правая подвеска</RM_Perun.components.11.label>
+  <RM_Perun.components.12.label>тяговый электродвигатель</RM_Perun.components.12.label>
+  <RM_Perun.components.13.label>левый бронелист</RM_Perun.components.13.label>
+  <RM_Perun.components.14.label>правый бронелист</RM_Perun.components.14.label>
+  <RM_Perun.components.15.label>тяговая батарея</RM_Perun.components.15.label>
+  <RM_Perun.components.16.label>лобовая броня</RM_Perun.components.16.label>
+  <RM_Perun.components.17.label>кормовая броня</RM_Perun.components.17.label>
+  <RM_Perun.components.18.label>обивка</RM_Perun.components.18.label>
+  <RM_Perun.components.19.label>приборная панель</RM_Perun.components.19.label>
+  <RM_Perun.components.20.label>рулевое управление</RM_Perun.components.20.label>
+  <RM_Perun.components.21.label>инвертор</RM_Perun.components.21.label>
+  <RM_Perun.components.22.label>броня капота</RM_Perun.components.22.label>
+  <RM_Perun.components.23.label>броня крыши</RM_Perun.components.23.label>
+  <RM_Perun.label>Перун</RM_Perun.label>
+  <RM_Perun.components.24.label>сервопривод PLC</RM_Perun.components.24.label>
+</LanguageData>

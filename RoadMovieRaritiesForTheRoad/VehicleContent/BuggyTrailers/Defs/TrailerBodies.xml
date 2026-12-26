@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <Vehicles.RetextureDef Name="RM_BuggyTrailerBodyGraphic" Abstract="True">
+    <graphicData>
+      <graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+      <shaderType>CutoutComplexPattern</shaderType>
+      <drawSize>(4,6)</drawSize>
+      <color>(92, 103, 104)</color>
+    </graphicData>
+  </Vehicles.RetextureDef>
+  <Vehicles.RetextureDef ParentName="RM_BuggyTrailerBodyGraphic">
+    <defName>RM_BuggyTrailerCanvas</defName>
+    <graphicData>
+      <texPath>Things/Vehicles/BuggyTrailers/Shared/Canvas</texPath>
+    </graphicData>
+  </Vehicles.RetextureDef>
+  <Vehicles.RetextureDef ParentName="RM_BuggyTrailerBodyGraphic">
+    <defName>RM_BuggyTrailerCargo</defName>
+    <graphicData>
+      <texPath>Things/Vehicles/BuggyTrailers/Shared/Cargo</texPath>
+    </graphicData>
+  </Vehicles.RetextureDef>
+  <Vehicles.RetextureDef ParentName="RM_BuggyTrailerBodyGraphic">
+    <defName>RM_BuggyTrailerCage</defName>
+    <graphicData>
+      <texPath>Things/Vehicles/BuggyTrailers/Regular/Cage</texPath>
+    </graphicData>
+    <modExtensions>
+      <li Class="RoadMovie.BuggyTrailers.CageDepth">
+        <min>(-0.859338,-0.192204,-2.65196)</min>
+        <max>(0.859337,1.03823,0.50932)</max>
+        <axleHeight>-0.708677</axleHeight>
+      </li>
+    </modExtensions>
+  </Vehicles.RetextureDef>
+  <Vehicles.RetextureDef ParentName="RM_BuggyTrailerBodyGraphic">
+    <defName>RM_BuggyTrailerRaiderCage</defName>
+    <graphicData>
+      <texPath>Things/Vehicles/BuggyTrailers/Raider/Cage</texPath>
+      <color>(150, 154, 151)</color>
+    </graphicData>
+    <modExtensions>
+      <li Class="RoadMovie.BuggyTrailers.CageDepth">
+        <min>(-1.074259,-0.192204,-2.817798)</min>
+        <max>(1.074258,1.249862,0.50932)</max>
+        <axleHeight>-0.708677</axleHeight>
+      </li>
+    </modExtensions>
+  </Vehicles.RetextureDef>
+  <Vehicles.RetextureDef ParentName="RM_BuggyTrailerBodyGraphic">
+    <defName>RM_BuggyTrailerArmored</defName>
+    <graphicData>
+      <texPath>Things/Vehicles/BuggyTrailers/Regular/Armored</texPath>
+    </graphicData>
+  </Vehicles.RetextureDef>
+  <Vehicles.RetextureDef ParentName="RM_BuggyTrailerBodyGraphic">
+    <defName>RM_BuggyTrailerRaiderArmored</defName>
+    <graphicData>
+      <texPath>Things/Vehicles/BuggyTrailers/Raider/Armored</texPath>
+      <color>(150, 154, 151)</color>
+    </graphicData>
+  </Vehicles.RetextureDef>
+  <Vehicles.RetextureDef ParentName="RM_BuggyTrailerBodyGraphic">
+    <defName>RM_BuggyTrailerGenerator</defName>
+    <graphicData>
+      <texPath>Things/Vehicles/BuggyTrailers/Generator/Idle</texPath>
+      <drawSize>(4,7)</drawSize>
+    </graphicData>
+  </Vehicles.RetextureDef>
+  <Vehicles.RetextureDef ParentName="RM_BuggyTrailerBodyGraphic">
+    <defName>RM_BuggyTrailerGeneratorRun</defName>
+    <graphicData>
+      <texPath>Things/Vehicles/BuggyTrailers/Generator/Run</texPath>
+      <drawSize>(4,7)</drawSize>
+    </graphicData>
+  </Vehicles.RetextureDef>
+  <Vehicles.RetextureDef ParentName="RM_BuggyTrailerBodyGraphic">
+    <defName>RM_BuggyTrailerGeneratorTow</defName>
+    <graphicData>
+      <texPath>Things/Vehicles/BuggyTrailers/Generator/Tow</texPath>
+      <drawSize>(4,7)</drawSize>
+    </graphicData>
+  </Vehicles.RetextureDef>
+  <Vehicles.RetextureDef ParentName="RM_BuggyTrailerBodyGraphic">
+    <defName>RM_BuggyTrailerKitchen</defName>
+    <graphicData>
+      <texPath>Things/Vehicles/BuggyTrailers/Kitchen/Kitchen</texPath>
+      <drawSize>(4,7)</drawSize>
+    </graphicData>
+  </Vehicles.RetextureDef>
+</Defs>

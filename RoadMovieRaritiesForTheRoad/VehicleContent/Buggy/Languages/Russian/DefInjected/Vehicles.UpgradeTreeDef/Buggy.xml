@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_SpriteBuggy_Upgrades.nodes.0.label>Навесная броня</RM_SpriteBuggy_Upgrades.nodes.0.label>
+  <RM_SpriteBuggy_Upgrades.nodes.0.description>Закрепить на кузове бронепанели, защищающие водителя, пассажира и лоб машины от прямого обстрела.</RM_SpriteBuggy_Upgrades.nodes.0.description>
+  <RM_SpriteBuggy_Upgrades.nodes.1.label>Суперчарджер</RM_SpriteBuggy_Upgrades.nodes.1.label>
+  <RM_SpriteBuggy_Upgrades.nodes.1.description>Установить нагнетатель в задней части багги. Максимальная скорость возрастает на 20%, ускорение на 60%, а расход топлива на 40%. С учётом дополнительного бонуса к скорости на карте мира в 20% караван движется на 44% быстрее.</RM_SpriteBuggy_Upgrades.nodes.1.description>
+  <RM_SpriteBuggy_Upgrades.nodes.2.label>Рейдерский кузов в стиле Spikecore</RM_SpriteBuggy_Upgrades.nodes.2.label>
+  <RM_SpriteBuggy_Upgrades.nodes.2.description>Узри меня! Установить на багги потёртый рейдерский кузов. Установленные броня и суперчарджер получат такую же отделку. При включённом Ideology для установки требуется стиль Spikecore колонии.</RM_SpriteBuggy_Upgrades.nodes.2.description>
+</LanguageData>

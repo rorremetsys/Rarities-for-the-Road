@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_RimAPC.label>БТР Жабык</RM_RimAPC.label>
+  <RM_RimAPC.description>Электрический бронетранспортёр на воздушной подушке. На Блестящих мирах обычно используется местными полицейскими силами, но в брошенных на произвол судьбы колониях вроде этой он редкий гость. Экипаж состоит из водителя и бортстрелка. БТР может перевозить до восьми пассажиров.</RM_RimAPC.description>
+  <RM_RimAPC.components.6.label>броня левого борта</RM_RimAPC.components.6.label>
+  <RM_RimAPC.components.7.label>броня правого борта</RM_RimAPC.components.7.label>
+  <RM_RimAPC.components.8.label>лобовая броня</RM_RimAPC.components.8.label>
+  <RM_RimAPC.components.9.label>кормовая броня</RM_RimAPC.components.9.label>
+  <RM_RimAPC.components.10.label>броня крыши</RM_RimAPC.components.10.label>
+  <RM_RimAPC.properties.roles.0.label>водитель</RM_RimAPC.properties.roles.0.label>
+  <RM_RimAPC.properties.roles.1.label>стрелок</RM_RimAPC.properties.roles.1.label>
+  <RM_RimAPC.properties.roles.2.label>пассажир</RM_RimAPC.properties.roles.2.label>
+</LanguageData>

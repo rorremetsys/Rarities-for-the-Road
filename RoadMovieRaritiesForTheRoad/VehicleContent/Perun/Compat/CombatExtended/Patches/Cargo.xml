@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Allow for the mass of CE's 90 mm ammunition. -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleDef[defName="RM_Perun"]/vehicleStats/CargoCapacity</xpath>
+    <value><CargoCapacity>300</CargoCapacity></value>
+  </Operation>
+</Patch>

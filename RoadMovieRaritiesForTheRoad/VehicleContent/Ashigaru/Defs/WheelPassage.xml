@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Native VF path grids are keyed by a registered VehicleDef. Neither the
+       pickup nor its saved ThingDef changes when it switches path grids. -->
+  <Vehicles.VehicleDef ParentName="RM_AshigaruStockWheelProfile">
+    <defName>RM_AshigaruMonsterWheelPath</defName>
+    <label>Ashigaru monster truck wheel track</label>
+    <enabled>None</enabled>
+    <buildDef>RM_AshigaruMonsterWheelPath_Blueprint</buildDef>
+    <size>(5,5)</size>
+    <modExtensions>
+      <li Class="RoadMovie.Ashigaru.WheelClearance">
+        <maxHeight>1.5</maxHeight>
+        <chunkHeight>0.65</chunkHeight>
+        <impactDamage>32</impactDamage>
+        <heights>
+          <li><defName>AncientRustedCarFrame</defName><height>0.8</height></li>
+          <li><defName>AncientRustedCar</defName><height>1.4</height></li>
+          <li><defName>AncientRustedTruck</defName><height>2.4</height></li>
+          <li><defName>AncientAPC</defName><height>2.2</height></li>
+          <li><defName>VVE_Traveller</defName><height>1.45</height></li>
+          <li><defName>RM_SpriteBuggy</defName><height>1.3</height></li>
+          <li><defName>RM_RaiderBuggy</defName><height>1.4</height></li>
+        </heights>
+      </li>
+    </modExtensions>
+  </Vehicles.VehicleDef>
+  <!-- VF applies the enabled flag to each buildDef on game start and load.
+       Keep the disabled path grid out of the civilian pickup's build rules. -->
+  <Vehicles.VehicleBuildDef ParentName="VehicleBaseBuildable">
+    <defName>RM_AshigaruMonsterWheelPath_Blueprint</defName>
+    <label>Ashigaru monster truck wheel track</label>
+    <thingToSpawn>RM_AshigaruMonsterWheelPath</thingToSpawn>
+    <designationCategory IsNull="True" />
+    <size>(5,5)</size>
+    <graphicData>
+      <texPath>Things/Vehicles/Ashigaru/MonsterCivil</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(3.25,6)</drawSize>
+    </graphicData>
+  </Vehicles.VehicleBuildDef>
+</Defs>

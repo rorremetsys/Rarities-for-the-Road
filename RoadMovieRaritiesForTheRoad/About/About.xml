@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Road Movie: Rarities for the Road</name>
+  <author>Korvet</author>
+  <packageId>Korvet.RoadMovie.RaritiesForTheRoad</packageId>
+  <modVersion>0.1.0</modVersion>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <description>Nineteen vehicles and trailers for Vehicle Framework. Use this pack on its own or alongside Road Movie. Ride an Angel or Akira, take a Ferret off road, haul cargo and fuel with a Werebull, or carry passengers in a Pazik or a five-axle Michel. The pack also includes the Brubacker, the Quadro, civilian and police versions of the Stallion and Ashigaru, both Bullfrog variants, three trailers, upgrades, lights, spare parts and ammunition. Choose from Blue Splinter, Chaos Pattern and Pimped Leopard paint schemes. On police vehicles, you can paint the body and stripes separately. The Predator launcher fires eight standard rocket types. Biotech adds a tox gas rocket and Anomaly adds a deadlife dust rocket.
+
+Look for a Perun or Predator wreck on your starting map, even without Ideology. With Ideology, you can also find these wrecks among ancient junk on other maps. Each map starts with at most one of the two wrecks. Vanilla Vehicles Expanded lets you restore them on site. Neither vehicle can be built from scratch.</description>
+  <modDependencies>
+    <li>
+      <packageId>ludeon.rimworld.odyssey</packageId>
+      <displayName>Odyssey</displayName>
+    </li>
+    <li>
+      <packageId>SmashPhil.VehicleFramework</packageId>
+      <displayName>Vehicle Framework</displayName>
+      <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3014915404</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>OskarPotocki.VanillaFactionsExpanded.Core</packageId>
+      <displayName>Vanilla Expanded Framework</displayName>
+      <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2023507013</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>RimThunder.Core</packageId>
+      <displayName>RimThunder - Core</displayName>
+      <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3070495204</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>ludeon.rimworld.odyssey</li>
+    <li>brrainz.harmony</li>
+    <li>SmashPhil.VehicleFramework</li>
+    <li>OskarPotocki.VanillaFactionsExpanded.Core</li>
+    <li>OskarPotocki.VanillaVehiclesExpanded</li>
+    <li>Farxmai2.VanillaDeconstructableVehicles</li>
+    <li>Dubwise.Rimefeller</li>
+    <li>Dubwise.DubsBadHygiene</li>
+    <li>RimThunder.Core</li>
+    <li>CETeam.CombatExtended</li>
+    <li>CETeam.CombatExtended_steam</li>
+    <li>CETeam.CombatExtendedArmory</li>
+    <li>trigger.emplacedatgms</li>
+  </loadAfter>
+  <incompatibleWith><li>Korvet.RimTankTesla</li></incompatibleWith>
+</ModMetaData>

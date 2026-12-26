@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ShaderDef>
+    <defName>RM_VehiclePattern</defName>
+    <shaderProgram>
+      <fragmentShaderFileName>RM_VehiclePattern.frag.glsl</fragmentShaderFileName>
+      <transparent>true</transparent>
+      <depthWrite>true</depthWrite>
+      <renderQueue>2900</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef>
+    <defName>RM_VehiclePattern</defName>
+    <shaderPath>RM_VehiclePattern</shaderPath>
+    <uiShaderPath>CutoutComplexPatternUI</uiShaderPath>
+  </ShaderTypeDef>
+
+  <ShaderDef>
+    <defName>RM_VehicleRGB</defName>
+    <shaderProgram>
+      <fragmentShaderFileName>RM_VehicleRGB.frag.glsl</fragmentShaderFileName>
+      <transparent>true</transparent>
+      <depthWrite>true</depthWrite>
+      <renderQueue>2900</renderQueue>
+    </shaderProgram>
+  </ShaderDef>
+  <ShaderTypeDef>
+    <defName>RM_VehicleRGB</defName>
+    <shaderPath>RM_VehicleRGB</shaderPath>
+    <uiShaderPath>CutoutComplexRGBUI</uiShaderPath>
+  </ShaderTypeDef>
+</Defs>

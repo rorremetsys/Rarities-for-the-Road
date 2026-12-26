@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- As for VVE_ArtilleryWreck, replace the fixed rubble with a single salvage list.
+       One slag chunk smelts into 15 steel. Keep the full counts for the native Kill return. -->
+  <Operation Class="PatchOperationRemove">
+    <xpath>/Defs/ThingDef[defName="RM_AncientPerun" or defName="RM_AncientCataphractAPC"]/*[self::killedLeavings or self::costList]</xpath>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="RM_AncientPerun"]</xpath>
+    <value>
+      <costList>
+        <RM_CompositeArmorPlate>22</RM_CompositeArmorPlate>
+        <RM_ElectricMotor>1</RM_ElectricMotor>
+        <RM_MotorWheel>6</RM_MotorWheel>
+        <VVE_CarSuspension>6</VVE_CarSuspension>
+        <VVE_CarBattery>4</VVE_CarBattery>
+        <VVE_CarWiring>6</VVE_CarWiring>
+        <ComponentIndustrial>6</ComponentIndustrial>
+        <ComponentSpacer>3</ComponentSpacer>
+        <ChunkSlagSteel>10</ChunkSlagSteel>
+        <Shell_HighExplosive>3</Shell_HighExplosive>
+      </costList>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="RM_AncientCataphractAPC"]</xpath>
+    <value>
+      <costList>
+        <RM_CompositeArmorPlate>58</RM_CompositeArmorPlate>
+        <RM_ElectricMotor>1</RM_ElectricMotor>
+        <RM_MotorWheel>4</RM_MotorWheel>
+        <VVE_CarSuspension>4</VVE_CarSuspension>
+        <VVE_CarBattery>10</VVE_CarBattery>
+        <VVE_CarWiring>10</VVE_CarWiring>
+        <VVE_CarTransmission>4</VVE_CarTransmission>
+        <ComponentIndustrial>24</ComponentIndustrial>
+        <ComponentSpacer>8</ComponentSpacer>
+        <ChunkSlagSteel>40</ChunkSlagSteel>
+        <Chemfuel>20</Chemfuel>
+      </costList>
+    </value>
+  </Operation>
+  <!-- Only the comp pays out for deconstruction. Kill still uses the native costList return. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="RM_AncientPerun" or defName="RM_AncientCataphractAPC"]</xpath>
+    <value>
+      <resourcesFractionWhenDeconstructed>0</resourcesFractionWhenDeconstructed>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="RM_AncientPerun"]/comps</xpath>
+    <value>
+      <li Class="RoadMovie.CompProperties_WreckSalvage">
+        <maximumPercent>33</maximumPercent>
+        <part>RM_PLCServoDrive</part>
+        <chance>0.33</chance>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="RM_AncientCataphractAPC"]/comps</xpath>
+    <value>
+      <li Class="RoadMovie.CompProperties_WreckSalvage">
+        <maximumPercent>35</maximumPercent>
+        <part>RM_PLCServoDrive</part>
+        <chance>0.33</chance>
+      </li>
+    </value>
+  </Operation>
+</Patch>

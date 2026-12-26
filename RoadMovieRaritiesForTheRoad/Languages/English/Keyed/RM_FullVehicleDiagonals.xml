@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_FullVehicleDiagonals>Use dedicated diagonal vehicle sprites</RM_FullVehicleDiagonals>
+  <RM_FullVehicleDiagonalsDesc>Show Road Movie vehicles in a three-quarter view on diagonals. Clear this to rotate their north and south sprites instead. Changes take effect immediately.</RM_FullVehicleDiagonalsDesc>
+</LanguageData>

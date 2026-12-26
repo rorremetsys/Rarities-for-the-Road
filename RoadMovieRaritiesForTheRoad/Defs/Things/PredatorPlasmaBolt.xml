@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <HediffDef ParentName="BurnBase">
+    <defName>RM_PredatorPlasmaWound</defName>
+    <label>plasma burn</label>
+    <labelNoun>a plasma burn</labelNoun>
+    <description>An injury caused by direct contact with concentrated plasma.</description>
+    <comps>
+      <li Class="HediffCompProperties_GetsPermanent">
+        <permanentLabel>plasma burn scar</permanentLabel>
+      </li>
+    </comps>
+    <injuryProps>
+      <destroyedLabel>Vaporized</destroyedLabel>
+      <alwaysUseDestroyedLabel>true</alwaysUseDestroyedLabel>
+    </injuryProps>
+  </HediffDef>
+
+  <DamageDef ParentName="Bullet">
+    <defName>RM_PredatorPlasma</defName>
+    <label>plasma</label>
+    <deathMessage>{0} was killed by a plasma bolt.</deathMessage>
+    <hediff>RM_PredatorPlasmaWound</hediff>
+    <makesBlood>false</makesBlood>
+    <minDamageToFragment>1000</minDamageToFragment>
+    <overkillPctToDestroyPart>0~0.05</overkillPctToDestroyPart>
+    <buildingDamageFactor>1</buildingDamageFactor>
+  </DamageDef>
+
+  <DamageDef ParentName="Flame">
+    <defName>RM_PredatorPlasmaHeat</defName>
+    <label>plasma heat</label>
+    <workerClass>RoadMovie.PredatorPlasmaHeatDamage</workerClass>
+    <deathMessage>{0} was killed by a blast of plasma heat.</deathMessage>
+    <defaultDamage>160</defaultDamage>
+    <defaultArmorPenetration>0.85</defaultArmorPenetration>
+    <explosionAffectOutsidePartsOnly>true</explosionAffectOutsidePartsOnly>
+    <explosionColorCenter>(0.68, 0.88, 1)</explosionColorCenter>
+    <explosionColorEdge>(1, 0.56, 0.27)</explosionColorEdge>
+    <soundExplosion>Explosion_Vaporize</soundExplosion>
+  </DamageDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>RM_PredatorPlasmaBolt</defName>
+    <label>plasma bolt</label>
+    <thingClass>RoadMovie.PredatorPlasmaBolt</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Predator/PlasmaLanceBolt</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>TransparentPostLight</shaderType>
+      <drawSize>(0.875,2)</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>RM_PredatorPlasma</damageDef>
+      <damageAmountBase>200</damageAmountBase>
+      <armorPenetrationBase>1.50</armorPenetrationBase>
+      <stoppingPower>2</stoppingPower>
+      <speed>150</speed>
+      <explosionRadius>4.9</explosionRadius>
+      <explosionDamageFalloff>true</explosionDamageFalloff>
+      <explosionChanceToStartFire>0.55</explosionChanceToStartFire>
+    </projectile>
+  </ThingDef>
+</Defs>

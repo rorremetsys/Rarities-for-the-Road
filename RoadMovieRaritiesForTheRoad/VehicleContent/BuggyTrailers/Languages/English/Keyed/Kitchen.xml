@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_TrailerKitchenUnload>Unload the trailer and cancel any loading orders before installing a field kitchen.</RM_TrailerKitchenUnload>
+  <RM_TrailerKitchenNoPassengers>The field kitchen has no space for passengers or animals.</RM_TrailerKitchenNoPassengers>
+  <RM_TrailerKitchenRefit>Finish or cancel the field kitchen refit before loading cargo.</RM_TrailerKitchenRefit>
+</LanguageData>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_ChemfuelRoofTurret.label>турельный пулемёт</RM_ChemfuelRoofTurret.label>
+  <RM_ChemfuelRoofTurret.description>Пулемёт на поворотной установке с лентой на 200 патронов. Стрелок управляет огнём со второго места в кабине.</RM_ChemfuelRoofTurret.description>
+  <RM_ChemfuelRoofTurret.fireModes.0.label>очередь</RM_ChemfuelRoofTurret.fireModes.0.label>
+</LanguageData>

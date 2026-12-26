@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RM_AshigaruUnparkFirst>Перед снятием шасси выведите пикап на свободную площадку для штатных колёс.</RM_AshigaruUnparkFirst>
+  <RM_AshigaruNeedsClearance>Для установки больших колёс освободите площадку 5×5 вокруг пикапа.</RM_AshigaruNeedsClearance>
+  <RM_AshigaruPassageBlocked>Проезд перекрыт. Для монстр-трака требуется свободное место по ширине колёс.</RM_AshigaruPassageBlocked>
+  <RM_AshigaruNoHitch>Сцепка недоступна с шасси монстр-трака и во время его установки.</RM_AshigaruNoHitch>
+  <RM_AshigaruUnhitchFirst>Перед установкой шасси монстр-трака отцепите прицеп или отмените приказ на сцепку.</RM_AshigaruUnhitchFirst>
+  <RM_AshigaruRefitBusy>Сначала завершите или отмените текущее улучшение.</RM_AshigaruRefitBusy>
+  <RM_AshigaruBedWork>Идёт установка или демонтаж оружия в кузове.</RM_AshigaruBedWork>
+  <RM_AshigaruBedUsed>В кузове {0}. Вместимость — четыре человека или три взрослые свиньи.</RM_AshigaruBedUsed>
+  <RM_AshigaruBedFull>Эта группа не поместится. Вместимость кузова — четыре человека или три взрослые свиньи. Сейчас в кузове {0}.</RM_AshigaruBedFull>
+  <RM_AshigaruGunOccupiesBed>За стрелком занято {0}/2 мест. Каждое подходит человеку или некрупному животному, например собаке.</RM_AshigaruGunOccupiesBed>
+  <RM_AshigaruClearBed>Перед установкой оружия освободите кузов и отмените назначенную посадку или погрузку.</RM_AshigaruClearBed>
+</LanguageData>

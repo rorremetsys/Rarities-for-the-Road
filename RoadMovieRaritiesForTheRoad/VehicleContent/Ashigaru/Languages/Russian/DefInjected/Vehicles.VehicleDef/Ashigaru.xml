@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RM_AshigaruMonsterWheelPath.label>колея монстр-трака Асигару</RM_AshigaruMonsterWheelPath.label>
+  <RM_Ashigaru.label>пикап Асигару</RM_Ashigaru.label>
+  <RM_Ashigaru.description>Мощный пикап, популярный среди воинов дорог и фермеров. В кузов может быть установлено оружие, например тяжёлый пулемёт. Без вооружения в кузов помещается до четырёх человек, и ещё четыре человека, включая водителя, поместятся в кабине. Также пригодится, если нужно отвезти свиней на ярмарку. Имеет фаркоп для легкового прицепа. Ещё больше свиней!</RM_Ashigaru.description>
+  <RM_Ashigaru.properties.roles.0.label>водитель</RM_Ashigaru.properties.roles.0.label>
+  <RM_Ashigaru.properties.roles.1.label>пассажиры кабины</RM_Ashigaru.properties.roles.1.label>
+  <RM_Ashigaru.properties.roles.2.label>кузов у кабины</RM_Ashigaru.properties.roles.2.label>
+  <RM_Ashigaru.properties.roles.3.label>кузов у заднего борта</RM_Ashigaru.properties.roles.3.label>
+  <RM_AshigaruPolice.label>полицейский пикап Асигару</RM_AshigaruPolice.label>
+  <RM_AshigaruPolice.description>Мощный пикап, популярный среди воинов дорог и фермеров. В кузов может быть установлено оружие, например тяжёлый пулемёт. Без вооружения в кузов помещается до четырёх человек, и ещё четыре человека, включая водителя, поместятся в кабине. Также пригодится, если нужно отвезти свиней на ярмарку. Имеет фаркоп для легкового прицепа. Этот пикап имеет полицейскую раскраску.</RM_AshigaruPolice.description>
+  <RM_AshigaruPolice.properties.roles.0.label>водитель</RM_AshigaruPolice.properties.roles.0.label>
+  <RM_AshigaruPolice.properties.roles.1.label>пассажиры кабины</RM_AshigaruPolice.properties.roles.1.label>
+  <RM_AshigaruPolice.properties.roles.2.label>кузов у кабины</RM_AshigaruPolice.properties.roles.2.label>
+  <RM_AshigaruPolice.properties.roles.3.label>кузов у заднего борта</RM_AshigaruPolice.properties.roles.3.label>
+</LanguageData>

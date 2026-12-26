@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_PLCServoDrive.label>сервопривод PLC</RM_PLCServoDrive.label>
+  <RM_PLCServoDrive.description>Программируемый контроллер электромобиля. Согласует работу ходовой части, электрооборудования и оружейных установок. При разрушении машина превратится в кирпич.</RM_PLCServoDrive.description>
+</LanguageData>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <Vehicles.PatternDef>
+    <defName>RM_ChaosPattern</defName>
+    <label>Chaos Pattern</label>
+    <path>Graphics/Patterns/RoadMovie/ChaosPattern</path>
+  </Vehicles.PatternDef>
+</Defs>

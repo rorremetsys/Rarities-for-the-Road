@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <WorkGiverDef>
+    <defName>RM_QuadroBringPackedLauncher</defName>
+    <label>load packed equipment</label><verb>load</verb><gerund>loading</gerund>
+    <giverClass>RoadMovie.Quadro.WorkGiver_BringPackedEquipment</giverClass>
+    <workType>Hauling</workType><priorityInType>60</priorityInType>
+    <requiredCapacities><li>Manipulation</li></requiredCapacities>
+  </WorkGiverDef>
+  <JobDef>
+    <defName>RM_QuadroHaulPackedLauncher</defName>
+    <driverClass>RoadMovie.Quadro.JobDriver_BringPackedEquipment</driverClass>
+    <reportString>Loading TargetA onto TargetB.</reportString>
+  </JobDef>
+</Defs>

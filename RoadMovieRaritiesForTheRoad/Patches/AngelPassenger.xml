@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleDef[defName="RMBT_Angel"]/description | Defs/Vehicles.VehicleBuildDef[defName="RMBT_Angel_Blueprint"]/description</xpath>
+    <value><description>A reliable road motorcycle popular with bikers and raiders. It has a passenger seat behind the rider and a small luggage rack. It’s fast and fuel-efficient on roads, but winter weather and rough terrain slow it down.</description></value>
+  </Operation>
+</Patch>

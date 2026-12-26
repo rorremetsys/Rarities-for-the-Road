@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_Akira.description>Редкий и мощный супербайк с усиленной рамой, популярный среди гонщиков на Блестящих мирах. Разгоняется наравне со спорткаром, а на предельной скорости обгоняет его, но расходует слишком много топлива на длинных дистанциях. Вмещает одного водителя и немного груза.</RM_Akira.description>
+  <RM_Akira.properties.roles.0.label>водитель</RM_Akira.properties.roles.0.label>
+  <RM_Akira.components.0.label>переднее колесо</RM_Akira.components.0.label>
+  <RM_Akira.components.1.label>заднее колесо</RM_Akira.components.1.label>
+  <RM_Akira.components.2.label>двигатель</RM_Akira.components.2.label>
+  <RM_Akira.components.3.label>передняя подвеска</RM_Akira.components.3.label>
+  <RM_Akira.components.4.label>задняя подвеска</RM_Akira.components.4.label>
+</LanguageData>

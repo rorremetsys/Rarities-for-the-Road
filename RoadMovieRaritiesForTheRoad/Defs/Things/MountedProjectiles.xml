@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BaseBullet" Name="RM_HeavyMachineGunRound">
+    <defName>RM_HeavyMachineGunBullet</defName>
+    <label>heavy machine gun bullet</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>20</damageAmountBase>
+      <armorPenetrationBase>0.30</armorPenetrationBase>
+      <stoppingPower>1</stoppingPower>
+      <speed>46</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="RM_HeavyMachineGunRound">
+    <defName>RM_PredatorBowBullet</defName>
+    <projectile>
+      <stoppingPower>0.5</stoppingPower>
+      <speed>70</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet" Name="RM_MountedRocket" Abstract="True">
+    <thingClass>Projectile_Explosive</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Rocket_Big</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>TransparentPostLight</shaderType>
+    </graphicData>
+    <projectile>
+      <damageDef>Bomb</damageDef>
+      <explosionRadius>3.9</explosionRadius>
+      <speed>50</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="RM_MountedRocket">
+    <defName>RM_CarlGustafRound</defName>
+    <label>Carl Gustaf shell</label>
+    <projectile>
+      <damageAmountBase>75</damageAmountBase>
+      <armorPenetrationBase>0.75</armorPenetrationBase>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="RM_MountedRocket">
+    <defName>RM_FagotMissile</defName>
+    <label>Fagot missile</label>
+    <projectile>
+      <damageAmountBase>110</damageAmountBase>
+      <armorPenetrationBase>1.10</armorPenetrationBase>
+    </projectile>
+  </ThingDef>
+</Defs>

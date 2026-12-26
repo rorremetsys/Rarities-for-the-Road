@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/Vehicles.UpgradeTreeDef[@Name='RM_AshigaruUpgradeParent']/nodes/li[upgrades/li/turrets/li/key='RM_AshigaruMount']</xpath>
+    <value>
+      <graphicOverlays>
+        <li>
+          <identifier>PickupPedestal</identifier>
+          <graphicData>
+            <texPath>Things/Vehicles/Ashigaru/Stand</texPath>
+            <graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+            <shaderType>CutoutComplexPattern</shaderType>
+            <drawSize>(3.25,6)</drawSize>
+            <color>(255,255,255)</color>
+            <layer>6</layer>
+          </graphicData>
+        </li>
+      </graphicOverlays>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/Vehicles.UpgradeTreeDef[@Name='RM_AshigaruUpgradeParent']/nodes/li[upgrades/li/turrets/li/key='RM_AshigaruMount']/upgrades/li[@Class='Vehicles.VehicleUpgrade']</xpath>
+    <value>
+      <roles>
+        <li>
+          <key>RM_CageFront</key>
+          <remove>true</remove>
+        </li>
+        <li>
+          <key>RM_CageRear</key>
+          <remove>true</remove>
+        </li>
+        <li>
+          <key>RM_AshigaruGunner</key>
+          <label>gunner</label>
+          <slots>1</slots>
+          <slotsToOperate>1</slotsToOperate>
+          <handlingTypes>Turret</handlingTypes>
+          <turretIds>
+            <li>RM_AshigaruMount</li>
+          </turretIds>
+          <pawnRenderer>
+            <layer>8</layer>
+            <showBody>true</showBody>
+          </pawnRenderer>
+        </li>
+        <li>
+          <key>RM_AshigaruBench</key>
+          <label>places behind gunner</label>
+          <slots>2</slots>
+          <slotsToOperate>0</slotsToOperate>
+          <handlingTypes>None</handlingTypes>
+          <pawnRenderer>
+            <layer>8</layer>
+            <showBody>true</showBody>
+            <drawOffsetEast>(-2.028875,0,0.189046)</drawOffsetEast>
+            <drawOffsetWest>(2.028875,0,0.189046)</drawOffsetWest>
+            <drawOffsetNorth>(0.000000,0,-1.428860)</drawOffsetNorth>
+            <drawOffsetSouth>(0.000000,0,1.856903)</drawOffsetSouth>
+            <drawOffsetNorthEast>(-1.434631,0.000000,-0.996391)</drawOffsetNorthEast>
+            <drawOffsetSouthEast>(-1.434632,0.000000,1.398250)</drawOffsetSouthEast>
+            <drawOffsetSouthWest>(1.434632,0.000000,1.398250)</drawOffsetSouthWest>
+            <drawOffsetNorthWest>(1.434631,0.000000,-0.996391)</drawOffsetNorthWest>
+          </pawnRenderer>
+        </li>
+      </roles>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/Vehicles.UpgradeTreeDef[@Name='RM_AshigaruUpgradeParent']/nodes/li[upgrades/li/turrets/li/key='RM_AshigaruMount']/upgrades/li/turrets/li</xpath>
+    <value>
+      <drawLayer>6</drawLayer>
+      <defaultAngleRotated>0</defaultAngleRotated>
+      <angleRestricted>(300,60)</angleRestricted>
+      <renderProperties>
+        <east>(-1.107903,0.638031)</east>
+        <west>(1.107903,0.638031)</west>
+        <north>(0.000000,-0.174802)</north>
+        <south>(0.000000,1.619446)</south>
+        <northEast>(-0.783406,0.024318)</northEast>
+        <southEast>(-0.783406,1.331954)</southEast>
+        <southWest>(0.783406,1.331954)</southWest>
+        <northWest>(0.783406,0.024318)</northWest>
+      </renderProperties>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Road Movie</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationAttributeSet">
+          <xpath>Defs/Vehicles.UpgradeTreeDef[@Name='RM_AshigaruUpgradeParent']/nodes/li[upgrades/li/turrets/li/key='RM_AshigaruMount']/upgrades/li/turrets/li/renderProperties</xpath>
+          <attribute>Class</attribute>
+          <value>RoadMovie.Integrations.RoadMovieTurretMount</value>
+        </li>
+        <li Class="PatchOperationAttributeSet">
+          <xpath>Defs/Vehicles.UpgradeTreeDef[@Name='RM_AshigaruUpgradeParent']/nodes/li[upgrades/li/turrets/li/key='RM_AshigaruMount']/upgrades/li/roles/li/pawnRenderer[drawOffsetNorthEast]</xpath>
+          <attribute>Class</attribute>
+          <value>RoadMovie.Integrations.RoadMovieSeatRenderer</value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

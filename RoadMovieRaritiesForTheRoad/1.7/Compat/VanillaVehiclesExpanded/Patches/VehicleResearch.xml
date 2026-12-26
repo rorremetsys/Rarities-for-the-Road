@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Complex Vehicles already requires Fabrication and Microelectronics. Keep Otto Cycle. -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleBuildDef[starts-with(defName, "RM_")]/researchPrerequisites[li="EnginePlus"]/li[.="MicroelectronicsBasics" or .="Fabrication"]</xpath>
+    <value><li>VVE_ComplexVehicles</li></value>
+  </Operation>
+</Patch>

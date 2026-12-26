@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[@Name="RM_PredatorAmmoBase"]/recipeMaker/researchPrerequisites</xpath>
+    <value><li>CE_AdvancedLaunchers</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RM_PredatorClusterRound"]/recipeMaker/researchPrerequisites/li[.="Mortars"]</xpath>
+    <value><li>CE_AdvancedAmmo</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RM_PredatorThermobaricRound"]/recipeMaker/researchPrerequisites/li[.="AdvancedFabrication"]</xpath>
+    <value><li>CE_AdvancedAmmo</li></value>
+  </Operation>
+</Patch>

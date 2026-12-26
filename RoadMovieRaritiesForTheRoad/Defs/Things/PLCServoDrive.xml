@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RM_DrivePartBase">
+    <defName>RM_PLCServoDrive</defName>
+    <recipeMaker>
+      <researchPrerequisites><li>Fabrication</li></researchPrerequisites>
+    </recipeMaker>
+    <label>PLC servo drive</label>
+    <description>A programmable controller that coordinates an electric vehicle's drivetrain, electrical systems and weapon mounts. If it's destroyed, the vehicle is a brick.</description>
+    <graphicData><texPath>Things/Item/Resource/PLCServoDrive</texPath></graphicData>
+    <stackLimit>1</stackLimit>
+    <statBases>
+      <MarketValue>600</MarketValue>
+      <Mass>5</Mass>
+      <WorkToMake>1800</WorkToMake>
+    </statBases>
+    <costList>
+      <Steel>20</Steel>
+      <ComponentSpacer>1</ComponentSpacer>
+      <RM_ThyristorAssembly>1</RM_ThyristorAssembly>
+    </costList>
+  </ThingDef>
+</Defs>

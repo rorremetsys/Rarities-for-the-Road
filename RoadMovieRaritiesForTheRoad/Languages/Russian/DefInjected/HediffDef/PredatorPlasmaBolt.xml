@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_PredatorPlasmaWound.label>плазменный ожог</RM_PredatorPlasmaWound.label>
+  <RM_PredatorPlasmaWound.labelNoun>плазменный ожог</RM_PredatorPlasmaWound.labelNoun>
+  <RM_PredatorPlasmaWound.description>Травма от прямого контакта с концентрированной плазмой.</RM_PredatorPlasmaWound.description>
+  <RM_PredatorPlasmaWound.comps.HediffComp_GetsPermanent.permanentLabel>шрам от плазменного ожога</RM_PredatorPlasmaWound.comps.HediffComp_GetsPermanent.permanentLabel>
+  <RM_PredatorPlasmaWound.injuryProps.destroyedLabel>Испарено</RM_PredatorPlasmaWound.injuryProps.destroyedLabel>
+</LanguageData>

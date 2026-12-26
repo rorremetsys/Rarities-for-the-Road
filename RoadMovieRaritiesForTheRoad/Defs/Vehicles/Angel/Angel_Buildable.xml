@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <Vehicles.VehicleBuildDef ParentName="VehicleBaseBuildable">
+    <defName>RMBT_Angel_Blueprint</defName>
+    <researchPrerequisites>
+      <li>EngineBasis</li>
+      <li MayRequire="OskarPotocki.VanillaVehiclesExpanded">VVE_BasicVehicles</li>
+    </researchPrerequisites>
+    <label>Angel</label>
+    <description>A reliable road motorcycle popular with bikers and raiders. It has a passenger seat behind the rider and a small luggage rack. It’s fast and fuel-efficient on roads, but winter weather and rough terrain slow it down.</description>
+    <designationCategory>VF_Vehicles</designationCategory>
+    <graphicData>
+      <texPath>Things/Vehicles/Angel/Angel</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2.6666667,2.6666667)</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>3500</WorkToBuild>
+      <Flammability>0.05</Flammability>
+    </statBases>
+    <size>(1,1)</size>
+    <costList>
+      <EngineLight>1</EngineLight>
+      <ComponentWheelTire>2</ComponentWheelTire>
+      <ComponentFuelTank>1</ComponentFuelTank>
+      <Steel>210</Steel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+      <Silver>2</Silver>
+      <Gold>30</Gold>
+    </costList>
+    <soundImpactDefault>BulletImpact_Metal</soundImpactDefault>
+    <thingToSpawn>RMBT_Angel</thingToSpawn>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+  </Vehicles.VehicleBuildDef>
+</Defs>

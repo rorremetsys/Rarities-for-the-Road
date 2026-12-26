@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_APCUpgrades.label>БТР Жабык</RM_APCUpgrades.label>
+  <RM_APCUpgrades.nodes.0.label>Дополнительная броня</RM_APCUpgrades.nodes.0.label>
+  <RM_APCUpgrades.nodes.1.label>30-мм автопушка</RM_APCUpgrades.nodes.1.label>
+  <RM_APCUpgrades.nodes.1.description>Установить 30-мм автопушку на штатную башню.</RM_APCUpgrades.nodes.1.description>
+  <RM_APCUpgrades.nodes.2.label>Установка ПТУР Фагот</RM_APCUpgrades.nodes.2.label>
+  <RM_APCUpgrades.nodes.2.description>Установить ПТУР Фагот на штатную башню.</RM_APCUpgrades.nodes.2.description>
+  <RM_APCUpgrades.nodes.0.description>Защитить лоб, борта и все четыре мотор-колеса сопел съёмными бронепластинами.</RM_APCUpgrades.nodes.0.description>
+</LanguageData>

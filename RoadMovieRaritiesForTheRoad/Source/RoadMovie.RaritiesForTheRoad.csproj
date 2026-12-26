@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="../../RoadMovie/Tools/ModProject.props" />
+  <PropertyGroup>
+    <DefineConstants>$(DefineConstants);RARITIES</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="VEF" HintPath="$(WorkshopRoot)/2023507013/1.7/Assemblies/VEF.dll" />
+    <Reference Include="Motorization" HintPath="$(WorkshopRoot)/3070495204/1.7/Assemblies/Motorization.dll" />
+    <Compile Include="../../RoadMovie/Source/Integrations/NativeApiContract.cs" Link="Integrations/NativeApiContract.cs" />
+    <Compile Include="../../RoadMovie/Source/Integrations/RimefellerNetwork.cs" Link="Integrations/RimefellerNetwork.cs" />
+    <Compile Include="../../RoadMovie/Source/Integrations/VehicleFramework/VehicleGridLoadCleanup.cs" Link="Integrations/VehicleFramework/VehicleGridLoadCleanup.cs" />
+    <Compile Include="../../RoadMovie/Source/Integrations/VehicleFramework/VehicleWorldGridShutdown.cs" Link="Integrations/VehicleFramework/VehicleWorldGridShutdown.cs" />
+  </ItemGroup>
+</Project>

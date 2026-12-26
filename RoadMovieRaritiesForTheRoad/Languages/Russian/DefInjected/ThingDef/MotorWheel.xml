@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_MotorWheel.label>мотор-колесо</RM_MotorWheel.label>
+  <RM_MotorWheel.description>Колесо со встроенным тяговым электродвигателем.</RM_MotorWheel.description>
+  <RM_ElectricMotor.label>электродвигатель</RM_ElectricMotor.label>
+  <RM_ElectricMotor.description>Мощный тяговый асинхронный электродвигатель.</RM_ElectricMotor.description>
+</LanguageData>

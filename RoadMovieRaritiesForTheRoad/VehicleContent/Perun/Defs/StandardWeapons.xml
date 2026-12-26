@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <Vehicles.VehicleTurretDef ParentName="RM_Bullfrog90">
+    <defName>RM_PerunCannon90</defName>
+    <gizmoIconTexPath>UI/Perun/Cannon90</gizmoIconTexPath>
+    <description>Perun’s standard 90 mm cannon. The autoloader draws shells from the tank’s cargo.</description>
+    <restrictionType>RimTankSprites.PerunBearing</restrictionType>
+    <projectileOffset>3.321526</projectileOffset>
+    <graphicData>
+      <texPath>Things/Vehicles/FieldEquipment/RimTank/Turrets/Cannon90</texPath>
+      <drawSize>(7,7)</drawSize>
+      <color>(255,255,255)</color>
+    </graphicData>
+  </Vehicles.VehicleTurretDef>
+  <Vehicles.VehicleTurretDef ParentName="RM_WerebullMachineGun">
+    <defName>RM_PerunRoofMG</defName>
+    <label>roof-mounted machine gun</label>
+    <description>The gunner aims this machine gun independently of the main gun. A colonist reloads its 200-round belt from outside the tank.</description>
+    <restrictionType>RimTankSprites.PerunBearing</restrictionType>
+    <modExtensions><li Class="RoadMovie.Integrations.VehicleBeltFeed"><loader>External</loader><gunnerRole>gunner</gunnerRole></li></modExtensions>
+  </Vehicles.VehicleTurretDef>
+</Defs>

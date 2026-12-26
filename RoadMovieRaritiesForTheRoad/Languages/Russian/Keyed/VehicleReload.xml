@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_AnyVehicleAmmo>Любые подходящие боеприпасы</RM_AnyVehicleAmmo>
+  <RM_UnloadVehicleAmmo>Выгрузить в машину ({0})</RM_UnloadVehicleAmmo>
+  <RM_SmokeOutsideReload>Дым мешает прицеливанию и сбивает наведение ракет. Ракета всё ещё может попасть в последнее известное положение цели.</RM_SmokeOutsideReload>
+  <RM_SmokeEmpty>Дымовые установки пусты.</RM_SmokeEmpty>
+  <RM_OutsideReload>Нажмите для выбора боеприпасов. Чтобы сменить тип, сначала разрядите установку.\n\nВыбрано: {0}</RM_OutsideReload>
+  <RM_ReloadNeedsGunner>Перезарядка приостановлена, нужен стрелок.</RM_ReloadNeedsGunner>
+</LanguageData>

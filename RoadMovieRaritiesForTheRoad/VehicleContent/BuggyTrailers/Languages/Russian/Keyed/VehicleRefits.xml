@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_RefitStyleRequired>Для этого кузова требуется стиль {0}.</RM_RefitStyleRequired>
+  <RM_RefitInProgress>Дождитесь окончания текущих работ или отмените заказ.</RM_RefitInProgress>
+</LanguageData>

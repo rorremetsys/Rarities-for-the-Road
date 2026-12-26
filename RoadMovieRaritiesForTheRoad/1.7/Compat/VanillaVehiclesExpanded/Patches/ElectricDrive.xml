@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[@Name="RM_DrivePartBase"]/recipeMaker/recipeUsers</xpath>
+    <value><recipeUsers><li>VVE_GarageBench</li></recipeUsers></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[@ParentName="RM_DrivePartBase"]/recipeMaker/researchPrerequisites/li[.="Machining"]</xpath>
+    <value><li>VVE_BasicVehicles</li></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="RM_PLCServoDrive"]/recipeMaker/researchPrerequisites</xpath>
+    <value><li>VVE_BasicVehicles</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RM_MotorWheel"]/costList</xpath>
+    <value>
+      <costList>
+        <ComponentWheelRoad>1</ComponentWheelRoad>
+        <VVE_CarAlternator>1</VVE_CarAlternator>
+      </costList>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="RM_ElectricMotor"]/costList</xpath>
+    <value>
+      <costList>
+        <ComponentHeavyCasting>1</ComponentHeavyCasting>
+        <VVE_CarAlternator>1</VVE_CarAlternator>
+        <VVE_CarWiring>1</VVE_CarWiring>
+      </costList>
+    </value>
+  </Operation>
+</Patch>

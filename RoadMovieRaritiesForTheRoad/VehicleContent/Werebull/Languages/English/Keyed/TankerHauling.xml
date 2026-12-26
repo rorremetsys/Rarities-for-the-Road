@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_HoseConnect>Connect hose</RM_HoseConnect>
+  <RM_HoseConnectDesc>Choose a tank, plumbing connection or fresh water within {0} cells of the tanker center. A hauler connects the hose. Then choose which way to pump.</RM_HoseConnectDesc>
+  <RM_HoseDisconnect>Disconnect hose</RM_HoseDisconnect>
+  <RM_HoseDisconnectDesc>Put away the hose and close the valve boxes. You can then choose another connection.</RM_HoseDisconnectDesc>
+  <RM_HoseReady>Hose connected · {0}. Choose a pumping direction.</RM_HoseReady>
+  <RM_HoseWaterSource>fresh water</RM_HoseWaterSource>
+  <RM_HoseIntakeOnly>Natural water sources only allow intake.</RM_HoseIntakeOnly>
+  <RM_HoseUnsupported>This connection does not support that direction.</RM_HoseUnsupported>
+  <RM_HoseNoRoom>No room in the connected storage.</RM_HoseNoRoom>
+  <RM_HoseNoSupply>No liquid available from the connected source.</RM_HoseNoSupply>
+  <RM_HoseBatchUnavailable>A full batch is required to pump this liquid.</RM_HoseBatchUnavailable>
+  <RM_HoseCancel>Cancel hookup</RM_HoseCancel>
+  <RM_HoseCancelDesc>Cancel the order. A hauler needs access to the valves and the selected endpoint.</RM_HoseCancelDesc>
+  <RM_HoseWaiting>Waiting for a hauler to connect the hose. {0}</RM_HoseWaiting>
+  <RM_HoseBlocked>No access to the valves or hose endpoint</RM_HoseBlocked>
+  <RM_HoseLost>Order failed. Check the hose, available liquid and free space.</RM_HoseLost>
+  <RM_HoseProgress>{0} · {1} · {2} / {3}</RM_HoseProgress>
+  <RM_PumpUnlimited>No limit</RM_PumpUnlimited>
+  <RM_HoseAmount>{0} · Up to {1} units available</RM_HoseAmount>
+  <RM_HoseCutoff>Units to transfer this time</RM_HoseCutoff>
+  <RM_HoseOrder>Order</RM_HoseOrder>
+  <RM_HoseWater>{0} ({1} L)</RM_HoseWater>
+  <RM_HoseWillMove>The pump will stop after {0} units or sooner if the source empties or the destination fills.</RM_HoseWillMove>
+  <RM_HoseStep>Enter a multiple of {0} from {0} to {1}.</RM_HoseStep>
+  <RM_FillTankerCan>Fill can ({0} ×{1})</RM_FillTankerCan>
+  <RM_CanBusy>Tanker in use</RM_CanBusy>
+  <RM_CanNoDrop>No room nearby for the can. The liquid remains in the tanker.</RM_CanNoDrop>
+  <RM_TankerGauge>{0} ×{1} ({2})</RM_TankerGauge>
+  <RM_TankerGaugeEmpty>Empty (0%)</RM_TankerGaugeEmpty>
+  <RM_LoadMountedTanker>Load trailer</RM_LoadMountedTanker>
+  <RM_LoadMountedTankerDesc>Choose cargo for the hitched trailer. Haulers deliver it while the tractor is parked.</RM_LoadMountedTankerDesc>
+  <RM_CancelTankerLoading>Cancel trailer loading</RM_CancelTankerLoading>
+  <RM_TankerLoadingRemaining>Stop hauling to the trailer. Items still to deliver: {0}. Cargo already aboard stays in the trailer.</RM_TankerLoadingRemaining>
+  <RM_TankerCargoMass>Selected: {0} / available: {1}</RM_TankerCargoMass>
+  <RM_TankerCargoOverweight>The trailer and hitch can take up to {0} more cargo. Select a smaller load.</RM_TankerCargoOverweight>
+  <RM_TankerLoadingStopped>Haulers skipped cargo that is no longer available or exceeds the rig’s remaining load allowance.</RM_TankerLoadingStopped>
+  <RM_Refrigerator>Cargo refrigeration</RM_Refrigerator>
+  <RM_RefrigeratorDesc>Prevent spoilage only in this semitrailer. Uses {0} chemfuel per day from the attached Werebull, even when stationary. Automatically resumes after refueling or hitching.</RM_RefrigeratorDesc>
+  <RM_RefrigeratorOff>Refrigeration off</RM_RefrigeratorOff>
+  <RM_RefrigeratorRunning>Refrigeration active</RM_RefrigeratorRunning>
+  <RM_RefrigeratorDisconnected>Refrigeration paused. Hitch to a Werebull.</RM_RefrigeratorDisconnected>
+  <RM_RefrigeratorDry>Refrigeration paused. Refuel the tractor.</RM_RefrigeratorDry>
+  <RM_TankerOneLiquid>The tanker holds one type of liquid at a time. Cancel any loading order and empty the tank before switching liquids.</RM_TankerOneLiquid>
+  <RM_PumpFill>Draw liquid</RM_PumpFill>
+  <RM_PumpFillDesc>Draw liquid from the connected source into the tanker. Choose an amount or run the pump without a limit.</RM_PumpFillDesc>
+  <RM_PumpDrain>Discharge liquid</RM_PumpDrain>
+  <RM_PumpDrainDesc>Discharge liquid into the connected storage or plumbing. Contaminated water can spoil the receiving tanks.</RM_PumpDrainDesc>
+  <RM_PumpStop>Stop pump</RM_PumpStop>
+  <RM_PumpStopDesc>Stop pumping. The hose stays connected until you disconnect it or drive away.</RM_PumpStopDesc>
+  <RM_PumpPark>Park the vehicle and finish refitting.</RM_PumpPark>
+  <RM_PumpEmpty>The tanker is empty.</RM_PumpEmpty>
+  <RM_PumpFull>No room for more liquid.</RM_PumpFull>
+  <RM_PumpNoRoom>Pumping stopped. Check the connection and available storage space.</RM_PumpNoRoom>
+  <RM_PumpDry>Pumping stopped. Check the connection and remaining supply.</RM_PumpDry>
+</LanguageData>

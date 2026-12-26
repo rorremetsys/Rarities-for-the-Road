@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Reuse the installed CE projectile properties and give Axe its own graphics. -->
+  <Operation Class="PatchOperationAttributeAdd">
+    <xpath>Defs/ThingDef[defName="Bullet_30x173mmNATO_Incendiary"]</xpath>
+    <attribute>Name</attribute>
+    <value>RM_AxeCEIncendiarySource</value>
+  </Operation>
+  <Operation Class="PatchOperationAttributeAdd">
+    <xpath>Defs/ThingDef[defName="Bullet_30x173mmNATO_HE"]</xpath>
+    <attribute>Name</attribute>
+    <value>RM_AxeCEHESource</value>
+  </Operation>
+  <Operation Class="PatchOperationAttributeAdd">
+    <xpath>Defs/ThingDef[defName="Bullet_30x173mmNATO_Sabot"]</xpath>
+    <attribute>Name</attribute>
+    <value>RM_AxeCESabotSource</value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs</xpath>
+    <value>
+      <ThingDef ParentName="RM_AxeCEIncendiarySource">
+        <defName>RM_AxeCETracer_Incendiary</defName>
+        <label>30×173 mm Perun's Axe tracer (AP-I)</label>
+        <graphicData>
+          <texPath>Things/Projectile/Autocannon/Long</texPath>
+          <shaderType>TransparentPostLight</shaderType>
+          <drawSize>(1.25,4.1)</drawSize>
+        </graphicData>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+          <castShadow>false</castShadow>
+        </projectile>
+      </ThingDef>
+      <ThingDef ParentName="RM_AxeCEHESource">
+        <defName>RM_AxeCETracer_HE</defName>
+        <label>30×173 mm Perun's Axe tracer (AP-HE)</label>
+        <graphicData>
+          <texPath>Things/Projectile/Autocannon/Long</texPath>
+          <shaderType>TransparentPostLight</shaderType>
+          <drawSize>(1.25,4.1)</drawSize>
+        </graphicData>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+          <castShadow>false</castShadow>
+        </projectile>
+      </ThingDef>
+      <ThingDef ParentName="RM_AxeCESabotSource">
+        <defName>RM_AxeCETracer_Sabot</defName>
+        <label>30×173 mm Perun's Axe tracer (Sabot)</label>
+        <graphicData>
+          <texPath>Things/Projectile/Autocannon/Fast</texPath>
+          <shaderType>TransparentPostLight</shaderType>
+          <drawSize>(1.25,5.6)</drawSize>
+        </graphicData>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+          <castShadow>false</castShadow>
+        </projectile>
+      </ThingDef>
+      <CombatExtended.AmmoSetDef>
+        <defName>RM_AxeCEAmmoSet</defName>
+        <label>30×173 mm Perun's Axe</label>
+        <ammoTypes>
+          <Ammo_30x173mmNATO_AP>RM_Tracer30mmCE_AP</Ammo_30x173mmNATO_AP>
+          <Ammo_30x173mmNATO_Incendiary>RM_AxeCETracer_Incendiary</Ammo_30x173mmNATO_Incendiary>
+          <Ammo_30x173mmNATO_HE>RM_AxeCETracer_HE</Ammo_30x173mmNATO_HE>
+          <Ammo_30x173mmNATO_Sabot>RM_AxeCETracer_Sabot</Ammo_30x173mmNATO_Sabot>
+        </ammoTypes>
+      </CombatExtended.AmmoSetDef>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_RimTankRotary" or defName="RM_APCMain"]/projectile</xpath>
+    <value><projectile>RM_Tracer30mmCE_AP</projectile></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_RimTankRotary"]/warmUpTimer</xpath>
+    <value><warmUpTimer>0.8</warmUpTimer></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_RimTankRotary"]/minRange</xpath>
+    <value><minRange>3.5</minRange></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_RimTankRotary"]/maxRange</xpath>
+    <value><maxRange>86</maxRange></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_RimTankRotary"]/magazineCapacity</xpath>
+    <value><magazineCapacity>1000</magazineCapacity></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_RimTankRotary"]/reloadTimer</xpath>
+    <value><reloadTimer>20</reloadTimer></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_RimTankRotary" or defName="RM_APCMain"]/genericAmmo</xpath>
+    <value><genericAmmo>false</genericAmmo></value>
+  </Operation>
+  <!-- CE fills the ammunition filter from the set, including variants supplied by other mods. -->
+  <Operation Class="PatchOperationRemove">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_RimTankRotary" or defName="RM_APCMain"]/ammunition</xpath>
+  </Operation>
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_RimTankRotary" or defName="RM_APCMain"]</xpath>
+    <value>
+      <li Class="Vehicles.CETurretDataDefModExtension">
+        <ammoSet>RM_AxeCEAmmoSet</ammoSet>
+        <shotHeight>1.0</shotHeight>
+        <sway>1.71</sway>
+        <spread>0.05</spread>
+        <recoil>0.38</recoil>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_RimTankRotary"]/fireModes/li</xpath>
+    <value>
+      <li>
+        <label>burst</label>
+        <texPath>UI/Gizmos/FireRate_Burst</texPath>
+        <shotsPerBurst>50</shotsPerBurst>
+        <!-- VF reads a zero countdown on the next game tick. -->
+        <ticksBetweenShots>0</ticksBetweenShots>
+        <ticksBetweenBursts>2</ticksBetweenBursts>
+      </li>
+    </value>
+  </Operation>
+  <!-- The two upper mounts use VF magazines and Road Movie's interceptor flight. -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_PerunQuad"]/projectile</xpath>
+    <value><projectile>Bullet_20x102mmNATO_AP</projectile></value>
+  </Operation>
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_PerunQuad"]</xpath>
+    <value>
+      <li Class="Vehicles.CETurretDataDefModExtension">
+        <ammoSet>AmmoSet_20x102mmNATO</ammoSet>
+        <recoil>0</recoil>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_RimTankRocketPods"]/projectile</xpath>
+    <value><projectile>Bullet_20mmFliegerfaust_HE</projectile></value>
+  </Operation>
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_RimTankRocketPods"]</xpath>
+    <value>
+      <li Class="Vehicles.CETurretDataDefModExtension">
+        <ammoSet>AmmoSet_20mmFliegerfaust</ammoSet>
+        <recoil>0</recoil>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/SoundDef[defName="RM_PerunAxeBurst"]/subSounds/li/grains/li/clipPath</xpath>
+    <value><clipPath>Weapons/Perun/AxeBurstCE</clipPath></value>
+  </Operation>
+</Patch>

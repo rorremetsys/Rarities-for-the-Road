@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="VVE_CarSuspension"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/Vehicles.VehicleBuildDef[defName="RM_Ashigaru_Blueprint" or defName="RM_AshigaruPolice_Blueprint"]/costList</xpath>
+          <value>
+            <costList>
+              <EngineMedium>1</EngineMedium>
+              <ComponentWheelTire>4</ComponentWheelTire>
+              <VVE_CarFuelTank>1</VVE_CarFuelTank>
+              <VVE_CarTransmission>1</VVE_CarTransmission>
+              <VVE_CarAlternator>1</VVE_CarAlternator>
+              <VVE_CarExhaust>2</VVE_CarExhaust>
+              <VVE_CarSuspension>4</VVE_CarSuspension>
+              <Steel>245</Steel>
+              <ComponentIndustrial>12</ComponentIndustrial>
+            </costList>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_TrailerGeneratorToggle>Генератор</RM_TrailerGeneratorToggle>
+  <RM_TrailerGeneratorDescription>Приказать поселенцу запустить или заглушить генератор.</RM_TrailerGeneratorDescription>
+  <RM_TrailerGeneratorStartPending>Поселенцу поручено запустить генератор</RM_TrailerGeneratorStartPending>
+  <RM_TrailerGeneratorStopPending>Поселенцу поручено заглушить генератор</RM_TrailerGeneratorStopPending>
+  <RM_TrailerGeneratorRefuel>Заправьте генератор химтопливом.</RM_TrailerGeneratorRefuel>
+  <RM_TrailerGeneratorOff>Генератор заглушен</RM_TrailerGeneratorOff>
+  <RM_TrailerGeneratorDisconnected>Генератор работает без подключения к сети</RM_TrailerGeneratorDisconnected>
+  <RM_TrailerGeneratorOutput>Генератор выдаёт {0} Вт</RM_TrailerGeneratorOutput>
+  <RM_TrailerGeneratorUnload>Для установки генератора разгрузите прицеп и отмените приказы на погрузку.</RM_TrailerGeneratorUnload>
+  <RM_TrailerGeneratorNoCargo>Прицеп с генератором не перевозит грузы и пассажиров.</RM_TrailerGeneratorNoCargo>
+</LanguageData>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <Vehicles.VehicleBuildDef ParentName="VehicleBaseBuildable">
+    <defName>RM_PerunRestoration</defName>
+    <researchPrerequisites>
+      <li>VVE_CombatVehicles</li>
+      <li>HeavyTurrets</li>
+    </researchPrerequisites>
+    <label>Perun restoration</label>
+    <description>Rebuild an ancient Perun chassis from its surviving hull.</description>
+    <thingToSpawn>RM_Perun</thingToSpawn>
+    <placeWorkers><li>RoadMovie.PlaceWorker_RestorationOnly</li></placeWorkers>
+    <size>(4,5)</size>
+    <graphicData>
+      <texPath>Things/Vehicles/FieldEquipment/RimTank/Body</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(4.0625,6.25)</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>500</MaxHitPoints>
+      <WorkToBuild>4800</WorkToBuild>
+      <Flammability>0.05</Flammability>
+    </statBases>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+    <costList>
+      <RM_CompositeArmorPlate>22</RM_CompositeArmorPlate>
+      <Steel>150</Steel>
+      <ComponentIndustrial>6</ComponentIndustrial>
+      <ComponentSpacer>3</ComponentSpacer>
+      <RM_ElectricMotor>1</RM_ElectricMotor>
+      <RM_MotorWheel>6</RM_MotorWheel>
+      <RM_PLCServoDrive>1</RM_PLCServoDrive><ReinforcedBarrel>1</ReinforcedBarrel>
+      <VVE_CarSuspension>6</VVE_CarSuspension>
+      <VVE_CarBattery>4</VVE_CarBattery>
+      <VVE_CarWiring>6</VVE_CarWiring>
+    </costList>
+  </Vehicles.VehicleBuildDef>
+</Defs>

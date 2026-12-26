@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RM_AshigaruUnparkFirst>Move the pickup to clear ground for its stock wheels before removing the lift.</RM_AshigaruUnparkFirst>
+  <RM_AshigaruNeedsClearance>Clear a 5×5 space around the pickup before fitting the oversized wheels.</RM_AshigaruNeedsClearance>
+  <RM_AshigaruPassageBlocked>The monster truck needs a clear passage across the full width of its wheels.</RM_AshigaruPassageBlocked>
+  <RM_AshigaruNoHitch>Trailer coupling is unavailable with the monster truck chassis or while it is being fitted.</RM_AshigaruNoHitch>
+  <RM_AshigaruUnhitchFirst>Disconnect the trailer or cancel the coupling order before fitting the monster truck chassis.</RM_AshigaruUnhitchFirst>
+  <RM_AshigaruRefitBusy>Finish or cancel the current upgrade first.</RM_AshigaruRefitBusy>
+  <RM_AshigaruBedWork>The gun mount is being fitted or removed.</RM_AshigaruBedWork>
+  <RM_AshigaruBedUsed>Riders in bed: {0} (four people or three adult pigs)</RM_AshigaruBedUsed>
+  <RM_AshigaruBedFull>These riders will not fit. The bed holds four people or three adult pigs. Currently aboard: {0}.</RM_AshigaruBedFull>
+  <RM_AshigaruGunOccupiesBed>Behind the gunner: {0}/2 places. Each takes a person or a small animal such as a dog.</RM_AshigaruGunOccupiesBed>
+  <RM_AshigaruClearBed>Unload the pickup bed and cancel pending boarding or loading orders before installing the gun.</RM_AshigaruClearBed>
+</LanguageData>

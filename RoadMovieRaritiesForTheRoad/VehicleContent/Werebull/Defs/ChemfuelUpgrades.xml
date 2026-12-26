@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RoadMovie.VehicleRefits.LayeredBodyDef>
+    <defName>RM_ChemfuelRaiderBody</defName><label>Werebull Spikecore body</label>
+    <graphicData>
+      <texPath>Things/Vehicles/ChemfuelTruck/Raider/Body</texPath>
+      <graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+      <shaderType>CutoutComplexPattern</shaderType>
+      <drawSize>(5,9)</drawSize>
+      <color>(150,154,151)</color>
+    </graphicData>
+    <layers>
+      <li>
+        <identifier>RM_ChemfuelCab</identifier>
+        <graphicData>
+          <texPath>Things/Vehicles/ChemfuelTruck/Raider/Cab</texPath>
+          <graphicClass>Vehicles.Graphic_Vehicle</graphicClass><shaderType>CutoutComplexPattern</shaderType>
+          <drawSize>(5,9)</drawSize><color>(150,154,151)</color><layer>18</layer>
+        </graphicData>
+      </li>
+      <li>
+        <identifier>RM_ChemfuelChargerArt</identifier>
+        <graphicData>
+          <texPath>Things/Vehicles/ChemfuelTruck/Raider/Charger</texPath>
+          <graphicClass>Vehicles.Graphic_Vehicle</graphicClass><shaderType>CutoutComplexPattern</shaderType>
+          <drawSize>(5,9)</drawSize><color>(150,154,151)</color><layer>24</layer>
+        </graphicData>
+      </li>
+    </layers>
+  </RoadMovie.VehicleRefits.LayeredBodyDef>
+  <Vehicles.RetextureDef>
+    <defName>RM_ChemfuelRaiderTanker</defName><label>Werebull Spikecore tanker</label>
+    <graphicData>
+      <texPath>Things/Vehicles/ChemfuelTruck/Raider/Tanker</texPath>
+      <graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+      <shaderType>CutoutComplexPattern</shaderType>
+      <drawSize>(6,11)</drawSize>
+      <color>(150,154,151)</color>
+    </graphicData>
+  </Vehicles.RetextureDef>
+  <Vehicles.VehicleTurretDef Name="RM_WerebullMachineGun" ParentName="RM_RoadMountBase" Abstract="True">
+    <projectile>Bullet_LMG</projectile>
+    <shotSound>Shot_Minigun</shotSound>
+    <magazineCapacity>200</magazineCapacity>
+    <fireModes Inherit="False">
+      <li>
+        <label>burst</label><texPath>UI/Gizmos/FireRate_Burst</texPath>
+        <shotsPerBurst>6</shotsPerBurst><ticksBetweenShots>7</ticksBetweenShots><ticksBetweenBursts>60</ticksBetweenBursts>
+        <accuracyTouch>0.77</accuracyTouch><accuracyShort>0.7</accuracyShort><accuracyMedium>0.45</accuracyMedium><accuracyLong>0.24</accuracyLong>
+      </li>
+    </fireModes>
+    <projectileOffset>1.04</projectileOffset>
+    <projectileShifting Inherit="False" />
+    <graphicData>
+      <texPath>Things/Vehicles/ChemfuelTruck/Turret</texPath>
+      <graphicClass>Vehicles.Graphic_Turret</graphicClass><shaderType>CutoutComplexPattern</shaderType>
+      <drawSize>(3,3)</drawSize><layer>32</layer>
+    </graphicData>
+  </Vehicles.VehicleTurretDef>
+  <Vehicles.VehicleTurretDef ParentName="RM_WerebullMachineGun">
+    <defName>RM_ChemfuelRoofTurret</defName><label>roof-mounted machine gun</label>
+    <description>A rotating, belt-fed machine gun operated from the second cab seat. Each belt holds 200 rounds.</description>
+    <modExtensions><li Class="RoadMovie.Integrations.VehicleBeltFeed"><loader>External</loader><gunnerRole>passenger</gunnerRole></li></modExtensions>
+  </Vehicles.VehicleTurretDef>
+  <Vehicles.UpgradeTreeDef>
+    <defName>RM_ChemfuelTruck_Upgrades</defName>
+    <nodes>
+      <li>
+        <key>RM_ChemfuelSupercharger</key>
+        <researchPrerequisites><li>EngineAdvanced</li></researchPrerequisites><label>supercharger</label>
+        <description>Fit the hood-mounted blower. Fifth-wheel capacity rises from 4,000 to 6,000 kg. The tow rope limit stays the same. The engine boosts top speed by 20% and acceleration by 60%. An extra 20% world speed bonus brings the total caravan speed increase to 44%. Fuel use rises by 40%.</description>
+        <icon>UI/Commands/RM_Supercharger</icon><gridCoordinate>(3,6)</gridCoordinate>
+        <work>180</work><ingredients><Steel>45</Steel><ComponentIndustrial>3</ComponentIndustrial></ingredients>
+        <upgrades>
+          <li Class="RoadMovie.VehicleRefits.SuperchargerUpgrade" />
+          <li Class="Vehicles.StatUpgrade"><vehicleStats><li><def>RM_TowingCapacity</def><type>Add</type><value>2000</value></li></vehicleStats></li>
+        </upgrades>
+        <graphicOverlays>
+          <li>
+            <identifier>RM_ChemfuelChargerArt</identifier>
+            <graphicData>
+              <texPath>Things/Vehicles/ChemfuelTruck/Regular/Charger</texPath>
+              <graphicClass>Vehicles.Graphic_Vehicle</graphicClass><shaderType>CutoutComplexPattern</shaderType>
+              <drawSize>(5,9)</drawSize><layer>24</layer>
+            </graphicData>
+          </li>
+        </graphicOverlays>
+      </li>
+      <li>
+        <key>RM_ChemfuelTurret</key>
+        <researchPrerequisites><li>GunTurrets</li></researchPrerequisites><label>roof-mounted machine gun</label>
+        <description>Fit a rotating machine gun with a 200-round belt. The passenger seat becomes the gunner's station. Removing the gun restores the passenger seat.</description>
+        <icon>Things/Vehicles/ChemfuelTruck/Turret</icon><gridCoordinate>(6,6)</gridCoordinate>
+        <work>250</work><ingredients><Steel>60</Steel><ComponentIndustrial>4</ComponentIndustrial></ingredients>
+        <upgrades>
+          <li Class="Vehicles.VehicleUpgrade">
+            <roles><li><key>passenger</key><editKey>RM_ChemfuelGunStation</editKey><label>gunner</label>
+              <slots>1</slots><slotsToOperate>1</slotsToOperate><handlingTypes>Turret</handlingTypes><turretIds><li>RM_ChemfuelRoofGun</li></turretIds>
+            </li></roles>
+          </li>
+          <li Class="Vehicles.TurretUpgrade">
+            <turrets><li><key>RM_ChemfuelRoofGun</key><turretDef>RM_ChemfuelRoofTurret</turretDef><drawLayer>32</drawLayer><gizmoLabel>roof-mounted machine gun</gizmoLabel>
+                <renderProperties Class="RoadMovie.Integrations.RoadMovieTurretMount">
+                  <north>(-0.423997,0.474920)</north>
+                  <east>(-0.028358,0.802384)</east>
+                  <south>(0.423997,0.520845)</south>
+                  <west>(0.028358,0.077181)</west>
+                  <northEast>(-0.319863,0.700909)</northEast>
+                  <southEast>(0.279759,0.734378)</southEast>
+                  <southWest>(0.319863,0.233943)</southWest>
+                  <northWest>(-0.279759,0.200474)</northWest>
+                </renderProperties>
+            </li></turrets>
+          </li>
+        </upgrades>
+      </li>
+      <li Class="RoadMovie.VehicleRefits.StyledUpgradeNode">
+        <key>RM_ChemfuelRaider</key><label>Spikecore raider body</label>
+        <description>Give this Werebull a finish of weathered enamel and dark steel. An installed supercharger gets the same finish. With Ideology active, this requires the colony’s Spikecore style.</description>
+        <icon>Things/Vehicles/ChemfuelTruck/Raider/Body_east</icon><gridCoordinate>(9,3)</gridCoordinate>
+        <work>180</work><ingredients><Steel>65</Steel></ingredients>
+        <style MayRequire="Ludeon.RimWorld.Ideology">Spikecore</style>
+        <upgrades><li Class="Vehicles.VehicleUpgrade"><retextureDef>RM_ChemfuelRaiderBody</retextureDef></li></upgrades>
+      </li>
+      <li>
+        <key>RM_ChemfuelArmor</key>
+        <researchPrerequisites><li>FlakArmor</li></researchPrerequisites><label>bolt-on armor</label>
+        <description>Fit armored shutters to the cab, reinforce the hood and sides, and cover the wheels on all three axles. The shutters shield the driver and the passenger or gunner from direct hits.</description>
+        <icon>UI/Commands/RM_AdditionalArmor</icon><gridCoordinate>(9,6)</gridCoordinate>
+        <work>180</work><ingredients><Steel>85</Steel></ingredients>
+        <prerequisiteNodes><li>RM_ChemfuelRaider</li></prerequisiteNodes>
+        <upgrades><li Class="Vehicles.VehicleUpgrade">
+          <roles>
+            <li><key>driver</key><editKey>RM_ChemfuelDriverShutters</editKey><chanceToHit>0</chanceToHit></li>
+            <li><key>passenger</key><editKey>RM_ChemfuelPassengerShutters</editKey><chanceToHit>0</chanceToHit></li>
+          </roles>
+          <armor>
+          <li><key>LeftSidePanel</key><type>Add</type><statModifiers><ArmorRating_Sharp>0.25</ArmorRating_Sharp><ArmorRating_Blunt>0.15</ArmorRating_Blunt></statModifiers></li>
+          <li><key>RightSidePanel</key><type>Add</type><statModifiers><ArmorRating_Sharp>0.25</ArmorRating_Sharp><ArmorRating_Blunt>0.15</ArmorRating_Blunt></statModifiers></li>
+          <li><key>Hood</key><type>Add</type><statModifiers><ArmorRating_Sharp>0.25</ArmorRating_Sharp><ArmorRating_Blunt>0.15</ArmorRating_Blunt></statModifiers></li>
+          <li><key>FrontLeftWheel</key><type>Add</type><statModifiers><ArmorRating_Sharp>0.45</ArmorRating_Sharp><ArmorRating_Blunt>0.30</ArmorRating_Blunt></statModifiers></li>
+          <li><key>FrontRightWheel</key><type>Add</type><statModifiers><ArmorRating_Sharp>0.45</ArmorRating_Sharp><ArmorRating_Blunt>0.30</ArmorRating_Blunt></statModifiers></li>
+          <li><key>MiddleLeftWheel</key><type>Add</type><statModifiers><ArmorRating_Sharp>0.45</ArmorRating_Sharp><ArmorRating_Blunt>0.30</ArmorRating_Blunt></statModifiers></li>
+          <li><key>BackLeftWheel</key><type>Add</type><statModifiers><ArmorRating_Sharp>0.45</ArmorRating_Sharp><ArmorRating_Blunt>0.30</ArmorRating_Blunt></statModifiers></li>
+          <li><key>MiddleRightWheel</key><type>Add</type><statModifiers><ArmorRating_Sharp>0.45</ArmorRating_Sharp><ArmorRating_Blunt>0.30</ArmorRating_Blunt></statModifiers></li>
+          <li><key>BackRightWheel</key><type>Add</type><statModifiers><ArmorRating_Sharp>0.45</ArmorRating_Sharp><ArmorRating_Blunt>0.30</ArmorRating_Blunt></statModifiers></li>
+        </armor></li></upgrades>
+        <graphicOverlays>
+          <li>
+            <identifier>RM_ChemfuelRearArmor</identifier>
+            <graphicData>
+              <texPath>Things/Vehicles/ChemfuelTruck/Raider/ArmorRear</texPath>
+              <graphicClass>Vehicles.Graphic_Vehicle</graphicClass><shaderType>CutoutComplexPattern</shaderType>
+              <drawSize>(5,9)</drawSize><color>(150,154,151)</color><layer>2</layer>
+            </graphicData>
+          </li>
+          <li>
+            <identifier>RM_ChemfuelFrontArmor</identifier>
+            <graphicData>
+              <texPath>Things/Vehicles/ChemfuelTruck/Raider/ArmorFront</texPath>
+              <graphicClass>Vehicles.Graphic_Vehicle</graphicClass><shaderType>CutoutComplexPattern</shaderType>
+              <drawSize>(5,9)</drawSize><color>(150,154,151)</color><layer>23</layer>
+            </graphicData>
+          </li>
+        </graphicOverlays>
+      </li>
+      <li>
+        <key>RM_ChemfuelPlow</key>
+        <researchPrerequisites><li>Machining</li></researchPrerequisites><label>ramming plow</label>
+        <description>Fit a toothed steel plow to the front bumper to reinforce the engine armor and increase ramming damage.</description>
+        <icon>UI/Werebull/Plow</icon><gridCoordinate>(12,6)</gridCoordinate>
+        <work>120</work><ingredients><Steel>200</Steel></ingredients>
+        <prerequisiteNodes><li>RM_ChemfuelRaider</li></prerequisiteNodes>
+        <upgrades>
+          <li Class="Vehicles.StatUpgrade"><statCategories>
+            <li><def>PawnCollisionMultiplier</def><type>Set</type><value>1.5</value></li>
+            <li><def>PawnCollisionRecoilMultiplier</def><type>Set</type><value>0.10</value></li>
+            <li><def>BuildingCollisionMultiplier</def><type>Set</type><value>7.5</value></li>
+            <li><def>BuildingCollisionRecoilMultiplier</def><type>Set</type><value>0.02</value></li>
+          </statCategories></li>
+          <li Class="Vehicles.VehicleUpgrade"><armor>
+            <li><key>FrontBumper</key><type>Add</type><statModifiers><ArmorRating_Sharp>0.25</ArmorRating_Sharp><ArmorRating_Blunt>0.15</ArmorRating_Blunt></statModifiers></li>
+          </armor></li>
+        </upgrades>
+        <graphicOverlays><li>
+          <identifier>RM_ChemfuelPlowArt</identifier>
+          <graphicData><texPath>Things/Vehicles/ChemfuelTruck/Raider/Plow</texPath>
+            <!-- Use the end view's depth on diagonals, as on the buggy's blower. -->
+            <graphicClass>RoadMovie.VehicleRefits.Graphic_BuggySupercharger</graphicClass><shaderType>CutoutComplexPattern</shaderType>
+            <drawSize>(5,9)</drawSize><color>(150,154,151)</color><layer>22</layer>
+            <drawOffsetSouth>(0,0.01463415,0)</drawOffsetSouth>
+          </graphicData>
+        </li></graphicOverlays>
+      </li>
+    </nodes>
+  </Vehicles.UpgradeTreeDef>
+  <Vehicles.UpgradeTreeDef>
+    <defName>RM_ChemfuelTanker_Upgrades</defName>
+    <nodes>
+      <li Class="RoadMovie.VehicleRefits.StyledUpgradeNode">
+        <key>RM_ChemfuelTankerRaider</key><label>Spikecore tanker finish</label>
+        <description>Refinish this tanker to match the raider Werebull. With Ideology active, this requires the colony’s Spikecore style.</description>
+        <icon>Things/Vehicles/ChemfuelTruck/Raider/Tanker_east</icon><gridCoordinate>(6,6)</gridCoordinate>
+        <style MayRequire="Ludeon.RimWorld.Ideology">Spikecore</style>
+        <work>150</work><ingredients><Steel>35</Steel></ingredients>
+        <upgrades><li Class="Vehicles.VehicleUpgrade"><retextureDef>RM_ChemfuelRaiderTanker</retextureDef></li></upgrades>
+      </li>
+        <li MayRequireAnyOf="Dubwise.DubsBadHygiene,Dubwise.Rimefeller">
+          <key>RM_TankerPump</key>
+          <researchPrerequisites><li>Machining</li></researchPrerequisites>
+          <label>liquid pump</label>
+          <description>Fit a liquid pump to a standard or Spikecore tanker. Connect its hose to transfer oil or chemfuel at Rimefeller tanks, or pump water from lakes, rivers and plumbing with thirst enabled in Dubs Bad Hygiene.</description>
+          <icon>UI/Werebull/WaterPump</icon>
+          <gridCoordinate>(9,6)</gridCoordinate>
+          <work>600</work>
+          <ingredients><Steel>80</Steel><ComponentIndustrial>4</ComponentIndustrial></ingredients>
+          <upgrades />
+          <graphicOverlays>
+            <li Class="RoadMovie.PumpLid">
+              <identifier>RM_PumpClosed</identifier>
+              <graphicData>
+                <texPath>Things/Vehicles/ChemfuelTruck/Regular/PumpClosed</texPath>
+                <graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+                <shaderType>CutoutComplexPattern</shaderType>
+                <drawSize>(6,11)</drawSize><layer>2</layer>
+              </graphicData>
+            </li>
+            <li Class="RoadMovie.PumpLid">
+              <identifier>RM_PumpOpen</identifier><open>true</open><renderUI>false</renderUI>
+              <graphicData>
+                <texPath>Things/Vehicles/ChemfuelTruck/Regular/PumpOpen</texPath>
+                <graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+                <shaderType>CutoutComplexPattern</shaderType>
+                <drawSize>(6,11)</drawSize><layer>2</layer>
+              </graphicData>
+            </li>
+          </graphicOverlays>
+        </li>
+    </nodes>
+  </Vehicles.UpgradeTreeDef>
+</Defs>

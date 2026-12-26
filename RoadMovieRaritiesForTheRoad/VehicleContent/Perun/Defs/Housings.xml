@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <Vehicles.VehicleTurretDef Name="RM_PerunHousingBase" ParentName="VehicleTurretBase" Abstract="True">
+    <!-- Inert VF parent. Its weapon and the air defense mount have separate magazines. -->
+    <turretType>Rotatable</turretType>
+    <projectile>Bullet_Minigun</projectile>
+    <fireModes><li><label>standby</label><shotsPerBurst>1</shotsPerBurst><ticksBetweenShots>1</ticksBetweenShots><ticksBetweenBursts>1</ticksBetweenBursts></li></fireModes>
+    <graphicData>
+      <graphicClass>Vehicles.Graphic_Turret</graphicClass>
+      <shaderType>CutoutComplexPattern</shaderType>
+      <drawSize>(4.5,4.5)</drawSize>
+      <color>(255,255,255)</color>
+    </graphicData>
+  </Vehicles.VehicleTurretDef>
+  <Vehicles.VehicleTurretDef ParentName="RM_PerunHousingBase">
+    <defName>RM_PerunRadarHousing</defName>
+    <label>Radar turret</label>
+    <description>Radar raises the interception chance from 60% to 80% per missile and from 15% to 30% per shot with the point-defense autocannon. It also lets Perun’s Axe engage airborne targets in air defense mode. With this turret, the Thunder Cannon runs on battery power alone.</description>
+    <graphicData><texPath>Things/Vehicles/FieldEquipment/RimTank/Turrets/Radar</texPath></graphicData>
+  </Vehicles.VehicleTurretDef>
+  <Vehicles.VehicleTurretDef ParentName="RM_PerunHousingBase">
+    <defName>RM_PerunTeslaHousing</defName>
+    <label>Tesla turret</label>
+    <description>The chrome sphere attracts lightning and converts it into usable energy. Once the battery is full, further strikes charge a booster battery that stores up to five of Perun's Arrows for the Thunder Cannon. The sphere dissipates excess energy from energy weapon hits and absorbs 25% of energy damage even with a full battery. Only lightning can produce Perun's Arrows.</description>
+    <graphicData><texPath>Things/Vehicles/FieldEquipment/RimTank/Turrets/Tesla</texPath></graphicData>
+  </Vehicles.VehicleTurretDef>
+  <Vehicles.VehicleTurretDef ParentName="RM_PerunHousingBase">
+    <defName>RM_PerunStandardHousing</defName>
+    <label>standard turret</label>
+    <description>Perun’s standard turret accepts any of its main guns and roof mounts.</description>
+    <graphicData><texPath>Things/Vehicles/FieldEquipment/RimTank/Turrets/Standard</texPath></graphicData>
+  </Vehicles.VehicleTurretDef>
+</Defs>

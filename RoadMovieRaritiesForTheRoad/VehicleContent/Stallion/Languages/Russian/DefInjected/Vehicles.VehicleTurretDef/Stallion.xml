@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_StallionMachineGunTurret.label>неподвижные пулемёты</RM_StallionMachineGunTurret.label>
+  <RM_StallionMachineGunTurret.description>Водитель управляет двумя двуствольными пулемётами в переднем секторе 60°. Под каждым крылом помещается до 200 выстрелов.</RM_StallionMachineGunTurret.description>
+  <RM_StallionMachineGunTurret.fireModes.0.label>очередь</RM_StallionMachineGunTurret.fireModes.0.label>
+</LanguageData>

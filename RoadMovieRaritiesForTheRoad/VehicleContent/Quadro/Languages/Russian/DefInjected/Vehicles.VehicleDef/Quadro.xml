@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_Quadro.label>квадроцикл Квадро</RM_Quadro.label>
+  <RM_Quadro.description>Большой квадроцикл. В открытый кузов можно установить оружие с отдельным местом для стрелка.</RM_Quadro.description>
+  <RM_Quadro.properties.roles.0.label>водитель</RM_Quadro.properties.roles.0.label>
+  <RM_Quadro.components.0.label>рама</RM_Quadro.components.0.label>
+  <RM_Quadro.components.1.label>передние колёса</RM_Quadro.components.1.label>
+  <RM_Quadro.components.2.label>задние колёса</RM_Quadro.components.2.label>
+  <RM_Quadro.components.3.label>двигатель</RM_Quadro.components.3.label>
+</LanguageData>

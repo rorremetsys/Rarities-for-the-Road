@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_ChemfuelTruck_Upgrades.nodes.0.label>Суперчарджер</RM_ChemfuelTruck_Upgrades.nodes.0.label>
+  <RM_ChemfuelTruck_Upgrades.nodes.0.description>Установить нагнетатель на капот. Допустимая масса полуприцепа с грузом возрастает с 4 000 до 6 000 кг. Предел буксировки на тросе не меняется. Максимальная скорость возрастает на 20%, ускорение на 60%, а расход топлива на 40%. С учётом дополнительного бонуса к скорости на карте мира в 20% караван движется на 44% быстрее.</RM_ChemfuelTruck_Upgrades.nodes.0.description>
+  <RM_ChemfuelTruck_Upgrades.nodes.1.label>Турельный пулемёт</RM_ChemfuelTruck_Upgrades.nodes.1.label>
+  <RM_ChemfuelTruck_Upgrades.nodes.1.description>Установить на крыше поворотный пулемёт с лентой на 200 патронов. Пассажирское место станет местом стрелка. После снятия пулемёта здесь снова сможет ездить пассажир.</RM_ChemfuelTruck_Upgrades.nodes.1.description>
+  <RM_ChemfuelTruck_Upgrades.nodes.2.label>Рейдерский кузов в стиле Spikecore</RM_ChemfuelTruck_Upgrades.nodes.2.label>
+  <RM_ChemfuelTruck_Upgrades.nodes.2.description>Отделать этот Веребулл потёртой эмалью и тёмной сталью. Установленный суперчарджер получит ту же отделку. При включённом Ideology требуется стиль Spikecore колонии.</RM_ChemfuelTruck_Upgrades.nodes.2.description>
+  <RM_ChemfuelTruck_Upgrades.nodes.3.label>Навесная броня</RM_ChemfuelTruck_Upgrades.nodes.3.label>
+  <RM_ChemfuelTruck_Upgrades.nodes.3.description>Закрыть кабину бронеставнями, усилить капот и борта, прикрыть колёса на всех трёх осях. Ставни защищают от прямых попаданий водителя и пассажира или стрелка.</RM_ChemfuelTruck_Upgrades.nodes.3.description>
+  <RM_ChemfuelTruck_Upgrades.nodes.4.label>Таранный отвал</RM_ChemfuelTruck_Upgrades.nodes.4.label>
+  <RM_ChemfuelTruck_Upgrades.nodes.4.description>Установить зубчатый стальной отвал на передний бампер, увеличивающий броню двигателя и усиливающий таран.</RM_ChemfuelTruck_Upgrades.nodes.4.description>
+  <RM_ChemfuelTruck_Upgrades.nodes.1.upgrades.0.roles.0.label>стрелок</RM_ChemfuelTruck_Upgrades.nodes.1.upgrades.0.roles.0.label>
+  <RM_ChemfuelTruck_Upgrades.nodes.1.upgrades.1.turrets.0.gizmoLabel>турельный пулемёт</RM_ChemfuelTruck_Upgrades.nodes.1.upgrades.1.turrets.0.gizmoLabel>
+  <RM_ChemfuelTanker_Upgrades.nodes.0.label>Отделка цистерны в стиле Spikecore</RM_ChemfuelTanker_Upgrades.nodes.0.label>
+  <RM_ChemfuelTanker_Upgrades.nodes.0.description>Отделать эту цистерну в том же стиле, что и рейдерский Веребулл. При включённом Ideology для установки требуется стиль Spikecore колонии.</RM_ChemfuelTanker_Upgrades.nodes.0.description>
+  <RM_WerebullSemiTrailer_Upgrades.nodes.0.label>Рефрижератор</RM_WerebullSemiTrailer_Upgrades.nodes.0.label>
+  <RM_WerebullSemiTrailer_Upgrades.nodes.0.description>Установить холодильную установку и нанести на борта снежинки. Включите охлаждение на Веребулле, чтобы груз в фургоне не портился. Расход составляет 12 ед. химтоплива в сутки даже на стоянке. При отцепке или пустом баке охлаждение приостанавливается.</RM_WerebullSemiTrailer_Upgrades.nodes.0.description>
+</LanguageData>

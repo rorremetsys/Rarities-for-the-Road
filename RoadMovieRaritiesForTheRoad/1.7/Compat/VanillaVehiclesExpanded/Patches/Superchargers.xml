@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.UpgradeTreeDef/nodes/li[upgrades/li[@Class="RoadMovie.VehicleRefits.SuperchargerUpgrade"]]/ingredients</xpath>
+    <value>
+      <ingredients>
+        <Steel>30</Steel>
+        <VVE_CarExhaust>1</VVE_CarExhaust>
+        <VVE_CarRadiator>1</VVE_CarRadiator>
+      </ingredients>
+    </value>
+  </Operation>
+</Patch>

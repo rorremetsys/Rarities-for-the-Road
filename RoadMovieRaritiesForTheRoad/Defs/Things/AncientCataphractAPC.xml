@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="NonDeconstructibleAncientBuildingBase">
+    <defName>RM_AncientCataphractAPC</defName>
+    <label>ancient cataphract APC</label>
+    <description>The wreck of an ancient armored personnel carrier. It can be restored to a Predator APC.</description>
+    <rotatable>false</rotatable>
+    <graphicData>
+      <texPath>Things/Building/Ruins/RuinedPredator</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <!-- Preserve edge coverage and write depth so the volume shadow stays below the hull. -->
+      <shaderType>CutoutFlying</shaderType>
+      <drawSize>(13.125,13.125)</drawSize>
+      <shadowData>
+        <volume>(8.4,0.34,3.3)</volume>
+      </shadowData>
+    </graphicData>
+    <size>(11,5)</size>
+    <fillPercent>0.5</fillPercent>
+    <castEdgeShadows>false</castEdgeShadows>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <statBases>
+      <MaxHitPoints>2000</MaxHitPoints>
+    </statBases>
+    <!-- Restoration and salvage patches can run in either order. -->
+    <comps />
+    <killedLeavings>
+      <ChunkSlagSteel>6</ChunkSlagSteel>
+    </killedLeavings>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,902 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <RoadMovie.Lighting.VehicleContactShadowDef>
+    <defName>RM_PredatorContactShadow</defName>
+    <bodyPaths><li>Things/Vehicles/Predator/Hull</li></bodyPaths>
+    <texPath>Things/Vehicles/Predator/Shadows/Hull</texPath>
+  </RoadMovie.Lighting.VehicleContactShadowDef>
+  <Vehicles.CustomHitFlags>
+    <defName>RM_PredatorBowCover</defName>
+    <minFillPercent>0.8</minFillPercent>
+  </Vehicles.CustomHitFlags>
+  <Vehicles.CustomHitFlags>
+    <defName>RM_PredatorDorsalCover</defName>
+    <minFillPercent>0.3</minFillPercent>
+  </Vehicles.CustomHitFlags>
+  <Vehicles.VehicleDef Class="RoadMovie.PredatorVehicleDef" ParentName="RM_RoadCar">
+    <defName>RM_APCPredator</defName>
+    <techLevel>Spacer</techLevel>
+    <thingClass>RoadMovie.PredatorCarrier</thingClass>
+    <label>APC Predator</label>
+    <description>A high-tech armored personnel carrier with an electric drivetrain. Designed long ago for the war against insectoids, it can carry a wide range of weapons suited to tunnels and large groups of organic enemies. Two of these carriers and their troops were more than enough to clear out even a large hive.</description>
+    <buildDef>RM_APCPredator_Blueprint</buildDef>
+    <enabled>Player</enabled>
+    <size>(5,11)</size>
+    <statBases>
+      <MarketValue>16600</MarketValue>
+      <ArmorRating_Sharp>0.80</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.70</ArmorRating_Blunt>
+      <Flammability>0</Flammability>
+    </statBases>
+    <vehicleStats>
+      <Mass>730</Mass>
+      <MoveSpeed>8.8</MoveSpeed>
+      <AccelerationRate>0.07</AccelerationRate>
+      <CargoCapacity>600</CargoCapacity>
+      <RepairRate>0.35</RepairRate>
+    </vehicleStats>
+    <roofMuzzle Class="RoadMovie.Integrations.RoadMovieTurretMount">
+      <east>(-0.563262,0.015347)</east>
+      <west>(0.563262,2.212033)</west>
+      <north>(1.284314,0.804720)</north>
+      <south>(-1.284314,1.716923)</south>
+      <northEast>(0.509860,0.093364)</northEast>
+      <southEast>(-1.306434,0.758171)</southEast>
+      <southWest>(-0.509860,2.274022)</southWest>
+      <northWest>(1.306434,1.609214)</northWest>
+    </roofMuzzle>
+    <roofAxis Class="RoadMovie.Integrations.RoadMovieTurretMount">
+      <east>(0.766044,0.333158)</east>
+      <west>(-0.766045,0.333158)</west>
+      <north>(0.000000,0.997476)</north>
+      <south>(-0.000000,-0.243132)</south>
+      <northEast>(0.541675,0.806173)</northEast>
+      <southEast>(0.541675,-0.097974)</southEast>
+      <southWest>(-0.541675,-0.097974)</southWest>
+      <northWest>(-0.541675,0.806173)</northWest>
+    </roofAxis>
+    <graphicData>
+      <texPath>Things/Vehicles/Predator/Hull</texPath>
+      <drawSize>(7.875,13.125)</drawSize>
+      <color>(255,255,255)</color>
+    </graphicData>
+    <properties>
+      <diagonalRotation>true</diagonalRotation>
+      <worldSpeedMultiplier>1.05</worldSpeedMultiplier>
+      <roles Inherit="False">
+        <li>
+          <key>driver</key>
+          <label>pilot</label>
+          <slots>1</slots>
+          <slotsToOperate>1</slotsToOperate>
+          <hitbox>
+            <cells>
+              <li>(0, 1)</li>
+              <li>(1, 1)</li>
+            </cells>
+          </hitbox>
+          <handlingTypes>
+            <li>Movement</li>
+          </handlingTypes>
+        </li>
+        <li>
+          <key>passenger</key>
+          <label>passenger</label>
+          <slots>12</slots>
+          <hitbox>
+            <cells>
+              <li>(0, 0)</li>
+              <li>(1, 0)</li>
+            </cells>
+          </hitbox>
+        </li>
+        <li>
+          <key>bowGunner</key>
+          <label>bow gunner</label>
+          <slots>1</slots>
+          <slotsToOperate>1</slotsToOperate>
+          <handlingTypes>Turret</handlingTypes>
+          <turretIds>
+            <li>PredatorBow</li>
+            <li>PredatorBowMachineGun</li>
+          </turretIds>
+          <hitbox>
+            <cells>
+              <li>(1, 4)</li>
+            </cells>
+          </hitbox>
+        </li>
+        <li>
+          <key>dorsalGunner</key>
+          <label>aft gunner</label>
+          <slots>1</slots>
+          <slotsToOperate>1</slotsToOperate>
+          <handlingTypes>Turret</handlingTypes>
+          <turretIds>
+            <li>PredatorDorsal</li>
+            <li>PredatorPlasmaLance</li>
+          </turretIds>
+          <hitbox>
+            <cells>
+              <li>(-1, -3)</li>
+            </cells>
+          </hitbox>
+        </li>
+      </roles>
+    </properties>
+    <drawProperties>
+      <graphicOverlays />
+    </drawProperties>
+    <!-- VF restores these components by index. Keep the existing keys and their order. -->
+    <components Inherit="False">
+      <li>
+        <key>Engine</key>
+        <tags><li>RM_ElectricMotor</li></tags>
+        <label>engine</label>
+        <health>90</health>
+        <priorityStatEfficiency>true</priorityStatEfficiency>
+        <depth>Internal</depth>
+        <reactors>
+          <li Class="Vehicles.Reactor_Explosive">
+            <indicator>VF_Explosive</indicator>
+            <chance>0.25</chance>
+            <maxHealth>0.2</maxHealth>
+            <radius>3</radius>
+            <damageDef>Flame</damageDef>
+            <drawOffsets>
+              <north>(0, 0, 1.2)</north>
+              <east>(0.85, 0, 0.45)</east>
+              <south>(0, 0, -0.5)</south>
+            </drawOffsets>
+          </li>
+        </reactors>
+        <hitbox>
+          <from>(-1,3)</from>
+          <to>(1,4)</to>
+        </hitbox>
+        <categories><li>MoveSpeed</li></categories>
+      </li>
+      <li>
+        <key>FrontLeftWheel</key>
+        <label>front left wheel</label>
+        <health>180</health>
+        <depth>External</depth>
+        <hitWeight>4</hitWeight>
+        <armor>
+          <ArmorRating_Sharp>0.75</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.65</ArmorRating_Blunt>
+        </armor>
+        <tags><li>Wheel</li><li>RM_MotorWheel</li></tags>
+        <hitbox>
+          <fallthrough>false</fallthrough>
+          <from>(-2,1)</from>
+          <to>(-2,3)</to>
+        </hitbox>
+        <categories><li>MoveSpeed</li></categories>
+      </li>
+      <li>
+        <key>FrontRightWheel</key>
+        <label>front right wheel</label>
+        <health>180</health>
+        <depth>External</depth>
+        <hitWeight>4</hitWeight>
+        <armor>
+          <ArmorRating_Sharp>0.75</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.65</ArmorRating_Blunt>
+        </armor>
+        <tags><li>Wheel</li><li>RM_MotorWheel</li></tags>
+        <hitbox>
+          <fallthrough>false</fallthrough>
+          <from>(2,1)</from>
+          <to>(2,3)</to>
+        </hitbox>
+        <categories><li>MoveSpeed</li></categories>
+      </li>
+      <li>
+        <key>BackLeftWheel</key>
+        <label>back left wheel</label>
+        <health>180</health>
+        <depth>External</depth>
+        <hitWeight>4</hitWeight>
+        <armor>
+          <ArmorRating_Sharp>0.75</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.65</ArmorRating_Blunt>
+        </armor>
+        <tags><li>Wheel</li><li>RM_MotorWheel</li></tags>
+        <hitbox>
+          <fallthrough>false</fallthrough>
+          <from>(-2,-5)</from>
+          <to>(-2,-3)</to>
+        </hitbox>
+        <categories><li>MoveSpeed</li></categories>
+      </li>
+      <li>
+        <key>BackRightWheel</key>
+        <label>back right wheel</label>
+        <health>180</health>
+        <depth>External</depth>
+        <hitWeight>4</hitWeight>
+        <armor>
+          <ArmorRating_Sharp>0.75</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.65</ArmorRating_Blunt>
+        </armor>
+        <tags><li>Wheel</li><li>RM_MotorWheel</li></tags>
+        <hitbox>
+          <fallthrough>false</fallthrough>
+          <from>(2,-5)</from>
+          <to>(2,-3)</to>
+        </hitbox>
+        <categories><li>MoveSpeed</li></categories>
+      </li>
+      <li>
+        <key>FrontLeftSuspension</key>
+        <label>front left suspension</label>
+        <health>45</health>
+        <depth>Internal</depth>
+        <hitbox>
+          <from>(-2,1)</from>
+          <to>(-2,3)</to>
+        </hitbox>
+        <categories><li>MoveSpeed</li></categories>
+      </li>
+      <li>
+        <key>FrontRightSuspension</key>
+        <label>front right suspension</label>
+        <health>45</health>
+        <depth>Internal</depth>
+        <hitbox>
+          <from>(2,1)</from>
+          <to>(2,3)</to>
+        </hitbox>
+        <categories><li>MoveSpeed</li></categories>
+      </li>
+      <li>
+        <key>BackLeftSuspension</key>
+        <label>back left suspension</label>
+        <health>45</health>
+        <depth>Internal</depth>
+        <hitbox>
+          <from>(-2,-5)</from>
+          <to>(-2,-3)</to>
+        </hitbox>
+        <categories><li>MoveSpeed</li></categories>
+      </li>
+      <li>
+        <key>BackRightSuspension</key>
+        <label>back right suspension</label>
+        <health>45</health>
+        <depth>Internal</depth>
+        <hitbox>
+          <from>(2,-5)</from>
+          <to>(2,-3)</to>
+        </hitbox>
+        <categories><li>MoveSpeed</li></categories>
+      </li>
+      <li>
+        <key>Gearbox</key>
+        <label>gearbox</label>
+        <health>65</health>
+        <depth>Internal</depth>
+        <hitbox>
+          <cells>
+            <li>(0,1)</li>
+            <li>(1,1)</li>
+          </cells>
+        </hitbox>
+        <categories><li>MoveSpeed</li></categories>
+      </li>
+      <li>
+        <key>LeftSidePanel</key>
+        <tags><li>RM_CompositeArmorPlate</li></tags>
+        <label>left armor plating</label>
+        <health>180</health>
+        <depth>External</depth>
+        <hitWeight>5</hitWeight>
+        <armor>
+          <ArmorRating_Sharp>0.60</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.70</ArmorRating_Blunt>
+        </armor>
+        <hitbox><side>Left</side></hitbox>
+      </li>
+      <li>
+        <key>RightSidePanel</key>
+        <tags><li>RM_CompositeArmorPlate</li></tags>
+        <label>right armor plating</label>
+        <health>180</health>
+        <depth>External</depth>
+        <hitWeight>5</hitWeight>
+        <armor>
+          <ArmorRating_Sharp>0.60</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.70</ArmorRating_Blunt>
+        </armor>
+        <hitbox><side>Right</side></hitbox>
+      </li>
+      <li>
+        <key>Chemtank</key>
+        <tags><li>RM_TractionBattery</li></tags>
+        <label>battery compartment</label>
+        <health>60</health>
+        <depth>Internal</depth>
+        <reactors>
+          <li Class="Vehicles.Reactor_FuelLeak" />
+          <li Class="Vehicles.Reactor_Explosive">
+            <indicator>VF_Explosive</indicator>
+            <chance>0.25</chance>
+            <maxHealth>0.2</maxHealth>
+            <radius>3</radius>
+            <damageDef>Flame</damageDef>
+          </li>
+        </reactors>
+        <hitbox>
+          <from>(-1,-4)</from>
+          <to>(1,-3)</to>
+        </hitbox>
+      </li>
+      <li>
+        <key>FrontBumper</key>
+        <tags><li>RM_CompositeArmorPlate</li></tags>
+        <label>front armor plating</label>
+        <health>270</health>
+        <depth>External</depth>
+        <hitWeight>8</hitWeight>
+        <armor>
+          <ArmorRating_Sharp>0.80</ArmorRating_Sharp>
+          <ArmorRating_Blunt>1.00</ArmorRating_Blunt>
+        </armor>
+        <hitbox><side>Front</side></hitbox>
+      </li>
+      <li>
+        <key>RearBumper</key>
+        <tags><li>RM_CompositeArmorPlate</li></tags>
+        <label>rear armor plating</label>
+        <health>110</health>
+        <depth>External</depth>
+        <hitWeight>5</hitWeight>
+        <armor>
+          <ArmorRating_Sharp>0.60</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.55</ArmorRating_Blunt>
+        </armor>
+        <hitbox><side>Back</side></hitbox>
+      </li>
+      <li>
+        <key>Upholstery</key>
+        <label>upholstery</label>
+        <health>30</health>
+        <depth>Internal</depth>
+      </li>
+      <li>
+        <key>Dashboard</key>
+        <label>dashboard</label>
+        <health>45</health>
+        <depth>Internal</depth>
+      </li>
+      <li>
+        <key>SteeringWheel</key>
+        <label>steering wheel</label>
+        <health>20</health>
+        <depth>Internal</depth>
+      </li>
+      <li>
+        <key>Inverter</key>
+        <tags><li>RM_Inverter</li></tags>
+        <label>inverter</label>
+        <health>20</health>
+        <depth>Internal</depth>
+      </li>
+      <li>
+        <key>Hood</key>
+        <tags><li>RM_CompositeArmorPlate</li></tags>
+        <label>upper front armor</label>
+        <health>70</health>
+        <depth>External</depth>
+        <hitWeight>5</hitWeight>
+        <armor>
+          <ArmorRating_Sharp>0.75</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.80</ArmorRating_Blunt>
+        </armor>
+        <hitbox>
+          <from>(-1,3)</from>
+          <to>(1,4)</to>
+        </hitbox>
+      </li>
+      <li>
+        <key>Roof</key>
+        <tags><li>RM_CompositeArmorPlate</li></tags>
+        <label>roof armor plating</label>
+        <health>220</health>
+        <depth>External</depth>
+        <hitWeight>5</hitWeight>
+        <armor>
+          <ArmorRating_Sharp>0.70</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.80</ArmorRating_Blunt>
+        </armor>
+        <hitbox>
+          <from>(-1,-4)</from>
+          <to>(1,2)</to>
+        </hitbox>
+      </li>
+      <li>
+        <key>PLCServoDrive</key><label>PLC servo drive</label>
+        <health>100</health><depth>Internal</depth><hitWeight>0.1</hitWeight>
+        <tags><li>RM_PLCServoDrive</li></tags>
+        <hitbox><cells><li>(0,0)</li></cells></hitbox>
+      </li>
+    </components>
+    <comps Inherit="False">
+      <li Class="RoadMovie.Integrations.CompProperties_PlcControl" />
+      <li Class="RoadMovie.Lighting.CompProperties_VehicleRoadLights">
+        <bodies>
+          <li>
+            <bodyPath>Things/Vehicles/Predator/Hull</bodyPath>
+            <optics>RM_PredatorHeadlamps</optics>
+            <lightFolder>Things/Vehicles/Predator/Lights</lightFolder>
+          </li>
+        </bodies>
+      </li>
+      <li><compClass>CompAttachBase</compClass></li>
+      <li Class="Vehicles.CompProperties_FueledTravel">
+        <compClass>RoadMovie.PredatorBatteryTravel</compClass>
+        <electricPowered>true</electricPowered>
+        <fuelIconPath>UI/Commands/DesirePower</fuelIconPath>
+        <fuelConsumptionRate>28</fuelConsumptionRate>
+        <fuelCapacity>80</fuelCapacity>
+      </li>
+      <li Class="Vehicles.CompProperties_VehicleTurrets">
+        <turrets>
+          <li Class="RoadMovie.PredatorBowFlamer">
+            <key>PredatorBow</key>
+            <def>RM_PredatorBowTurret</def>
+            <drawLayer>5</drawLayer>
+            <manualTargeting>true</manualTargeting>
+            <autoTargeting>true</autoTargeting>
+            <angleRestricted>(280,120)</angleRestricted>
+            <aimPieOffset>(0,0.828693)</aimPieOffset>
+            <renderProperties Class="RoadMovie.Integrations.RoadMovieTurretMount">
+              <east>(4.832720,-0.616228)</east>
+              <west>(-4.832720,1.135411)</west>
+              <north>(1.024113,4.207181)</north>
+              <south>(-1.024113,-3.619408)</south>
+              <northEast>(4.141407,2.523520)</northEast>
+              <southEast>(2.693092,-3.180444)</southEast>
+              <southWest>(-4.141407,-1.971704)</southWest>
+              <northWest>(-2.693092,3.732261)</northWest>
+            </renderProperties>
+          </li>
+        </turrets>
+      </li>
+      <li Class="Vehicles.CompProperties_UpgradeTree">
+        <def>RM_PredatorRoofUpgrades</def>
+      </li><li><compClass>RoadMovie.Quadro.MountedWeaponHolder</compClass></li>
+    </comps>
+  </Vehicles.VehicleDef>
+  <Vehicles.VehicleBuildDef ParentName="RM_RoadCarBuild">
+    <defName>RM_APCPredator_Blueprint</defName>
+    <techLevel>Spacer</techLevel>
+    <label>APC Predator</label>
+    <description>A Predator can be obtained by restoring an ancient cataphract wreck with Vanilla Vehicles Expanded.</description>
+    <placeWorkers><li>RoadMovie.PlaceWorker_RestorationOnly</li></placeWorkers>
+    <thingToSpawn>RM_APCPredator</thingToSpawn>
+    <costList Inherit="False">
+      <RM_ElectricMotor>1</RM_ElectricMotor>
+      <RM_MotorWheel>4</RM_MotorWheel>
+      <RM_PLCServoDrive>1</RM_PLCServoDrive>
+    </costList>
+    <size>(5,11)</size>
+    <graphicData>
+      <texPath>Things/Vehicles/Predator/Build/Closed</texPath>
+      <drawSize>(7.875,13.125)</drawSize>
+      <color>(255,255,255)</color>
+    </graphicData>
+  </Vehicles.VehicleBuildDef>
+  <VEF.Weapons.ExpandableProjectileDef ParentName="BaseBullet">
+    <defName>RM_PredatorFlameJet</defName>
+    <label>flame jet</label>
+    <thingClass>RoadMovie.PredatorFlameJet</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Predator/FlameJet</texPath>
+      <texPathFadeOut>Things/Projectile/Predator/FlameFade</texPathFadeOut>
+      <shaderType>MoteGlow</shaderType>
+    </graphicData>
+    <projectile>
+      <damageDef>Flame</damageDef><speed>45</speed>
+      <damageAmountBase>10</damageAmountBase><armorPenetrationBase>0.15</armorPenetrationBase>
+    </projectile>
+    <drawOffscreen>true</drawOffscreen>
+    <lifeTimeDuration>50</lifeTimeDuration>
+    <widthScaleFactor>0.65</widthScaleFactor>
+    <tickFrameRate>2</tickFrameRate>
+    <finalTickFrameRate>5</finalTickFrameRate>
+    <tickDamageRate>20</tickDamageRate>
+    <dealsDamageOnce>true</dealsDamageOnce>
+    <minDistanceToAffect>2</minDistanceToAffect>
+    <startingPositionOffset>(0,0,0)</startingPositionOffset>
+    <totalSizeScale>1</totalSizeScale>
+  </VEF.Weapons.ExpandableProjectileDef>
+  <Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
+    <defName>RM_PredatorBowTurret</defName>
+    <label>twin bow flamethrower</label>
+    <description>The bow gunner operates a twin flamethrower.</description>
+    <projectile>RM_PredatorFlameJet</projectile>
+    <turretType>Rotatable</turretType>
+    <shotSound>Shot_IncendiaryLauncher</shotSound>
+    <reloadTimer>8.4</reloadTimer>
+    <warmUpTimer>1.25</warmUpTimer>
+    <genericAmmo>true</genericAmmo>
+    <autoSnapTargeting>false</autoSnapTargeting>
+    <rotationSpeed>3.6</rotationSpeed>
+    <minRange>3.9</minRange>
+    <ammunition><thingDefs><li>Chemfuel</li></thingDefs></ammunition>
+    <attachProjectileFlag>RM_PredatorBowCover</attachProjectileFlag>
+    <maxRange>18.9</maxRange>
+    <magazineCapacity>20</magazineCapacity>
+    <chargePerAmmoCount>1</chargePerAmmoCount>
+    <projectileOffset>0.828693</projectileOffset>
+    <projectileShifting>
+      <li>-0.147289</li>
+      <li>0.147290</li>
+    </projectileShifting>
+    <fireModes Inherit="False">
+      <li>
+        <shotsPerBurst>2</shotsPerBurst>
+        <ticksBetweenShots>0</ticksBetweenShots>
+        <ticksBetweenBursts>1</ticksBetweenBursts>
+        <canMiss>false</canMiss>
+        <label>paired jets</label>
+        <texPath>UI/Gizmos/FireRate_Single</texPath>
+      </li>
+    </fireModes>
+    <graphicData>
+      <texPath>Things/Vehicles/Predator/Turrets/Bow</texPath>
+      <graphicClass>Vehicles.Graphic_Turret</graphicClass>
+      <shaderType>CutoutComplexPattern</shaderType>
+      <drawSize>(2.686047,2.686047)</drawSize>
+      <color>(255,255,255)</color>
+    </graphicData>
+  </Vehicles.VehicleTurretDef>
+  <Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
+    <defName>RM_PredatorBowMachineGunTurret</defName>
+    <label>twin bow machine gun</label>
+    <description>The bow gunner fires in bursts, alternating between the two barrels.</description>
+    <turretType>Rotatable</turretType>
+    <projectile>RM_PredatorBowBullet</projectile>
+    <shotSound>GunShotA</shotSound>
+    <warmUpTimer>1.2</warmUpTimer>
+    <reloadTimer>4</reloadTimer>
+    <rotationSpeed>3.6</rotationSpeed>
+    <autoSnapTargeting>false</autoSnapTargeting>
+    <minRange>3.9</minRange>
+    <maxRange>31.9</maxRange>
+    <magazineCapacity>120</magazineCapacity>
+    <chargePerAmmoCount>0.25</chargePerAmmoCount>
+    <genericAmmo>true</genericAmmo>
+    <ammunition><thingDefs><li>Steel</li></thingDefs></ammunition>
+    <attachProjectileFlag>RM_PredatorBowCover</attachProjectileFlag>
+    <projectileOffset>1.133265</projectileOffset>
+    <projectileShifting>
+      <li>-0.147289</li>
+      <li>0.147289</li>
+    </projectileShifting>
+    <fireModes Inherit="False">
+      <li>
+        <label>alternating burst</label>
+        <texPath>UI/Gizmos/FireRate_Burst</texPath>
+        <shotsPerBurst>8</shotsPerBurst>
+        <ticksBetweenShots>6</ticksBetweenShots>
+        <ticksBetweenBursts>60</ticksBetweenBursts>
+        <accuracyTouch>0.77</accuracyTouch>
+        <accuracyShort>0.7</accuracyShort>
+        <accuracyMedium>0.45</accuracyMedium>
+        <accuracyLong>0.24</accuracyLong>
+      </li>
+    </fireModes>
+    <graphicData>
+      <texPath>Things/Vehicles/Predator/Turrets/BowMachineGun</texPath>
+      <graphicClass>Vehicles.Graphic_Turret</graphicClass>
+      <shaderType>CutoutComplexPattern</shaderType>
+      <drawSize>(2.686047,2.686047)</drawSize>
+      <color>(255,255,255)</color>
+    </graphicData>
+  </Vehicles.VehicleTurretDef>
+  <Vehicles.VehicleTurretDef ParentName="VehicleTurretBase" Name="RM_PredatorDorsalTurretBase">
+    <defName>RM_PredatorDorsalTurret</defName>
+    <label>twin 30 mm autocannon</label>
+    <description>The aft gunner operates a twin-barrel 30 mm autocannon.</description>
+    <turretType>Rotatable</turretType>
+    <projectile>RM_PredatorAutocannonTracer</projectile>
+    <shotSound>Shot_Autocannon</shotSound>
+    <warmUpTimer>0.4</warmUpTimer>
+    <reloadTimer>3.5</reloadTimer>
+    <rotationSpeed>1.95</rotationSpeed>
+    <autoSnapTargeting>false</autoSnapTargeting>
+    <minRange>2</minRange>
+    <maxRange>61.9</maxRange>
+    <magazineCapacity>100</magazineCapacity>
+    <modExtensions>
+      <li Class="RoadMovie.Integrations.VehicleBeltFeed"><gunnerRole>dorsalGunner</gunnerRole></li>
+    </modExtensions>
+    <genericAmmo>true</genericAmmo>
+    <ammunition>
+      <thingDefs>
+        <li>Steel</li>
+      </thingDefs>
+    </ammunition>
+    <attachProjectileFlag>RM_PredatorDorsalCover</attachProjectileFlag>
+    <projectileOffset>2.209479</projectileOffset>
+    <projectileShifting>
+      <li>-0.216378</li>
+      <li>0.218185</li>
+    </projectileShifting>
+    <fireModes>
+      <li>
+        <label>alternating fire</label>
+        <texPath>UI/Gizmos/FireRate_Burst</texPath>
+        <shotsPerBurst>100</shotsPerBurst>
+        <!-- VF waits fourteen ticks and fires on the fifteenth. -->
+        <ticksBetweenShots>14</ticksBetweenShots>
+        <ticksBetweenBursts>14</ticksBetweenBursts>
+        <accuracyTouch>0.28</accuracyTouch>
+        <accuracyShort>0.72</accuracyShort>
+        <accuracyMedium>0.66</accuracyMedium>
+        <accuracyLong>0.50</accuracyLong>
+      </li>
+    </fireModes>
+    <graphicData>
+      <texPath>Things/Vehicles/Predator/Turrets/Dorsal</texPath>
+      <graphicClass>Vehicles.Graphic_Turret</graphicClass>
+      <shaderType>CutoutComplexPattern</shaderType>
+      <drawSize>(5.127907,5.127907)</drawSize>
+      <color>(255,255,255)</color>
+    </graphicData>
+  </Vehicles.VehicleTurretDef>
+  <Vehicles.VehicleTurretDef ParentName="RM_PredatorDorsalTurretBase">
+    <defName>RM_PredatorDorsalTurretExpanded</defName>
+    <description>The aft gunner operates a twin-barrel 30 mm autocannon.</description>
+    <magazineCapacity>200</magazineCapacity>
+  </Vehicles.VehicleTurretDef>
+  <Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
+    <defName>RM_PredatorPlasmaLanceTurret</defName>
+    <label>Plasma Lance</label>
+    <description>The aft gunner charges the lance for 1.5 seconds. The high-velocity plasma bolt vaporizes tissue on impact and sends out a wave of heat. The heat can set creatures and flammable objects on fire. Nearby allies are also at risk. The lance takes 3 seconds to cool down. Each shot uses 1 unit of battery charge, leaving at least 20% in reserve for driving.</description>
+    <turretType>Rotatable</turretType>
+    <projectile>RM_PredatorPlasmaBolt</projectile>
+    <shotSound>Shot_ChargeBlaster</shotSound>
+    <warmUpTimer>1.5</warmUpTimer>
+    <reloadTimer>0</reloadTimer>
+    <rotationSpeed>1.95</rotationSpeed>
+    <autoSnapTargeting>false</autoSnapTargeting>
+    <minRange>2</minRange>
+    <maxRange>39.9</maxRange>
+    <restrictionType>RoadMovie.PredatorPlasmaCharge</restrictionType>
+    <attachProjectileFlag>RM_PredatorDorsalCover</attachProjectileFlag>
+    <projectileOffset>2.654071</projectileOffset>
+    <fireModes>
+      <li>
+        <label>single pulse</label>
+        <texPath>UI/Gizmos/FireRate_Single</texPath>
+        <shotsPerBurst>1</shotsPerBurst>
+        <ticksBetweenShots>1</ticksBetweenShots>
+        <ticksBetweenBursts>180</ticksBetweenBursts>
+        <burstsTillWarmup>1</burstsTillWarmup>
+        <accuracyTouch>0.62</accuracyTouch>
+        <accuracyShort>0.83</accuracyShort>
+        <accuracyMedium>0.78</accuracyMedium>
+        <accuracyLong>0.68</accuracyLong>
+      </li>
+    </fireModes>
+    <graphicData>
+      <texPath>Things/Vehicles/Predator/Turrets/PlasmaLance</texPath>
+      <graphicClass>Vehicles.Graphic_Turret</graphicClass>
+      <shaderType>CutoutComplexPattern</shaderType>
+      <drawSize>(5.982558,5.982558)</drawSize>
+      <color>(255,255,255)</color>
+    </graphicData>
+  </Vehicles.VehicleTurretDef>
+  <Vehicles.UpgradeTreeDef>
+    <defName>RM_PredatorRoofUpgrades</defName>
+    <nodes>
+      <li>
+        <key>PredatorBatteryPack</key>
+        <researchPrerequisites>
+          <li>Batteries</li>
+          <li>ChargedShot</li>
+        </researchPrerequisites>
+        <label>Upgraded battery pack</label>
+        <description>Replace the solid-state batteries with plasma batteries. This doubles the vehicle's battery capacity. The batteries can explode if damaged.</description>
+        <icon>UI/Commands/RM_PredatorBattery</icon>
+        <gridCoordinate>(13,13)</gridCoordinate>
+        <work>2400</work>
+        <ingredients>
+          <ComponentSpacer>2</ComponentSpacer>
+          <Plasteel>40</Plasteel>
+          <Steel>60</Steel>
+          <RM_ThyristorAssembly>1</RM_ThyristorAssembly>
+        </ingredients>
+        <upgrades>
+          <li Class="RoadMovie.PredatorBatteryUpgrade" />
+        </upgrades>
+      </li>
+      <li>
+        <key>PredatorRoofLauncher</key>
+        <researchPrerequisites><li>RocketswarmLauncher</li></researchPrerequisites>
+        <label>Retractable roof launcher M577</label>
+        <description>Fit a retractable, single-tube M577 launcher. A robotic loader handles a wide range of precision-guided rockets. The launcher takes up considerable space inside the vehicle, reducing cargo capacity to 480 kg and leaving 10 seats in the troop compartment.</description>
+        <icon>UI/Commands/RM_PredatorRoof</icon>
+        <gridCoordinate>(6,6)</gridCoordinate>
+        <work>3600</work>
+        <ingredients>
+          <Steel>80</Steel>
+          <ReinforcedBarrel>1</ReinforcedBarrel>
+          <ComponentSpacer>1</ComponentSpacer>
+        </ingredients>
+        <upgrades>
+          <li Class="RoadMovie.PredatorLauncherUpgrade" />
+          <li Class="Vehicles.StatUpgrade">
+            <vehicleStats>
+              <li>
+                <def>CargoCapacity</def>
+                <value>-120</value>
+              </li>
+            </vehicleStats>
+          </li>
+          <li Class="Vehicles.VehicleUpgrade">
+            <roles>
+              <li>
+                <key>passenger</key>
+                <editKey>PredatorRoofLauncher</editKey>
+                <slots>10</slots>
+              </li>
+            </roles>
+          </li>
+        </upgrades>
+      </li>
+      <li>
+        <key>PredatorBowMachineGunMount</key>
+        <researchPrerequisites>
+          <li>GunTurrets</li>
+          <li>GasOperation</li>
+        </researchPrerequisites>
+        <label>Twin bow machine gun</label>
+        <description>Fit a turret with twin heavy machine guns operated by the bow gunner.</description>
+        <icon>Things/Vehicles/Predator/Turrets/BowMachineGun</icon>
+        <gridCoordinate>(6,13)</gridCoordinate>
+        <work>2400</work>
+        <ingredients>
+          <Steel>60</Steel>
+          <ComponentIndustrial>2</ComponentIndustrial>
+          <Plasteel>20</Plasteel>
+        </ingredients>
+        <upgrades>
+          <li Class="RoadMovie.PredatorTurretUpgrade">
+            <removeTurrets><li>PredatorBow</li></removeTurrets>
+            <turrets>
+              <li Class="RoadMovie.PredatorBowMachineGun">
+                <key>PredatorBowMachineGun</key>
+                <def>RM_PredatorBowMachineGunTurret</def>
+                <drawLayer>5</drawLayer>
+                <manualTargeting>true</manualTargeting>
+                <autoTargeting>true</autoTargeting>
+                <angleRestricted>(280,120)</angleRestricted>
+                <aimPieOffset>(0,1.133265)</aimPieOffset>
+                <renderProperties Class="RoadMovie.Integrations.RoadMovieTurretMount">
+                  <east>(4.832720,-0.616228)</east>
+                  <west>(-4.832720,1.135411)</west>
+                  <north>(1.024113,4.207181)</north>
+                  <south>(-1.024113,-3.619408)</south>
+                  <northEast>(4.141407,2.523520)</northEast>
+                  <southEast>(2.693092,-3.180444)</southEast>
+                  <southWest>(-4.141407,-1.971704)</southWest>
+                  <northWest>(-2.693092,3.732261)</northWest>
+                </renderProperties>
+              </li>
+            </turrets>
+          </li>
+        </upgrades>
+      </li>
+      <li>
+        <key>PredatorDorsalMount</key>
+        <researchPrerequisites>
+          <li>HeavyTurrets</li>
+          <li>MultibarrelWeapons</li>
+        </researchPrerequisites>
+        <label>Twin 30 mm autocannon turret</label>
+        <description>Mount a large turret with a twin 30 mm autocannon on the rear rails. The cannon can sustain continuous fire until the target is destroyed or the order is canceled. The aft gunner operates it.</description>
+        <icon>Things/Vehicles/Predator/Turrets/Dorsal</icon>
+        <gridCoordinate>(13,6)</gridCoordinate>
+        <disableIfUpgradeNodeEnabled>PredatorPlasmaLanceMount</disableIfUpgradeNodeEnabled>
+        <replaces><li>PredatorPlasmaLanceMount</li></replaces>
+        <work>4800</work>
+        <ingredients>
+          <Steel>130</Steel>
+          <ComponentIndustrial>4</ComponentIndustrial>
+          <ReinforcedBarrel>2</ReinforcedBarrel>
+          <Plasteel>50</Plasteel>
+        </ingredients>
+        <upgrades>
+          <li Class="RoadMovie.PredatorTurretUpgrade">
+            <turrets>
+              <li Class="RoadMovie.PredatorAutocannon">
+                <key>PredatorDorsal</key>
+                <def>RM_PredatorDorsalTurret</def>
+                <drawLayer>6</drawLayer>
+                <manualTargeting>true</manualTargeting>
+                <autoTargeting>true</autoTargeting>
+                <targetPersists>true</targetPersists>
+                <aimPieOffset>(0,2.209479)</aimPieOffset>
+                <renderProperties Class="RoadMovie.Integrations.RoadMovieTurretMount">
+                  <east>(-3.530376,1.496383)</east>
+                  <west>(3.530376,0.207280)</west>
+                  <north>(-0.753687,-1.894353)</north>
+                  <south>(0.753686,3.823089)</south>
+                  <northEast>(-3.029290,-0.733260)</northEast>
+                  <southEast>(-1.963416,3.433573)</southEast>
+                  <southWest>(3.029290,2.544011)</southWest>
+                  <northWest>(1.963416,-1.622822)</northWest>
+                </renderProperties>
+              </li>
+            </turrets>
+          </li>
+        </upgrades>
+      </li>
+      <li>
+        <key>PredatorPlasmaLanceMount</key>
+        <researchPrerequisites><li>BeamWeapons</li></researchPrerequisites>
+        <label>Plasma Lance turret</label>
+        <description>Mount a heavy Plasma Lance on the rear rails. It deals enough heat damage to vaporize enemies. Each shot draws power from the vehicle battery. A cutoff reserves the last 20% for driving and other systems, but you’ll still need to watch the charge. The aft gunner operates the lance.</description>
+        <icon>Things/Vehicles/Predator/Turrets/PlasmaLance</icon>
+        <gridCoordinate>(6,6)</gridCoordinate>
+        <disableIfUpgradeNodeEnabled>PredatorDorsalMount</disableIfUpgradeNodeEnabled>
+        <replaces><li>PredatorDorsalMount</li></replaces>
+        <work>4800</work>
+        <ingredients>
+          <Steel>120</Steel>
+          <Plasteel>80</Plasteel>
+          <ComponentSpacer>5</ComponentSpacer><VanometricPowerCell>1</VanometricPowerCell><RM_ThyristorAssembly>1</RM_ThyristorAssembly>
+        </ingredients>
+        <upgrades><li Class="RoadMovie.Quadro.PackedEquipment"><item>VanometricPowerCell</item></li>
+          <li Class="RoadMovie.PredatorTurretUpgrade">
+            <turrets>
+              <li Class="RoadMovie.PredatorPlasmaLance">
+                <key>PredatorPlasmaLance</key>
+                <def>RM_PredatorPlasmaLanceTurret</def>
+                <drawLayer>6</drawLayer>
+                <manualTargeting>true</manualTargeting>
+                <autoTargeting>true</autoTargeting>
+                <targetPersists>true</targetPersists>
+                <aimPieOffset>(0,2.654071)</aimPieOffset>
+                <renderProperties Class="RoadMovie.Integrations.RoadMovieTurretMount">
+                  <east>(-3.530376,1.496383)</east>
+                  <west>(3.530376,0.207280)</west>
+                  <north>(-0.753687,-1.894353)</north>
+                  <south>(0.753686,3.823089)</south>
+                  <northEast>(-3.029290,-0.733260)</northEast>
+                  <southEast>(-1.963416,3.433573)</southEast>
+                  <southWest>(3.029290,2.544011)</southWest>
+                  <northWest>(1.963416,-1.622822)</northWest>
+                </renderProperties>
+              </li>
+            </turrets>
+          </li>
+        </upgrades>
+      </li>
+      <li>
+        <key>PredatorExpandedMagazines</key>
+        <label>Expanded magazines</label>
+        <description>Expanded magazines increase the twin 30 mm autocannon’s capacity from 100 to 200 rounds (400 to 800 with Combat Extended). Removing the upgrade returns any excess ammunition to cargo.</description>
+        <icon>UI/Commands/RM_ExpandedMagazines</icon>
+        <gridCoordinate>(13,10)</gridCoordinate>
+        <prerequisiteNodes><li>PredatorDorsalMount</li></prerequisiteNodes>
+        <work>1800</work>
+        <ingredients>
+          <Steel>60</Steel>
+          <ComponentIndustrial>2</ComponentIndustrial>
+        </ingredients>
+        <upgrades>
+          <li Class="RoadMovie.PredatorMagazineUpgrade">
+            <standard>RM_PredatorDorsalTurret</standard>
+            <expanded>RM_PredatorDorsalTurretExpanded</expanded>
+          </li>
+        </upgrades>
+      </li>
+    </nodes>
+  </Vehicles.UpgradeTreeDef>
+</Defs>

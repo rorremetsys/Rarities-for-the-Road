@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RoadMovie.BuggyTrailers.PoliceLiveryPattern>
+    <defName>RM_PazikPaint</defName>
+    <label>Pazik two-tone paint</label>
+    <path>Graphics/Patterns/Default/Default</path>
+    <properties><equalize>false</equalize></properties>
+    <exclusiveFor><li>RM_Pazik</li></exclusiveFor>
+  </RoadMovie.BuggyTrailers.PoliceLiveryPattern>
+  <RoadMovie.Lighting.VehicleContactShadowDef>
+    <defName>RM_PazikContactShadow</defName>
+    <bodyPaths><li>Things/Vehicles/Pazik/Body</li></bodyPaths>
+    <texPath>Things/Vehicles/Pazik/Shadows/Body</texPath>
+  </RoadMovie.Lighting.VehicleContactShadowDef>
+  <Vehicles.VehicleDef ParentName="RM_RoadCar">
+    <defName>RM_Pazik</defName>
+    <label>Pazik</label>
+    <description>A small high-floor bus common in the colonies, with a folding door, roof vents and curved rear windows. It handles rough ground and paved roads equally well.</description>
+    <enabled>Everyone</enabled>
+    <buildDef>RM_Pazik_Blueprint</buildDef>
+    <size>(3,7)</size>
+    <statBases><MarketValue>3600</MarketValue><PackRadius>6.4</PackRadius></statBases>
+    <vehicleStats>
+      <Mass>250</Mass><MoveSpeed>8.5</MoveSpeed><AccelerationRate>0.06</AccelerationRate>
+      <CargoCapacity>650</CargoCapacity><RepairRate>0.45</RepairRate>
+    </vehicleStats>
+    <race><baseBodySize>6.5</baseBodySize></race>
+    <properties>
+      <diagonalRotation>true</diagonalRotation>
+      <roles Inherit="False">
+        <li>
+          <key>driver</key><label>driver</label><slots>1</slots><slotsToOperate>1</slotsToOperate>
+          <handlingTypes>Movement</handlingTypes>
+          <hitbox><cells><li>(-1,2)</li><li>(-1,3)</li></cells></hitbox>
+        </li>
+        <li>
+          <key>passenger</key><label>passenger</label><slots>26</slots>
+          <hitbox><cells>
+            <li>(-1,1)</li><li>(-1,0)</li><li>(1,0)</li>
+            <li>(-1,-1)</li><li>(1,-1)</li><li>(-1,-2)</li><li>(1,-2)</li>
+            <li>(-1,-3)</li><li>(0,-3)</li><li>(1,-3)</li>
+          </cells></hitbox>
+        </li>
+      </roles>
+    </properties>
+    <components Inherit="False">
+      <li>
+        <key>Engine</key><label>engine</label><health>75</health><depth>Internal</depth>
+        <priorityStatEfficiency>true</priorityStatEfficiency>
+        <hitbox><cells><li>(0,2)</li><li>(0,3)</li></cells></hitbox>
+        <categories><li>MoveSpeed</li></categories>
+      </li>
+      <li>
+        <key>FrontLeftWheel</key><label>left front wheel</label><health>45</health><depth>External</depth>
+        <tags><li>Wheel</li></tags><armor><ArmorRating_Blunt>0</ArmorRating_Blunt><ArmorRating_Sharp>0</ArmorRating_Sharp></armor>
+        <hitbox><fallthrough>false</fallthrough><cells><li>(-1,2)</li></cells></hitbox>
+        <categories><li>MoveSpeed</li></categories>
+      </li>
+      <li>
+        <key>FrontRightWheel</key><label>right front wheel</label><health>45</health><depth>External</depth>
+        <tags><li>Wheel</li></tags><armor><ArmorRating_Blunt>0</ArmorRating_Blunt><ArmorRating_Sharp>0</ArmorRating_Sharp></armor>
+        <hitbox><fallthrough>false</fallthrough><cells><li>(1,2)</li></cells></hitbox>
+        <categories><li>MoveSpeed</li></categories>
+      </li>
+      <li>
+        <key>BackLeftWheel</key><label>left rear wheel</label><health>65</health><depth>External</depth>
+        <tags><li>Wheel</li></tags><armor><ArmorRating_Blunt>0</ArmorRating_Blunt><ArmorRating_Sharp>0</ArmorRating_Sharp></armor>
+        <hitbox><fallthrough>false</fallthrough><cells><li>(-1,-1)</li></cells></hitbox>
+        <categories><li>MoveSpeed</li></categories>
+      </li>
+      <li>
+        <key>BackRightWheel</key><label>right rear wheel</label><health>65</health><depth>External</depth>
+        <tags><li>Wheel</li></tags><armor><ArmorRating_Blunt>0</ArmorRating_Blunt><ArmorRating_Sharp>0</ArmorRating_Sharp></armor>
+        <hitbox><fallthrough>false</fallthrough><cells><li>(1,-1)</li></cells></hitbox>
+        <categories><li>MoveSpeed</li></categories>
+      </li>
+      <li>
+        <key>FrontLeftSuspension</key><label>left front suspension</label><health>45</health><depth>Internal</depth>
+        <hitbox><cells><li>(-1,2)</li></cells></hitbox>
+        <categories><li>MoveSpeed</li></categories>
+      </li>
+      <li>
+        <key>FrontRightSuspension</key><label>right front suspension</label><health>45</health><depth>Internal</depth>
+        <hitbox><cells><li>(1,2)</li></cells></hitbox>
+        <categories><li>MoveSpeed</li></categories>
+      </li>
+      <li>
+        <key>BackLeftSuspension</key><label>left rear suspension</label><health>65</health><depth>Internal</depth>
+        <hitbox><cells><li>(-1,-1)</li></cells></hitbox>
+        <categories><li>MoveSpeed</li></categories>
+      </li>
+      <li>
+        <key>BackRightSuspension</key><label>right rear suspension</label><health>65</health><depth>Internal</depth>
+        <hitbox><cells><li>(1,-1)</li></cells></hitbox>
+        <categories><li>MoveSpeed</li></categories>
+      </li>
+      <li>
+        <key>Gearbox</key><label>gearbox</label><health>60</health><depth>Internal</depth>
+        <hitbox><cells><li>(0,1)</li></cells></hitbox><categories><li>MoveSpeed</li></categories>
+      </li>
+      <li>
+        <key>Chemtank</key><label>fuel tank</label><health>45</health><depth>Internal</depth>
+        <reactors><li Class="Vehicles.Reactor_FuelLeak" /></reactors>
+        <hitbox><cells><li>(0,-2)</li></cells></hitbox>
+      </li>
+      <li>
+        <key>LeftSidePanel</key><label>left side panel</label><health>45</health><depth>External</depth>
+        <hitbox><side>Left</side></hitbox>
+      </li>
+      <li>
+        <key>RightSidePanel</key><label>right side panel</label><health>45</health><depth>External</depth>
+        <hitbox><side>Right</side></hitbox>
+      </li>
+      <li>
+        <key>FrontBumper</key><label>front bumper</label><health>45</health><depth>External</depth>
+        <hitbox><side>Front</side></hitbox>
+      </li>
+      <li>
+        <key>RearBumper</key><label>rear bumper</label><health>45</health><depth>External</depth>
+        <hitbox><side>Back</side></hitbox>
+      </li>
+      <li><key>Roof</key><label>roof</label><health>60</health><depth>External</depth></li>
+      <li><key>Upholstery</key><label>passenger seats</label><health>60</health><depth>Internal</depth></li>
+    </components>
+    <graphicData>
+      <texPath>Things/Vehicles/Pazik/Body</texPath>
+      <graphicClass>Vehicles.Graphic_Vehicle</graphicClass><shaderType>CutoutComplexRGB</shaderType>
+      <drawSize>(4.25,8)</drawSize><pattern>RM_PazikPaint</pattern>
+      <color>(242,231,201)</color><colorTwo>(51,118,114)</colorTwo>
+    </graphicData>
+    <comps>
+      <li Class="Vehicles.CompProperties_FueledTravel">
+        <fuelType>Chemfuel</fuelType><leakDef>Filth_Fuel</leakDef>
+        <fuelConsumptionRate>36</fuelConsumptionRate><fuelCapacity>140</fuelCapacity>
+      </li>
+      <li Class="RoadMovie.Lighting.CompProperties_VehicleRoadLights">
+        <bodies><li>
+          <bodyPath>Things/Vehicles/Pazik/Body</bodyPath>
+          <optics>RM_PazikHeadlamps</optics>
+          <lightFolder>Things/Vehicles/Pazik/Lights</lightFolder>
+        </li></bodies>
+      </li>
+    </comps>
+  </Vehicles.VehicleDef>
+  <Vehicles.VehicleBuildDef ParentName="RM_RoadCarBuild">
+    <defName>RM_Pazik_Blueprint</defName>
+    <researchPrerequisites>
+      <li>EnginePlus</li>
+      <li MayRequire="OskarPotocki.VanillaVehiclesExpanded">VVE_BasicVehicles</li>
+    </researchPrerequisites><label>Pazik</label>
+    <description>Build a Pazik.</description>
+    <thingToSpawn>RM_Pazik</thingToSpawn><size>(3,7)</size>
+    <graphicData><texPath>Things/Vehicles/Pazik/Body</texPath><drawSize>(4.25,8)</drawSize></graphicData>
+    <statBases><MaxHitPoints>750</MaxHitPoints><WorkToBuild>13500</WorkToBuild></statBases>
+    <costList Inherit="False">
+      <EngineHeavy>1</EngineHeavy>
+      <ComponentWheelTire>6</ComponentWheelTire>
+      <ComponentFuelTank>1</ComponentFuelTank>
+      <ComponentTransmission>1</ComponentTransmission>
+      <Steel>445</Steel>
+      <ComponentIndustrial>16</ComponentIndustrial>
+      <Silver>4</Silver>
+    </costList>
+  </Vehicles.VehicleBuildDef>
+</Defs>

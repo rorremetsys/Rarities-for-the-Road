@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_ChemfuelTruck.label>Веребулл</RM_ChemfuelTruck.label>
+  <RM_ChemfuelTruck.properties.roles.0.label>водитель</RM_ChemfuelTruck.properties.roles.0.label>
+  <RM_ChemfuelTruck.properties.roles.1.label>пассажир</RM_ChemfuelTruck.properties.roles.1.label>
+  <RM_ChemfuelTruck.components.0.label>двигатель</RM_ChemfuelTruck.components.0.label>
+  <RM_ChemfuelTruck.components.1.label>переднее левое колесо</RM_ChemfuelTruck.components.1.label>
+  <RM_ChemfuelTruck.components.2.label>переднее правое колесо</RM_ChemfuelTruck.components.2.label>
+  <RM_ChemfuelTruck.components.3.label>задние левые колёса</RM_ChemfuelTruck.components.3.label>
+  <RM_ChemfuelTruck.components.4.label>задние правые колёса</RM_ChemfuelTruck.components.4.label>
+  <RM_ChemfuelTruck.components.5.label>передняя левая подвеска</RM_ChemfuelTruck.components.5.label>
+  <RM_ChemfuelTruck.components.6.label>передняя правая подвеска</RM_ChemfuelTruck.components.6.label>
+  <RM_ChemfuelTruck.components.7.label>задняя левая подвеска</RM_ChemfuelTruck.components.7.label>
+  <RM_ChemfuelTruck.components.8.label>задняя правая подвеска</RM_ChemfuelTruck.components.8.label>
+  <RM_ChemfuelTruck.components.9.label>коробка передач</RM_ChemfuelTruck.components.9.label>
+  <RM_ChemfuelTruck.components.10.label>левая бортовая панель</RM_ChemfuelTruck.components.10.label>
+  <RM_ChemfuelTruck.components.11.label>правая бортовая панель</RM_ChemfuelTruck.components.11.label>
+  <RM_ChemfuelTruck.components.12.label>топливный бак</RM_ChemfuelTruck.components.12.label>
+  <RM_ChemfuelTruck.components.13.label>передний бампер</RM_ChemfuelTruck.components.13.label>
+  <RM_ChemfuelTruck.components.14.label>задний бампер</RM_ChemfuelTruck.components.14.label>
+  <RM_ChemfuelTruck.components.15.label>обивка кабины</RM_ChemfuelTruck.components.15.label>
+  <RM_ChemfuelTruck.components.16.label>приборная панель</RM_ChemfuelTruck.components.16.label>
+  <RM_ChemfuelTruck.components.17.label>руль</RM_ChemfuelTruck.components.17.label>
+  <RM_ChemfuelTruck.components.18.label>генератор</RM_ChemfuelTruck.components.18.label>
+  <RM_ChemfuelTruck.components.19.label>капот</RM_ChemfuelTruck.components.19.label>
+  <RM_ChemfuelTruck.components.20.label>крыша</RM_ChemfuelTruck.components.20.label>
+  <RM_ChemfuelTruck.components.21.label>средние левые колёса</RM_ChemfuelTruck.components.21.label>
+  <RM_ChemfuelTruck.components.22.label>средние правые колёса</RM_ChemfuelTruck.components.22.label>
+  <RM_ChemfuelTruck.components.23.label>средняя левая подвеска</RM_ChemfuelTruck.components.23.label>
+  <RM_ChemfuelTruck.components.24.label>средняя правая подвеска</RM_ChemfuelTruck.components.24.label>
+  <RM_ChemfuelTruck.description>Седельный тягач для цистерны и полуприцепа-фургона. В кабине два места — для водителя и пассажира. На капот можно поставить суперчарджер. Если установить на крыше пулемёт, пассажирское место займёт стрелок.</RM_ChemfuelTruck.description>
+  <RM_ChemfuelTanker.label>цистерна Веребулл</RM_ChemfuelTanker.label>
+  <RM_ChemfuelTanker.description>Трёхосная цистерна для химтоплива и других жидкостей. Перевозит один вид жидкости за раз. Перед сменой груза полностью опустошите цистерну. Цистерну можно передать другому тягачу вместе с грузом.</RM_ChemfuelTanker.description>
+  <RM_ChemfuelTanker.components.0.label>оболочка цистерны</RM_ChemfuelTanker.components.0.label>
+  <RM_ChemfuelTanker.components.1.label>левые колёса</RM_ChemfuelTanker.components.1.label>
+  <RM_ChemfuelTanker.components.2.label>правые колёса</RM_ChemfuelTanker.components.2.label>
+  <RM_ChemfuelTanker.components.3.label>сцепной шкворень</RM_ChemfuelTanker.components.3.label>
+  <RM_WerebullSemiTrailer.label>полуприцеп-фургон Веребулл</RM_WerebullSemiTrailer.label>
+  <RM_WerebullSemiTrailer.description>Трёхосный закрытый полуприцеп для Веребулла. Отцепите фургон, чтобы установить рефрижератор. Полуприцеп можно передать другому тягачу вместе с грузом.</RM_WerebullSemiTrailer.description>
+  <RM_WerebullSemiTrailer.components.0.label>кузов фургона</RM_WerebullSemiTrailer.components.0.label>
+  <RM_WerebullSemiTrailer.components.1.label>левые колёса</RM_WerebullSemiTrailer.components.1.label>
+  <RM_WerebullSemiTrailer.components.2.label>правые колёса</RM_WerebullSemiTrailer.components.2.label>
+  <RM_WerebullSemiTrailer.components.3.label>сцепной шкворень</RM_WerebullSemiTrailer.components.3.label>
+</LanguageData>

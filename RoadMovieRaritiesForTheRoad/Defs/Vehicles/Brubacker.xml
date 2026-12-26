@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RoadMovie.BuggyTrailers.PoliceLiveryPattern>
+    <defName>RM_BrubackerPaint</defName>
+    <label>Brubacker two-color paint</label>
+    <path>Graphics/Patterns/Default/Default</path>
+    <properties><equalize>false</equalize></properties>
+    <exclusiveFor><li>RM_Brubacker</li></exclusiveFor>
+  </RoadMovie.BuggyTrailers.PoliceLiveryPattern>
+
+  <Vehicles.VehicleDef ParentName="RM_RoadCar">
+    <defName>RM_Brubacker</defName>
+    <label>Brubacker</label>
+    <description>A quick, compact minivan with a lightweight fiberglass body and a powerful engine.</description>
+    <enabled>Everyone</enabled>
+    <buildDef>RM_Brubacker_Blueprint</buildDef>
+    <statBases><MarketValue>2600</MarketValue></statBases>
+    <vehicleStats>
+      <Mass>150</Mass>
+      <MoveSpeed>13.2</MoveSpeed>
+      <AccelerationRate>0.11</AccelerationRate>
+      <CargoCapacity>360</CargoCapacity>
+      <RepairRate>0.45</RepairRate>
+    </vehicleStats>
+    <properties><diagonalRotation>true</diagonalRotation></properties>
+    <graphicData>
+      <texPath>Things/Vehicles/Brubaker/Body</texPath>
+      <graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+      <shaderType>CutoutComplexRGB</shaderType>
+      <drawSize>(3,5)</drawSize>
+      <color>(197,29,54)</color>
+      <colorTwo>(52,53,58)</colorTwo>
+      <pattern>RM_BrubackerPaint</pattern>
+    </graphicData>
+    <comps>
+      <li Class="Vehicles.CompProperties_FueledTravel">
+        <fuelType>Chemfuel</fuelType>
+        <leakDef>Filth_Fuel</leakDef>
+        <fuelConsumptionRate>22.5</fuelConsumptionRate>
+        <fuelCapacity>80</fuelCapacity>
+      </li>
+      <li Class="RoadMovie.Lighting.CompProperties_VehicleRoadLights">
+        <bodies>
+          <li>
+            <bodyPath>Things/Vehicles/Brubaker/Body</bodyPath>
+            <alternateBodyPaths><li>Things/Vehicles/Brubaker/BodyWithoutRoofPanel</li></alternateBodyPaths>
+            <optics>RM_BrubakerHeadlamps</optics>
+          </li>
+        </bodies>
+      </li>
+    </comps>
+  </Vehicles.VehicleDef>
+
+  <Vehicles.VehicleBuildDef ParentName="RM_RoadCarBuild">
+    <defName>RM_Brubacker_Blueprint</defName>
+    <researchPrerequisites>
+      <li>EnginePlus</li>
+      <li>MicroelectronicsBasics</li>
+    </researchPrerequisites>
+    <label>Brubacker</label>
+    <description>Build a Brubacker.</description>
+    <thingToSpawn>RM_Brubacker</thingToSpawn>
+    <graphicData><texPath>Things/Vehicles/Brubaker/Body</texPath></graphicData>
+  </Vehicles.VehicleBuildDef>
+</Defs>

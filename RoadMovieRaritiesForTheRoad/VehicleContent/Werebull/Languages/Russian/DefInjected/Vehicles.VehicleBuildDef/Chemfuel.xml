@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_ChemfuelTruck_Blueprint.label>Веребулл</RM_ChemfuelTruck_Blueprint.label>
+  <RM_ChemfuelTruck_Blueprint.description>Седельный тягач для полуприцепа. В кабине два места — для водителя и пассажира.</RM_ChemfuelTruck_Blueprint.description>
+  <RM_ChemfuelTanker_Blueprint.label>цистерна Веребулл</RM_ChemfuelTanker_Blueprint.label>
+  <RM_ChemfuelTanker_Blueprint.description>Трёхосная цистерна для химтоплива и других жидкостей. Перевозит один вид жидкости за раз. Перед сменой груза полностью опустошите цистерну. Цистерну можно передать другому тягачу вместе с грузом.</RM_ChemfuelTanker_Blueprint.description>
+  <RM_WerebullSemiTrailer_Blueprint.label>полуприцеп-фургон Веребулл</RM_WerebullSemiTrailer_Blueprint.label>
+  <RM_WerebullSemiTrailer_Blueprint.description>Закрытый полуприцеп вместимостью до 3 000 кг. Отдельно можно установить рефрижератор, который расходует топливо тягача.</RM_WerebullSemiTrailer_Blueprint.description>
+</LanguageData>

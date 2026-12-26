@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_PredatorPlasma.label>плазма</RM_PredatorPlasma.label>
+  <RM_PredatorPlasma.deathMessage>{0} погибает от попадания сгустка плазмы.</RM_PredatorPlasma.deathMessage>
+  <RM_PredatorPlasmaHeat.label>жар плазмы</RM_PredatorPlasmaHeat.label>
+  <RM_PredatorPlasmaHeat.deathMessage>{0} погибает от тепловой волны плазмы.</RM_PredatorPlasmaHeat.deathMessage>
+</LanguageData>

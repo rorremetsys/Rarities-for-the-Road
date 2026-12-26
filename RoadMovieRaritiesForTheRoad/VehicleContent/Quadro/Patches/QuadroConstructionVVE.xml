@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="VVE_CarSuspension"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/Vehicles.VehicleBuildDef[defName="RM_Quadro_Blueprint"]/costList</xpath>
+          <value>
+            <costList>
+              <EngineLight>1</EngineLight>
+              <ComponentWheelTire>4</ComponentWheelTire>
+              <VVE_CarFuelTank>1</VVE_CarFuelTank>
+              <VVE_CarSuspension>2</VVE_CarSuspension>
+              <Steel>80</Steel>
+              <ComponentIndustrial>4</ComponentIndustrial>
+            </costList>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

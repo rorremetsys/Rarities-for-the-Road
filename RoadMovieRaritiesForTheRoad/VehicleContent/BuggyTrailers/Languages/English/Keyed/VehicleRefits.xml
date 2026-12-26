@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_RefitStyleRequired>This body requires the {0} style.</RM_RefitStyleRequired>
+  <RM_RefitInProgress>Finish or cancel the current upgrade first.</RM_RefitInProgress>
+</LanguageData>

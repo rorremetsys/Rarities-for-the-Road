@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_ConnectTankerHose.label>подсоединять шланг цистерны</RM_ConnectTankerHose.label>
+  <RM_ConnectTankerHose.verb>подсоединить шланг цистерны</RM_ConnectTankerHose.verb>
+  <RM_ConnectTankerHose.gerund>подключение шланга цистерны</RM_ConnectTankerHose.gerund>
+  <RM_LoadMountedTanker.label>загружать полуприцеп</RM_LoadMountedTanker.label>
+  <RM_LoadMountedTanker.verb>загрузить полуприцеп</RM_LoadMountedTanker.verb>
+  <RM_LoadMountedTanker.gerund>погрузка в полуприцеп</RM_LoadMountedTanker.gerund>
+</LanguageData>

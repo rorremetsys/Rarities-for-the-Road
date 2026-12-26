@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <SoundDef>
+    <defName>RM_PerunAxeBurst</defName>
+    <context>MapOnly</context>
+    <sustain>true</sustain>
+    <priorityMode>PrioritizeNearest</priorityMode>
+    <sustainFadeoutTime>0.075</sustainFadeoutTime>
+    <maxSimultaneous>8</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains><li Class="AudioGrain_Clip"><clipPath>Weapons/Perun/AxeBurst</clipPath></li></grains>
+        <randomStartPoint>false</randomStartPoint>
+        <sustainLoop>false</sustainLoop>
+        <!-- VF ends this sound with the burst. Do not repeat the sample during a pause. -->
+        <sustainIntervalRange>86400</sustainIntervalRange>
+        <volumeRange>62~62</volumeRange>
+        <distRange>6~65</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <ThingDef ParentName="MoteBase">
+    <defName>RM_RimTankRotaryFlash</defName>
+    <thingClass>RimTankSprites.RotaryFlash</thingClass>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <graphicData>
+      <texPath>Animations/CannonPlume</texPath>
+      <graphicClass>Vehicles.Graphic_Animate</graphicClass>
+      <drawSize>(1.6,1.6)</drawSize>
+    </graphicData>
+    <mote>
+      <fadeInTime>0</fadeInTime>
+      <solidTime>999</solidTime>
+      <fadeOutTime>0</fadeOutTime>
+    </mote>
+  </ThingDef>
+
+  <ThingDef ParentName="MoteBase">
+    <defName>RM_RimTankPowderSmoke</defName>
+    <thingClass>Vehicles.MoteThrownExpand</thingClass>
+    <altitudeLayer>MoteOverheadLow</altitudeLayer>
+    <graphicData>
+      <texPath>Things/Gas/Puff</texPath>
+    </graphicData>
+    <mote>
+      <fadeInTime>0.06</fadeInTime>
+      <solidTime>0.36</solidTime>
+      <fadeOutTime>1.16</fadeOutTime>
+      <acceleration>(0,0,0.85)</acceleration>
+    </mote>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>RM_RimTankRotaryShell</defName>
+    <label>explosive autocannon shell</label>
+    <thingClass>Projectile_Explosive</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Autocannon/Short</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>TransparentPostLight</shaderType>
+      <drawSize>(1.25,2.12)</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Bomb</damageDef>
+      <damageAmountBase>27</damageAmountBase>
+      <armorPenetrationBase>0.45</armorPenetrationBase>
+      <explosionRadius>1.4</explosionRadius>
+      <speed>110</speed>
+      <stoppingPower>4</stoppingPower>
+      <screenShakeFactor>0</screenShakeFactor>
+      <arcHeightFactor>0.1</arcHeightFactor>
+      <shadowSize>0.6</shadowSize>
+    </projectile>
+  </ThingDef>
+
+  <Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
+    <defName>RM_RimTankRotary</defName>
+    <label>Perun's Axe Autocannon 30mm</label>
+    <description>Perun's Axe fits any turret. With the radar turret, the autocannon can switch to air defense mode and automatically intercept airborne targets.</description>
+    <turretType>Rotatable</turretType>
+    <restrictionType>RimTankSprites.PerunBearing</restrictionType>
+    <projectile>RM_RimTankRotaryShell</projectile>
+    <warmUpTimer>2</warmUpTimer>
+    <reloadTimer>3.5</reloadTimer>
+    <rotationSpeed>2.5</rotationSpeed>
+    <autoSnapTargeting>false</autoSnapTargeting>
+    <minRange>3.9</minRange>
+    <maxRange>59.9</maxRange>
+    <projectileOffset>2.625</projectileOffset>
+    <magazineCapacity>30</magazineCapacity>
+    <genericAmmo>true</genericAmmo>
+    <ammunition><thingDefs><li>Steel</li></thingDefs></ammunition>
+    <modExtensions>
+      <li Class="RoadMovie.Integrations.VehicleBeltFeed">
+        <gunnerRole>gunner</gunnerRole>
+      </li>
+      <li Class="RimTankSprites.RotaryBurstAudio">
+        <sound>RM_PerunAxeBurst</sound>
+      </li>
+    </modExtensions>
+    <fireModes>
+      <li>
+        <label>burst</label>
+        <texPath>UI/Gizmos/FireRate_Burst</texPath>
+        <accuracyTouch>0.45</accuracyTouch>
+        <accuracyShort>0.60</accuracyShort>
+        <accuracyMedium>0.78</accuracyMedium>
+        <accuracyLong>0.90</accuracyLong>
+        <shotsPerBurst>18</shotsPerBurst>
+        <!-- The VF queue fires on the next tick after this counter reaches zero. -->
+        <ticksBetweenShots>1</ticksBetweenShots>
+        <ticksBetweenBursts>192</ticksBetweenBursts>
+      </li>
+    </fireModes>
+    <graphicData>
+      <texPath>Things/Vehicles/FieldEquipment/RimTank/Turrets/Rotary</texPath>
+      <graphicClass>Vehicles.Graphic_Turret</graphicClass>
+      <shaderType>CutoutComplexPattern</shaderType>
+      <drawSize>(5.5,5.5)</drawSize>
+      <color>(255,255,255)</color>
+    </graphicData>
+    <!-- Spin frames share a fixed pivot. Neither the mount nor the body recoils. -->
+    <motes>
+      <li>
+        <moteDef>RM_RimTankRotaryFlash</moteDef>
+        <animationType>Reset</animationType>
+        <cycles>1</cycles>
+        <offset>(0,0,0.74)</offset>
+      </li>
+      <!-- A lingering wisp and two expanding, counter-rotating clouds.
+           MoteThrownExpand applies growth per game tick. -->
+      <li>
+        <moteDef>RM_RimTankPowderSmoke</moteDef>
+        <animationType>Reset</animationType>
+        <offset>(0,0,-0.055)</offset>
+        <color>(0.9,0.92,0.96,0.62)</color>
+        <scale>0.8</scale>
+        <growthRate>0.016~0.024</growthRate>
+        <exactRotation>0~360</exactRotation>
+        <rotationRate>48</rotationRate>
+        <angleThrown>-50~40</angleThrown>
+        <speedThrown>0.45~0.9</speedThrown>
+      </li>
+      <li>
+        <moteDef>RM_RimTankPowderSmoke</moteDef>
+        <animationType>Reset</animationType>
+        <offset>(-0.1,0,0.12)</offset>
+        <color>(0.92,0.93,0.95,0.66)</color>
+        <scale>1.15</scale>
+        <growthRate>0.031~0.051</growthRate>
+        <exactRotation>0~360</exactRotation>
+        <rotationRate>-39</rotationRate>
+        <angleThrown>-62~-8</angleThrown>
+        <speedThrown>1.25~2.35</speedThrown>
+      </li>
+      <li>
+        <moteDef>RM_RimTankPowderSmoke</moteDef>
+        <animationType>Reset</animationType>
+        <offset>(0.1,0,0.19)</offset>
+        <color>(0.79,0.8,0.83,0.68)</color>
+        <scale>1.04</scale>
+        <growthRate>0.029~0.047</growthRate>
+        <exactRotation>0~360</exactRotation>
+        <rotationRate>32</rotationRate>
+        <angleThrown>5~58</angleThrown>
+        <speedThrown>1.4~2.65</speedThrown>
+      </li>
+    </motes>
+  </Vehicles.VehicleTurretDef>
+</Defs>

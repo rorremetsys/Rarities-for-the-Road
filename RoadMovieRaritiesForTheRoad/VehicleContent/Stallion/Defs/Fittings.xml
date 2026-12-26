@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <Vehicles.UpgradeTreeDef>
+    <defName>RM_Stallion_Fittings</defName>
+    <nodes>
+      <li Class="RoadMovie.VehicleRefits.StyledUpgradeNode">
+        <key>RM_StallionBigFootChassis</key>
+        <researchPrerequisites><li>EngineAdvanced</li></researchPrerequisites>
+        <label>Big Foot chassis</label>
+        <description>Fit larger rear wheels and six sweeping side exhausts. Increase base top speed, acceleration and the world speed multiplier by 24% each. Installed equipment and paint stay with the car.</description>
+        <icon>Things/Vehicles/Stallion/BigFoot/Body_east</icon>
+        <gridCoordinate>(6,6)</gridCoordinate>
+        <work>600</work>
+        <ingredients><Steel>60</Steel><ComponentIndustrial>3</ComponentIndustrial><ComponentWheelTire>2</ComponentWheelTire></ingredients>
+        <upgrades>
+          <li Class="Vehicles.StatUpgrade">
+            <vehicleStats>
+              <li><def>MoveSpeed</def><type>Add</type><value>3.648</value></li>
+              <li><def>AccelerationRate</def><type>Add</type><value>0.0336</value></li>
+            </vehicleStats>
+            <statCategories>
+              <li><def>WorldSpeedMultiplier</def><type>Add</type><value>0.24</value></li>
+            </statCategories>
+          </li>
+          <li Class="Vehicles.VehicleUpgrade"><retextureDef>RM_StallionBigFootBody</retextureDef></li>
+        </upgrades>
+      </li>
+      <li>
+        <key>RM_StallionMachineGuns</key>
+        <researchPrerequisites><li>GasOperation</li></researchPrerequisites>
+        <label>Fixed machine guns</label>
+        <description>Fit a twin-barrel machine gun at each front fender. The driver fires within 30 degrees to either side of the car's heading.</description>
+        <icon>UI/Stallion/MachineGuns</icon>
+        <gridCoordinate>(3,3)</gridCoordinate>
+        <work>1600</work>
+        <ingredients><Steel>80</Steel><ComponentIndustrial>4</ComponentIndustrial></ingredients>
+        <graphicOverlays>
+          <li>
+            <identifier>RM_StallionMachineGuns</identifier>
+            <graphicData>
+              <texPath>Things/Vehicles/Stallion/Standard/MachineGuns</texPath>
+              <graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+              <shaderType>CutoutComplexPattern</shaderType>
+              <drawSize>(3,5)</drawSize>
+              <color>(255,255,255)</color>
+              <layer>10</layer>
+            </graphicData>
+          </li>
+        </graphicOverlays>
+      </li>
+      <li>
+        <key>RM_StallionSupercharger</key>
+        <researchPrerequisites><li>EngineAdvanced</li></researchPrerequisites>
+        <label>Supercharger</label>
+        <description>Fit a hood-mounted blower. The engine boosts top speed by 20% and acceleration by 60%. An extra 20% world speed bonus brings the total caravan speed increase to 44%. Fuel consumption rises by 40%.</description>
+        <icon>UI/Commands/RM_Supercharger</icon>
+        <gridCoordinate>(6,3)</gridCoordinate>
+        <work>180</work>
+        <ingredients><Steel>30</Steel><ComponentIndustrial>2</ComponentIndustrial></ingredients>
+        <upgrades><li Class="RoadMovie.VehicleRefits.SuperchargerUpgrade" /></upgrades>
+        <graphicOverlays>
+          <li>
+            <identifier>RM_StallionSupercharger</identifier>
+            <graphicData>
+              <texPath>Things/Vehicles/Stallion/Standard/Supercharger</texPath>
+              <graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+              <shaderType>CutoutComplexPattern</shaderType>
+              <drawSize>(3,5)</drawSize>
+              <color>(255,255,255)</color>
+              <layer>20</layer>
+            </graphicData>
+          </li>
+        </graphicOverlays>
+      </li>
+    </nodes>
+  </Vehicles.UpgradeTreeDef>
+  <Vehicles.UpgradeTreeDef>
+    <defName>RM_StallionPolice_Fittings</defName>
+    <nodes>
+      <li Class="RoadMovie.VehicleRefits.StyledUpgradeNode">
+        <key>RM_StallionBigFootChassis</key>
+        <researchPrerequisites><li>EngineAdvanced</li></researchPrerequisites>
+        <label>Big Foot chassis</label>
+        <description>Fit larger rear wheels and six sweeping side exhausts. Increase base top speed, acceleration and the world speed multiplier by 24% each. Installed equipment and paint stay with the car.</description>
+        <icon>Things/Vehicles/Stallion/BigFootPolice/Body_east</icon>
+        <gridCoordinate>(6,6)</gridCoordinate>
+        <work>600</work>
+        <ingredients><Steel>60</Steel><ComponentIndustrial>3</ComponentIndustrial><ComponentWheelTire>2</ComponentWheelTire></ingredients>
+        <upgrades>
+          <li Class="Vehicles.StatUpgrade">
+            <vehicleStats>
+              <li><def>MoveSpeed</def><type>Add</type><value>3.648</value></li>
+              <li><def>AccelerationRate</def><type>Add</type><value>0.0336</value></li>
+            </vehicleStats>
+            <statCategories>
+              <li><def>WorldSpeedMultiplier</def><type>Add</type><value>0.24</value></li>
+            </statCategories>
+          </li>
+          <li Class="Vehicles.VehicleUpgrade"><retextureDef>RM_StallionBigFootPoliceBody</retextureDef></li>
+        </upgrades>
+      </li>
+      <li>
+        <key>RM_StallionMachineGuns</key>
+        <researchPrerequisites><li>GasOperation</li></researchPrerequisites>
+        <label>Fixed machine guns</label>
+        <description>Fit a twin-barrel machine gun at each front fender. The driver fires within 30 degrees to either side of the car's heading.</description>
+        <icon>UI/Stallion/MachineGuns</icon>
+        <gridCoordinate>(3,3)</gridCoordinate>
+        <work>1600</work>
+        <ingredients><Steel>80</Steel><ComponentIndustrial>4</ComponentIndustrial></ingredients>
+        <graphicOverlays>
+          <li>
+            <identifier>RM_StallionMachineGuns</identifier>
+            <graphicData>
+              <texPath>Things/Vehicles/Stallion/StandardPolice/MachineGuns</texPath>
+              <graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+              <shaderType>CutoutComplexRGB</shaderType>
+              <drawSize>(3,5)</drawSize>
+              <color>(255,255,255)</color>
+              <colorTwo>(245,122,30)</colorTwo>
+              <pattern>RM_StallionStripes</pattern>
+              <layer>10</layer>
+            </graphicData>
+          </li>
+        </graphicOverlays>
+      </li>
+      <li>
+        <key>RM_StallionSupercharger</key>
+        <researchPrerequisites><li>EngineAdvanced</li></researchPrerequisites>
+        <label>Supercharger</label>
+        <description>Fit a hood-mounted blower. The engine boosts top speed by 20% and acceleration by 60%. An extra 20% world speed bonus brings the total caravan speed increase to 44%. Fuel consumption rises by 40%.</description>
+        <icon>UI/Commands/RM_Supercharger</icon>
+        <gridCoordinate>(6,3)</gridCoordinate>
+        <work>180</work>
+        <ingredients><Steel>30</Steel><ComponentIndustrial>2</ComponentIndustrial></ingredients>
+        <upgrades><li Class="RoadMovie.VehicleRefits.SuperchargerUpgrade" /></upgrades>
+        <graphicOverlays>
+          <li>
+            <identifier>RM_StallionSupercharger</identifier>
+            <graphicData>
+              <texPath>Things/Vehicles/Stallion/StandardPolice/Supercharger</texPath>
+              <graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+              <shaderType>CutoutComplexRGB</shaderType>
+              <drawSize>(3,5)</drawSize>
+              <color>(255,255,255)</color>
+              <colorTwo>(245,122,30)</colorTwo>
+              <pattern>RM_StallionStripes</pattern>
+              <layer>20</layer>
+            </graphicData>
+          </li>
+        </graphicOverlays>
+      </li>
+      <li>
+        <key>RM_StallionLightbar</key>
+        <researchPrerequisites><li>ColoredLights</li></researchPrerequisites>
+        <label>Emergency lightbar</label>
+        <description>Fit a switchable red and blue lightbar on the roof. People probably still won’t give way, but they might learn to respect and fear you.</description>
+        <icon>UI/Stallion/Lightbar</icon>
+        <gridCoordinate>(9,3)</gridCoordinate>
+        <work>180</work>
+        <ingredients><Steel>15</Steel><ComponentIndustrial>2</ComponentIndustrial></ingredients>
+        <graphicOverlays>
+          <li>
+            <identifier>RM_StallionLightbar</identifier>
+            <graphicData>
+              <texPath>Things/Vehicles/Stallion/StandardPolice/Lightbar</texPath>
+              <graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+              <shaderType>CutoutComplexRGB</shaderType>
+              <drawSize>(3,5)</drawSize>
+              <color>(255,255,255)</color>
+              <colorTwo>(245,122,30)</colorTwo>
+              <pattern>RM_StallionStripes</pattern>
+              <layer>30</layer>
+            </graphicData>
+          </li>
+        </graphicOverlays>
+      </li>
+    </nodes>
+  </Vehicles.UpgradeTreeDef>
+</Defs>

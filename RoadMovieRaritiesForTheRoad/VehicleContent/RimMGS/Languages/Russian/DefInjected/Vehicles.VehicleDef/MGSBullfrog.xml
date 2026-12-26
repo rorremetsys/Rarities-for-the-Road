@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_RimMGS.description>Электрическая машина огневой поддержки на парящем шасси. Стрелок управляет 90-мм пушкой с автоматом заряжания и крупнокалиберным пулемётом в отдельной турели на крыше башни. В машине два места — для водителя и стрелка.</RM_RimMGS.description>
+  <RM_RimMGS.properties.roles.0.label>водитель</RM_RimMGS.properties.roles.0.label>
+  <RM_RimMGS.properties.roles.1.label>стрелок</RM_RimMGS.properties.roles.1.label>
+  <RM_RimMGS.components.4.label>тяговая батарея</RM_RimMGS.components.4.label>
+  <RM_RimMGS.components.5.label>инвертор</RM_RimMGS.components.5.label>
+  <RM_RimMGS.components.6.label>броня левого борта</RM_RimMGS.components.6.label>
+  <RM_RimMGS.components.7.label>броня правого борта</RM_RimMGS.components.7.label>
+  <RM_RimMGS.components.8.label>лобовая броня</RM_RimMGS.components.8.label>
+  <RM_RimMGS.components.9.label>кормовая броня</RM_RimMGS.components.9.label>
+  <RM_RimMGS.components.10.label>броня крыши</RM_RimMGS.components.10.label>
+  <RM_RimMGS.label>САУ Жабык</RM_RimMGS.label>
+</LanguageData>

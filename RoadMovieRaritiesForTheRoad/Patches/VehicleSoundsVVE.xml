@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SoundDef[defName="VVE_VehicleEngineMuscleCar"]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/Vehicles.VehicleDef[@Name="RM_RoadCar" or defName="RM_Akira" or defName="RMBT_Angel"]</xpath>
+      <value>
+        <soundSustainersOnEvent>
+          <li>
+            <start>IgnitionOn</start><stop>IgnitionOff</stop><value>VVE_VehicleEngineMuscleCar</value>
+            <removalKey>DefaultEngine</removalKey>
+          </li>
+        </soundSustainersOnEvent>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/SoundDef[defName="VVE_VehicleStart"]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/Vehicles.VehicleDef[defName="RM_Akira" or defName="RMBT_Angel"]</xpath>
+      <value>
+        <soundOneShotsOnEvent Inherit="False">
+          <li><key>IgnitionOn</key><value>VVE_VehicleStart</value></li>
+          <li><key>IgnitionOff</key><value>VVE_VehicleStart</value></li>
+        </soundOneShotsOnEvent>
+      </value>
+    </match>
+  </Operation>
+</Patch>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_PredatorChooseRound>Выбрать боеприпас для пусковой установки M577. Рядом с типом указано количество ракет в грузе.</RM_PredatorChooseRound>
+  <RM_PredatorNeedRound>Погрузите выбранный боеприпас в машину ({0}).</RM_PredatorNeedRound>
+  <RM_PredatorCancelExit>Отменить высадку</RM_PredatorCancelExit>
+  <RM_PredatorCancelExitDesc>Оставить пассажиров в машине и закрыть десантную дверь.</RM_PredatorCancelExitDesc>
+  <RM_PredatorLaunch>Одиночный пуск</RM_PredatorLaunch>
+  <RM_PredatorLaunchDesc>Выберите цель не ближе 60 клеток от центра машины. Кормовой стрелок поднимет установку до 40° и выпустит заряженную ракету. Через секунду установка начнёт опускаться. Через 24 секунды автомат зарядит одну ракету выбранного типа из груза.</RM_PredatorLaunchDesc>
+  <RM_PredatorCancelLaunch>Отменить пуск</RM_PredatorCancelLaunch>
+  <RM_PredatorCancelLaunchDesc>Убрать пусковую установку и сохранить ракету в грузе.</RM_PredatorCancelLaunchDesc>
+  <RM_PredatorNeedGunner>Требуется кормовой стрелок.</RM_PredatorNeedGunner>
+  <RM_PredatorNeedRocket>Погрузите в машину ракету M577.</RM_PredatorNeedRocket>
+  <RM_PredatorClearing>Ракета выходит из ствола.</RM_PredatorClearing>
+  <RM_PredatorAfterLaunch>Установка выдерживает паузу после пуска.</RM_PredatorAfterLaunch>
+  <RM_PredatorTooClose>Цель оказалась ближе 60 клеток. Пуск отменён, ракета осталась в грузе.</RM_PredatorTooClose>
+  <RM_PredatorPlasmaNeedsCharge>Для выстрела из Плазменного Копья зарядите батарею Хищника выше резерва на движение.</RM_PredatorPlasmaNeedsCharge>
+  <RM_PredatorPlasmaBattery>Заряд батареи Хищника. Выстрел из Плазменного Копья расходует 1 единицу. Последние 20% остаются на движение.</RM_PredatorPlasmaBattery>
+  <RM_PredatorStow>Убрать кормовую башню</RM_PredatorStow>
+  <RM_PredatorStowTip>Повернуть орудие поперёк корпуса и опустить его по кормовым направляющим. Нажмите ещё раз, чтобы вернуться к стрельбе по наземным целям.</RM_PredatorStowTip>
+  <RM_PredatorAA>Режим ПВО</RM_PredatorAA>
+  <RM_PredatorAATip>Перевести башню в режим ПВО.\n\nБоезапас {0}/{1}\nДальность {2} клеток\nШанс попадания {3}%</RM_PredatorAATip>
+</LanguageData>

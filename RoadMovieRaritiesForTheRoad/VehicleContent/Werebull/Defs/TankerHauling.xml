@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <JobDef>
+    <defName>RM_ConnectTankerHose</defName>
+    <driverClass>RoadMovie.JobDriver_ConnectTankerHose</driverClass>
+    <reportString>connecting the tanker hose.</reportString>
+  </JobDef>
+  <WorkGiverDef>
+    <defName>RM_ConnectTankerHose</defName>
+    <label>connect tanker hose</label>
+    <giverClass>RoadMovie.WorkGiver_ConnectTankerHose</giverClass>
+    <workType>Hauling</workType>
+    <verb>connect tanker hose</verb>
+    <gerund>connecting tanker hose</gerund>
+    <priorityInType>83</priorityInType>
+    <requiredCapacities><li>Manipulation</li></requiredCapacities>
+  </WorkGiverDef>
+  <JobDef>
+    <defName>RM_FillTankerCan</defName>
+    <driverClass>RoadMovie.JobDriver_FillTankerCan</driverClass>
+    <reportString>filling a can from the tanker.</reportString>
+  </JobDef>
+  <JobDef>
+    <defName>RM_LoadMountedTanker</defName>
+    <driverClass>RoadMovie.JobDriver_LoadMountedTanker</driverClass>
+    <reportString>loading TargetA into the trailer hitched to TargetB.</reportString>
+  </JobDef>
+  <WorkGiverDef>
+    <defName>RM_LoadMountedTanker</defName>
+    <label>load hitched trailer</label>
+    <giverClass>RoadMovie.WorkGiver_LoadMountedTanker</giverClass>
+    <workType>Hauling</workType>
+    <verb>load trailer</verb>
+    <gerund>loading trailer</gerund>
+    <priorityInType>82</priorityInType>
+    <requiredCapacities><li>Manipulation</li></requiredCapacities>
+  </WorkGiverDef>
+</Defs>

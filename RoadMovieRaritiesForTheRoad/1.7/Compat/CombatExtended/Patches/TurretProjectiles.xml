@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- The default projectile is also used with CE ammunition disabled.
+       With ammunition enabled CE builds the VF filter and item cost from the set. -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_PredatorBowTurret"]/projectile</xpath>
+    <value><projectile>Bullet_Flamethrower_Napalm</projectile></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_BuggyTrailerArmored_Cupola" or defName="RM_BuggyTrailerRaiderArmored_Cupola"]</xpath>
+    <value><projectile>Bullet_762x51mmNATO_FMJ</projectile></value>
+  </Operation>
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_PredatorBowTurret"]</xpath>
+    <value>
+      <li Class="Vehicles.CETurretDataDefModExtension">
+        <ammoSet>AmmoSet_Flamethrower</ammoSet>
+        <recoil>0</recoil>
+      </li>
+    </value>
+  </Operation>
+  <!-- Twin CE Armory M2HB profile. CE core supplies the ammunition and sound.
+       VF counts down to zero and fires on the following tick (3 + 1). -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_PredatorBowMachineGunTurret"]/magazineCapacity</xpath>
+    <value><magazineCapacity>400</magazineCapacity></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_PredatorBowMachineGunTurret"]/warmUpTimer</xpath>
+    <value><warmUpTimer>1.3</warmUpTimer></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_PredatorBowMachineGunTurret"]/reloadTimer</xpath>
+    <value><reloadTimer>7.8</reloadTimer></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_PredatorBowMachineGunTurret"]/maxRange</xpath>
+    <value><maxRange>74.9</maxRange></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_PredatorBowMachineGunTurret"]/shotSound</xpath>
+    <value><shotSound>50Cal_Browning</shotSound></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_PredatorBowMachineGunTurret"]/fireModes/li/shotsPerBurst</xpath>
+    <value><shotsPerBurst>20</shotsPerBurst></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_PredatorBowMachineGunTurret"]/fireModes/li/ticksBetweenShots</xpath>
+    <value><ticksBetweenShots>3</ticksBetweenShots></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_PredatorBowMachineGunTurret"]/fireModes/li/ticksBetweenBursts</xpath>
+    <value><ticksBetweenBursts>22</ticksBetweenBursts></value>
+  </Operation>
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_PredatorBowMachineGunTurret"]</xpath>
+    <value>
+      <li Class="Vehicles.CETurretDataDefModExtension">
+        <ammoSet>AmmoSet_50BMG</ammoSet>
+        <sway>1.6</sway>
+        <spread>0.05</spread>
+        <!-- VF expects radians for CE's 1.59 degree recoil. -->
+        <recoil>0.0277515</recoil>
+      </li>
+    </value>
+  </Operation>
+  <!-- The expanded magazine inherits the same tracer links from the standard turret. -->
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_PredatorDorsalTurret"]</xpath>
+    <value>
+      <li Class="Vehicles.CETurretDataDefModExtension">
+        <ammoSet>RM_AxeCEAmmoSet</ammoSet>
+        <recoil>0</recoil>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_BuggyTrailerArmored_Cupola" or defName="RM_BuggyTrailerRaiderArmored_Cupola"]</xpath>
+    <value>
+      <li Class="Vehicles.CETurretDataDefModExtension">
+        <ammoSet>AmmoSet_762x51mmNATO</ammoSet>
+        <recoil>0.15</recoil>
+      </li>
+    </value>
+  </Operation>
+</Patch>

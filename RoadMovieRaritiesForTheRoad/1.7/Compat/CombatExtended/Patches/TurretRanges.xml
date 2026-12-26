@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Both trailer cupolas and the Werebull and Perun roof guns share this base. -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleTurretDef[@Name="RM_RoadMountBase"]/maxRange</xpath>
+    <value><maxRange>61.9</maxRange></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_StallionMachineGunTurret"]/maxRange</xpath>
+    <value><maxRange>54.9</maxRange></value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_APCMain"]/maxRange</xpath>
+    <value><maxRange>77.9</maxRange></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleTurretDef[@Name="RM_PredatorDorsalTurretBase"]/maxRange</xpath>
+    <value><maxRange>85.9</maxRange></value>
+  </Operation>
+  <!-- Perun inherits the MGS gun and overrides its range. -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_MGSCannon"]/maxRange</xpath>
+    <value><maxRange>79.9</maxRange></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_PerunCannon90"]</xpath>
+    <value><maxRange>85.9</maxRange></value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_PredatorPlasmaLanceTurret"]/maxRange</xpath>
+    <value><maxRange>74.9</maxRange></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_RimTankTeslaCannon"]/maxRange</xpath>
+    <value><maxRange>61.9</maxRange></value>
+  </Operation>
+
+  <!-- Automatic interception uses the weapon's maximum range. -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_PerunQuad"]/maxRange</xpath>
+    <value><maxRange>54.9</maxRange></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/Vehicles.VehicleTurretDef[defName="RM_RimTankRocketPods"]/maxRange</xpath>
+    <value><maxRange>61.9</maxRange></value>
+  </Operation>
+</Patch>

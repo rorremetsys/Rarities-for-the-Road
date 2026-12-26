@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_TeslaBurn.label>электрический ожог</RM_TeslaBurn.label>
+  <RM_TeslaBurn.deathMessage>{0} погибает от электрических ожогов.</RM_TeslaBurn.deathMessage>
+</LanguageData>

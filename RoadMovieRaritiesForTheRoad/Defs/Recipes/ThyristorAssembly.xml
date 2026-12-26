@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RecipeDef>
+    <defName>Make_RM_ThyristorAssembly</defName>
+    <label>make thyristor assembly</label>
+    <description>Make one thyristor assembly.</description>
+    <jobString>Making a thyristor assembly.</jobString>
+    <workAmount>3000</workAmount>
+    <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+    <workSkill>Crafting</workSkill>
+    <skillRequirements><Crafting>8</Crafting></skillRequirements>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_Machining</soundWorking>
+    <unfinishedThingDef>UnfinishedComponent</unfinishedThingDef>
+    <ingredients>
+      <li>
+        <filter><thingDefs><li>Plasteel</li></thingDefs></filter>
+        <count>6</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>Silver</li></thingDefs></filter>
+        <!-- RecipeDef uses volume. Each silver unit occupies 0.1, so 6 volume consumes 60 silver. -->
+        <count>6</count>
+      </li>
+      <li>
+        <filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter>
+        <count>6</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Plasteel</li>
+        <li>Silver</li>
+        <li>ComponentIndustrial</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products><RM_ThyristorAssembly>1</RM_ThyristorAssembly></products>
+    <recipeUsers><li>FabricationBench</li></recipeUsers>
+    <researchPrerequisite>Fabrication</researchPrerequisite>
+  </RecipeDef>
+</Defs>

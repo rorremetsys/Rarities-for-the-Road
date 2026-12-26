@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RoadMovie.Lighting.VehicleContactShadowDef>
+    <defName>RM_APCContactShadow</defName>
+    <bodyPaths><li>Things/Vehicles/RimAPC/Body</li></bodyPaths>
+    <texPath>Things/Vehicles/RimAPC/Shadows/Body</texPath>
+  </RoadMovie.Lighting.VehicleContactShadowDef>
+  <Vehicles.VehicleDef Name="RM_BullfrogChassis" ParentName="RM_RoadCar" Abstract="True">
+    <enabled>Everyone</enabled>
+    <techLevel>Spacer</techLevel>
+    <size>(4,7)</size>
+    <statBases><ArmorRating_Sharp>0.62</ArmorRating_Sharp><ArmorRating_Blunt>0.34</ArmorRating_Blunt></statBases>
+    <properties>
+      <diagonalRotation>true</diagonalRotation>
+      <worldSpeedMultiplier>1.10</worldSpeedMultiplier>
+      <offRoadMultiplier>1</offRoadMultiplier><winterCost>1</winterCost>
+      <customWeatherCosts AssignDefaults="0" />
+    </properties>
+    <components Inherit="False">
+      <li>
+        <key>FrontLeftLift</key><label>front left nozzle motor wheel</label>
+        <tags><li>RM_MotorWheel</li></tags>
+        <health>65</health><depth>External</depth><categories><li>MoveSpeed</li></categories>
+        <hitbox><cells><li>(-1,2)</li></cells></hitbox>
+      </li>
+      <li>
+        <key>FrontRightLift</key><label>front right nozzle motor wheel</label>
+        <tags><li>RM_MotorWheel</li></tags>
+        <health>65</health><depth>External</depth><categories><li>MoveSpeed</li></categories>
+        <hitbox><cells><li>(2,2)</li></cells></hitbox>
+      </li>
+      <li>
+        <key>BackLeftLift</key><label>rear left nozzle motor wheel</label>
+        <tags><li>RM_MotorWheel</li></tags>
+        <health>65</health><depth>External</depth><categories><li>MoveSpeed</li></categories>
+        <hitbox><cells><li>(-1,-2)</li></cells></hitbox>
+      </li>
+      <li>
+        <key>BackRightLift</key><label>rear right nozzle motor wheel</label>
+        <tags><li>RM_MotorWheel</li></tags>
+        <health>65</health><depth>External</depth><categories><li>MoveSpeed</li></categories>
+        <hitbox><cells><li>(2,-2)</li></cells></hitbox>
+      </li>
+      <li><key>TractionBattery</key><label>traction battery</label><health>80</health><depth>Internal</depth>
+        <hitbox><cells><li>(0,-1)</li><li>(0,0)</li></cells></hitbox>
+      </li>
+      <li><key>Inverter</key><tags><li>RM_Inverter</li></tags><label>inverter</label><health>65</health><depth>Internal</depth>
+        <categories><li>MoveSpeed</li></categories><hitbox><cells><li>(0,1)</li></cells></hitbox>
+      </li>
+      <li><key>LeftPanel</key><tags><li>RM_CompositeArmorPlate</li></tags><label>left armor</label><health>100</health><depth>External</depth><hitbox><side>Left</side></hitbox></li>
+      <li><key>RightPanel</key><tags><li>RM_CompositeArmorPlate</li></tags><label>right armor</label><health>100</health><depth>External</depth><hitbox><side>Right</side></hitbox></li>
+      <li><key>FrontPanel</key><tags><li>RM_CompositeArmorPlate</li></tags><label>front armor</label><health>100</health><depth>External</depth><hitbox><side>Front</side></hitbox></li>
+      <li><key>BackPanel</key><tags><li>RM_CompositeArmorPlate</li></tags><label>back armor</label><health>100</health><depth>External</depth><hitbox><side>Back</side></hitbox></li>
+      <li><key>Roof</key><tags><li>RM_CompositeArmorPlate</li></tags><label>roof armor</label><health>75</health><depth>External</depth></li>
+      <li>
+        <key>FrontLiftMotor</key><label>front electric lift motor</label>
+        <health>80</health><depth>Internal</depth>
+        <tags><li>RM_ElectricMotor</li></tags>
+        <categories><li>MoveSpeed</li></categories>
+        <priorityStatEfficiency>true</priorityStatEfficiency>
+        <hitbox><cells><li>(0,2)</li><li>(1,2)</li></cells></hitbox>
+      </li>
+      <li>
+        <key>RearLiftMotor</key><label>rear electric lift motor</label>
+        <health>80</health><depth>Internal</depth>
+        <tags><li>RM_ElectricMotor</li></tags>
+        <categories><li>MoveSpeed</li></categories>
+        <priorityStatEfficiency>true</priorityStatEfficiency>
+        <hitbox><cells><li>(0,-2)</li><li>(1,-2)</li></cells></hitbox>
+      </li>
+      <li>
+        <key>PLCServoDrive</key><label>PLC servo drive</label>
+        <health>100</health><depth>Internal</depth><hitWeight>0.1</hitWeight>
+        <tags><li>RM_PLCServoDrive</li></tags>
+        <hitbox><cells><li>(0,0)</li></cells></hitbox>
+      </li>
+    </components>
+    <comps>
+      <li Class="RoadMovie.Integrations.CompProperties_PlcControl" />
+      <li Class="Vehicles.CompProperties_FueledTravel">
+        <compClass>RimTankSprites.TeslaBattery</compClass><electricPowered>true</electricPowered>
+        <fuelConsumptionCondition>Moving</fuelConsumptionCondition><dischargeRate>0</dischargeRate>
+        <fuelIconPath>UI/Commands/DesirePower</fuelIconPath>
+        <fuelConsumptionRate>28</fuelConsumptionRate><fuelCapacity>80</fuelCapacity>
+      </li>
+    </comps>
+  </Vehicles.VehicleDef>
+  <Vehicles.VehicleDef ParentName="RM_BullfrogChassis">
+    <defName>RM_RimAPC</defName>
+    <label>APC Bullfrog</label>
+    <description>An electric hover APC. A common sight in police service on glitterworlds, but a rare visitor to a colony left to fend for itself like this one. It carries a driver, a gunner and up to eight passengers.</description>
+    <buildDef>RM_RimAPC_Blueprint</buildDef>
+    <statBases><MarketValue>6200</MarketValue><PackRadius>6.9</PackRadius></statBases>
+    <vehicleStats>
+      <Mass>380</Mass>
+      <CargoCapacity>550</CargoCapacity>
+      <MoveSpeed>10</MoveSpeed>
+      <AccelerationRate>0.12</AccelerationRate>
+    </vehicleStats>
+    <graphicData>
+      <texPath>Things/Vehicles/RimAPC/Body</texPath>
+      <drawSize>(5.75,9)</drawSize><color>(143,153,124)</color>
+    </graphicData>
+    <properties>
+      <roles Inherit="False">
+        <li>
+          <key>driver</key><label>driver</label><slots>1</slots><slotsToOperate>1</slotsToOperate>
+          <handlingTypes>Movement</handlingTypes><hitbox><cells><li>(0,1)</li></cells></hitbox>
+        </li>
+        <li>
+          <key>gunner</key><label>gunner</label><slots>1</slots><slotsToOperate>1</slotsToOperate>
+          <handlingTypes>Turret</handlingTypes><turretIds><li>Smoke</li><li>Main</li><li>Missiles</li></turretIds>
+          <hitbox><cells><li>(0,0)</li></cells></hitbox>
+        </li>
+        <li>
+          <key>passenger</key><label>passenger</label><slots>8</slots>
+          <hitbox><cells><li>(0,-1)</li><li>(0,-2)</li><li>(1,-2)</li><li>(1,-1)</li></cells></hitbox>
+        </li>
+      </roles>
+    </properties>
+    <comps>
+      <li Class="RoadMovie.Integrations.CompProperties_HoverDrive" />
+      <li Class="RoadMovie.Lighting.CompProperties_VehicleRoadLights">
+        <bodies><li>
+          <bodyPath>Things/Vehicles/RimAPC/Body</bodyPath><optics>RM_APCLights</optics>
+          <lightFolder>Things/Vehicles/RimAPC/Lights</lightFolder><lensLayer>23</lensLayer>
+        </li></bodies>
+      </li>
+      <li Class="Vehicles.CompProperties_VehicleTurrets">
+        <compClass>RimTankSprites.CarrierMounts</compClass>
+        <turrets>
+          <li Class="RimTankSprites.CarrierTurret">
+            <key>Smoke</key><def>RM_APCSmoke</def><drawLayer>4</drawLayer>
+            <manualTargeting>false</manualTargeting><autoTargeting>false</autoTargeting>
+            <targeting>None</targeting>
+            <renderProperties Class="RoadMovie.Integrations.RoadMovieTurretMount">
+              <east>(0.436667,0.596047)</east>
+              <west>(-0.436667,0.596047)</west>
+              <north>(0.000000,1.028382)</north>
+              <south>(0.000000,0.321201)</south>
+              <northEast>(0.308770,0.891207)</northEast>
+              <southEast>(0.308770,0.375818)</southEast>
+              <southWest>(-0.308770,0.375818)</southWest>
+              <northWest>(-0.308770,0.891207)</northWest>
+            </renderProperties>
+          </li>
+        </turrets>
+      </li>
+      <li Class="Vehicles.CompProperties_UpgradeTree"><def>RM_APCUpgrades</def></li>
+    </comps>
+  </Vehicles.VehicleDef>
+  <Vehicles.VehicleBuildDef ParentName="RM_RoadCarBuild">
+    <defName>RM_RimAPC_Blueprint</defName>
+    <researchPrerequisites><li>RM_HoverChassis</li></researchPrerequisites><label>APC Bullfrog</label>
+    <techLevel>Spacer</techLevel>
+    <description>Build an electric Bullfrog APC for two crew and eight passengers. Smoke launchers come as standard. Extra armor, a 30 mm autocannon and a Fagot ATGM launcher can be fitted separately.</description>
+    <thingToSpawn>RM_RimAPC</thingToSpawn><size>(4,7)</size>
+    <graphicData><texPath>Things/Vehicles/RimAPC/Body</texPath><drawSize>(5.75,9)</drawSize></graphicData>
+    <costList Inherit="False">
+      <RM_CompositeArmorPlate>5</RM_CompositeArmorPlate>
+      <Steel>480</Steel><Plasteel>90</Plasteel>
+      <ComponentIndustrial>18</ComponentIndustrial><ComponentSpacer>4</ComponentSpacer>
+      <VVE_CarBattery MayRequire="oskarpotocki.vanillavehiclesexpanded">1</VVE_CarBattery>
+      <VVE_CarWiring MayRequire="oskarpotocki.vanillavehiclesexpanded">1</VVE_CarWiring>
+      <RM_ElectricMotor>2</RM_ElectricMotor>
+      <RM_MotorWheel>4</RM_MotorWheel>
+      <RM_PLCServoDrive>1</RM_PLCServoDrive>
+    </costList>
+  </Vehicles.VehicleBuildDef>
+  <Vehicles.UpgradeTreeDef>
+    <defName>RM_APCUpgrades</defName><label>APC Bullfrog</label>
+    <nodes>
+      <li>
+        <key>RM_APCArmor</key>
+        <researchPrerequisites>
+          <li>FlakArmor</li>
+          <li>Fabrication</li>
+        </researchPrerequisites><label>Additional armor</label>
+        <description>Protect the front, sides and all four nozzle motor wheels with removable armor plates.</description>
+        <icon>UI/Commands/RM_AdditionalArmor</icon><gridCoordinate>(5,3)</gridCoordinate>
+        <work>1800</work><ingredients><Steel>100</Steel><ComponentIndustrial>2</ComponentIndustrial></ingredients>
+        <upgrades><li Class="Vehicles.VehicleUpgrade"><armor>
+          <li><key>FrontLeftLift</key><type>Add</type><statModifiers><ArmorRating_Sharp>0.25</ArmorRating_Sharp><ArmorRating_Blunt>0.15</ArmorRating_Blunt></statModifiers></li>
+          <li><key>FrontRightLift</key><type>Add</type><statModifiers><ArmorRating_Sharp>0.25</ArmorRating_Sharp><ArmorRating_Blunt>0.15</ArmorRating_Blunt></statModifiers></li>
+          <li><key>BackLeftLift</key><type>Add</type><statModifiers><ArmorRating_Sharp>0.25</ArmorRating_Sharp><ArmorRating_Blunt>0.15</ArmorRating_Blunt></statModifiers></li>
+          <li><key>BackRightLift</key><type>Add</type><statModifiers><ArmorRating_Sharp>0.25</ArmorRating_Sharp><ArmorRating_Blunt>0.15</ArmorRating_Blunt></statModifiers></li>
+          <li><key>FrontPanel</key><type>Add</type><statModifiers><ArmorRating_Sharp>0.25</ArmorRating_Sharp><ArmorRating_Blunt>0.15</ArmorRating_Blunt></statModifiers></li>
+          <li><key>LeftPanel</key><type>Add</type><statModifiers><ArmorRating_Sharp>0.25</ArmorRating_Sharp><ArmorRating_Blunt>0.15</ArmorRating_Blunt></statModifiers></li>
+          <li><key>RightPanel</key><type>Add</type><statModifiers><ArmorRating_Sharp>0.25</ArmorRating_Sharp><ArmorRating_Blunt>0.15</ArmorRating_Blunt></statModifiers></li>
+        </armor></li></upgrades>
+        <graphicOverlays><li>
+          <identifier>RM_APCArmor</identifier><graphicData>
+            <texPath>Things/Vehicles/RimAPC/Armor</texPath>
+            <graphicClass>Vehicles.Graphic_Vehicle</graphicClass><shaderType>CutoutComplexPattern</shaderType>
+            <drawSize>(5.75,9)</drawSize><color>(143,153,124)</color><layer>3</layer>
+          </graphicData>
+        </li></graphicOverlays>
+      </li>
+      <li>
+        <key>RM_APCCannon</key>
+        <researchPrerequisites><li>HeavyTurrets</li></researchPrerequisites><label>30 mm autocannon</label>
+        <description>Fit the 30 mm autocannon to the standard turret.</description>
+        <icon>Things/Vehicles/RimAPC/TurretCannon</icon><gridCoordinate>(8,3)</gridCoordinate>
+        <work>2400</work><ingredients><Steel>85</Steel><ComponentIndustrial>4</ComponentIndustrial><ReinforcedBarrel>1</ReinforcedBarrel></ingredients>
+        <upgrades><li Class="RimTankSprites.RemovableTurretUpgrade">
+          <turrets>
+            <li Class="RimTankSprites.CarrierTurret">
+              <key>Main</key><def>RM_APCMain</def><drawLayer>5</drawLayer>
+              <manualTargeting>true</manualTargeting><autoTargeting>false</autoTargeting>
+              <aimPieOffset>(0,1.893333)</aimPieOffset>
+              <renderProperties Class="RoadMovie.Integrations.RoadMovieTurretMount">
+                <east>(0.436667,0.596047)</east>
+                <west>(-0.436667,0.596047)</west>
+                <north>(0.000000,1.028382)</north>
+                <south>(0.000000,0.321201)</south>
+                <northEast>(0.308770,0.891207)</northEast>
+                <southEast>(0.308770,0.375818)</southEast>
+                <southWest>(-0.308770,0.375818)</southWest>
+                <northWest>(-0.308770,0.891207)</northWest>
+              </renderProperties>
+            </li>
+          </turrets>
+        </li></upgrades>
+      </li>
+      <li>
+        <key>RM_APCMissiles</key>
+        <researchPrerequisites>
+          <li>PrecisionRifling</li>
+          <li>MultiAnalyzer</li>
+        </researchPrerequisites><label>Fagot ATGM launcher</label>
+        <description>Fit a Fagot ATGM launcher to the standard turret.</description>
+        <icon>Things/Vehicles/RimAPC/TurretMissiles</icon><gridCoordinate>(11,3)</gridCoordinate>
+        <work>2400</work><ingredients><Steel>65</Steel><ComponentIndustrial>5</ComponentIndustrial></ingredients>
+        <upgrades><li Class="RimTankSprites.RemovableTurretUpgrade">
+          <turrets>
+            <li Class="RimTankSprites.CarrierTurret">
+              <key>Missiles</key><def>RM_APCMissiles</def><drawLayer>5</drawLayer>
+              <manualTargeting>true</manualTargeting><autoTargeting>false</autoTargeting>
+              <aimPieOffset>(0,0.573333)</aimPieOffset>
+              <renderProperties Class="RoadMovie.Integrations.RoadMovieTurretMount">
+                <east>(0.436667,0.596047)</east>
+                <west>(-0.436667,0.596047)</west>
+                <north>(0.000000,1.028382)</north>
+                <south>(0.000000,0.321201)</south>
+                <northEast>(0.308770,0.891207)</northEast>
+                <southEast>(0.308770,0.375818)</southEast>
+                <southWest>(-0.308770,0.375818)</southWest>
+                <northWest>(-0.308770,0.891207)</northWest>
+              </renderProperties>
+            </li>
+          </turrets>
+        </li></upgrades>
+      </li>
+    </nodes>
+  </Vehicles.UpgradeTreeDef>
+  <Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
+    <defName>RM_APCSmoke</defName><label>smoke screen</label>
+    <description>Standard smoke launchers with three charges.</description>
+    <!-- Inert VF bearing. SmokeMounts supplies the smoke command and charge counter. -->
+    <turretType>Rotatable</turretType><projectile>Bullet_Minigun</projectile>
+    <fireModes><li><label>standby</label><shotsPerBurst>1</shotsPerBurst><ticksBetweenShots>1</ticksBetweenShots><ticksBetweenBursts>1</ticksBetweenBursts></li></fireModes>
+    <graphicData>
+      <texPath>Things/Vehicles/RimAPC/TurretSmoke</texPath>
+      <graphicClass>Vehicles.Graphic_Turret</graphicClass><shaderType>CutoutComplexPattern</shaderType>
+      <drawSize>(4,4)</drawSize><color>(143,153,124)</color>
+    </graphicData>
+  </Vehicles.VehicleTurretDef>
+  <Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
+    <defName>RM_APCMain</defName><label>30 mm autocannon</label>
+    <description>The gunner operates all installed modules from one seat.</description>
+    <turretType>Rotatable</turretType><projectile>RM_RimTankRotaryShell</projectile><shotSound>Shot_Minigun</shotSound>
+    <warmUpTimer>2</warmUpTimer><reloadTimer>3.5</reloadTimer><rotationSpeed>2.5</rotationSpeed>
+    <minRange>3.9</minRange><maxRange>59.9</maxRange><projectileOffset>1.893333</projectileOffset>
+    <magazineCapacity>30</magazineCapacity><genericAmmo>true</genericAmmo>
+    <ammunition><thingDefs><li>Steel</li></thingDefs></ammunition>
+    <fireModes><li><label>burst</label><texPath>UI/Gizmos/FireRate_Burst</texPath>
+      <shotsPerBurst>3</shotsPerBurst><ticksBetweenShots>6</ticksBetweenShots><ticksBetweenBursts>90</ticksBetweenBursts>
+      <accuracyTouch>0.45</accuracyTouch><accuracyShort>0.60</accuracyShort><accuracyMedium>0.78</accuracyMedium><accuracyLong>0.90</accuracyLong>
+    </li></fireModes>
+    <modExtensions><li Class="RoadMovie.Integrations.VehicleBeltFeed"><loader>External</loader><gunnerRole>gunner</gunnerRole></li></modExtensions>
+    <graphicData>
+      <texPath>Things/Vehicles/RimAPC/TurretCannon</texPath>
+      <graphicClass>Vehicles.Graphic_Turret</graphicClass><shaderType>CutoutComplexPattern</shaderType>
+      <drawSize>(4,4)</drawSize><color>(143,153,124)</color>
+    </graphicData>
+  </Vehicles.VehicleTurretDef>
+  <Vehicles.VehicleTurretDef ParentName="RM_MountedFagot">
+    <defName>RM_APCMissiles</defName><magazineCapacity>4</magazineCapacity>
+    <!-- Turret.png, 128 px per tile. Alternate sides, outer pair then inner pair. -->
+    <projectileOffset>0.573333</projectileOffset>
+    <projectileShifting>
+      <li>-0.75</li><li>0.75</li><li>-0.65625</li><li>0.65625</li>
+    </projectileShifting>
+    <modExtensions>
+      <li Class="RoadMovie.Quadro.MountedProjectile" />
+      <li Class="RoadMovie.Integrations.VehicleBeltFeed"><gunnerRole>gunner</gunnerRole></li>
+    </modExtensions>
+    <graphicData>
+      <texPath>Things/Vehicles/RimAPC/TurretMissiles</texPath>
+      <graphicClass>Vehicles.Graphic_Turret</graphicClass><shaderType>CutoutComplexPattern</shaderType>
+      <drawSize>(4,4)</drawSize><color>(143,153,124)</color>
+    </graphicData>
+  </Vehicles.VehicleTurretDef>
+</Defs>

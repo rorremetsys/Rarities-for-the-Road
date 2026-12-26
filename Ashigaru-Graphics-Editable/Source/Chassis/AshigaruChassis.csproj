@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>RoadMovie.Ashigaru</AssemblyName>
+    <GameRoot Condition="'$(GameRoot)'==''">$(RIMWORLD_ROOT)</GameRoot>
+    <VehicleAssemblies Condition="'$(VehicleAssemblies)'==''">$(VF_ASSEMBLIES)</VehicleAssemblies>
+    <MotorizationAssembly Condition="'$(MotorizationAssembly)'==''">$(MOTORIZATION_DLL)</MotorizationAssembly>
+    <HarmonyAssembly Condition="'$(HarmonyAssembly)'==''">$(HARMONY_DLL)</HarmonyAssembly>
+    <OutputPath>../../../RoadMovieRaritiesForTheRoad/VehicleContent/Ashigaru/Assemblies/</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+  <ItemDefinitionGroup><Reference><Private>false</Private></Reference></ItemDefinitionGroup>
+  <ItemGroup>
+    <Reference Include="Assembly-CSharp" HintPath="$(GameRoot)/Assembly-CSharp.dll" />
+    <Reference Include="UnityStubs" HintPath="$(GameRoot)/UnityStubs.dll" />
+    <Reference Include="Vehicles" HintPath="$(VehicleAssemblies)/Vehicles.dll" />
+    <Reference Include="SmashTools" HintPath="$(VehicleAssemblies)/SmashTools.dll" />
+    <Reference Include="SmashTools.PathFinder" HintPath="$(VehicleAssemblies)/SmashTools.PathFinder.dll" />
+    <Reference Include="CoreLib" HintPath="$(VehicleAssemblies)/CoreLib.dll" />
+    <Reference Include="Motorization" HintPath="$(MotorizationAssembly)" />
+    <Reference Include="0Harmony" HintPath="$(HarmonyAssembly)" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/Vehicles.UpgradeTreeDef[defName='RM_QuadroUpgrades']/nodes/li/upgrades/li[@Class='Vehicles.VehicleUpgrade']</xpath>
+    <value>
+      <roles>
+        <li>
+          <key>RM_QuadroGunner</key><label>gunner</label>
+          <slots>1</slots><slotsToOperate>1</slotsToOperate>
+          <handlingTypes>Turret</handlingTypes><turretIds><li>RM_QuadroMount</li></turretIds>
+          <exposed>true</exposed><hitbox><side>Back</side></hitbox>
+          <pawnRenderer>
+            <showBody>true</showBody><layer>7</layer><layerNorth>17</layerNorth><layerSouth>0</layerSouth>
+            <angleNorth>0</angleNorth><angleSouth>0</angleSouth><angleEast>0</angleEast>
+            <angleNorthEast>0</angleNorthEast><angleSouthEast>0</angleSouthEast>
+            <drawOffsetEast>(-1.416471,0,0.405444)</drawOffsetEast>
+            <drawOffsetWest>(1.416471,0,0.405444)</drawOffsetWest>
+            <drawOffsetNorth>(0.000000,0,-0.744787)</drawOffsetNorth>
+            <drawOffsetSouth>(-0.000000,0,1.549187)</drawOffsetSouth>
+            <drawOffsetNorthEast>(-0.870520,0,-0.405898)</drawOffsetNorthEast>
+            <drawOffsetSouthEast>(-0.831205,0,1.226583)</drawOffsetSouthEast>
+            <drawOffsetSouthWest>(0.831205,0,1.226583)</drawOffsetSouthWest>
+            <drawOffsetNorthWest>(0.870520,0,-0.405898)</drawOffsetNorthWest>
+          </pawnRenderer>
+        </li>
+      </roles>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods><li>Road Movie</li></mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationAttributeAdd">
+          <xpath>Defs/Vehicles.UpgradeTreeDef[defName='RM_QuadroUpgrades']/nodes/li/upgrades/li[@Class='Vehicles.VehicleUpgrade']/roles/li/pawnRenderer</xpath>
+          <attribute>Class</attribute><value>RoadMovie.Integrations.RoadMovieSeatRenderer</value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/Vehicles.UpgradeTreeDef[defName='RM_QuadroUpgrades']/nodes/li/upgrades/li[@Class='Vehicles.VehicleUpgrade']/roles/li/pawnRenderer</xpath>
+          <value><uprightOffsetZ>0.43</uprightOffsetZ></value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

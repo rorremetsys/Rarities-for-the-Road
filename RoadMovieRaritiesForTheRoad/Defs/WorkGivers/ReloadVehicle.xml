@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <JobDef>
+    <defName>RM_ReloadVehicle</defName>
+    <driverClass>RoadMovie.JobDriver_ReloadVehicle</driverClass>
+    <reportString>reloading a turret on TargetA.</reportString>
+    <suspendable>false</suspendable>
+  </JobDef>
+  <WorkGiverDef>
+    <defName>RM_ReloadVehicle</defName>
+    <label>reload vehicle turrets</label>
+    <giverClass>RoadMovie.WorkGiver_ReloadVehicle</giverClass>
+    <workType>Hauling</workType>
+    <verb>reload turret on</verb>
+    <gerund>reloading turret on</gerund>
+    <priorityInType>82</priorityInType>
+    <requiredCapacities><li>Manipulation</li></requiredCapacities>
+  </WorkGiverDef>
+</Defs>

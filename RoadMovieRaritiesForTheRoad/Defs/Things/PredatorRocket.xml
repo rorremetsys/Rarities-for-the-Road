@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <DamageDef ParentName="Bullet">
+    <defName>RM_PredatorRocketImpact</defName>
+    <label>M577 rocket impact</label>
+    <deathMessage>{0} was killed by a rocket impact.</deathMessage>
+    <minDamageToFragment>15</minDamageToFragment>
+  </DamageDef>
+  <ThingDef Name="RM_PredatorAmmoBase" ParentName="MakeableShellBase" Abstract="True">
+    <stackLimit>4</stackLimit>
+    <size>(1,1)</size>
+    <graphicData>
+      <texPath>Things/Item/Predator/Rack</texPath>
+      <graphicClass>RoadMovie.Graphic_PredatorRocketRack</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>(1.662338,1.753425)</drawSize>
+      <drawOffset>(0.000000,0,0.342466)</drawOffset>
+      <drawRotated>false</drawRotated>
+    </graphicData>
+    <thingCategories Inherit="False"><li>Manufactured</li></thingCategories>
+    <tradeTags Inherit="False" />
+    <costList>
+      <Steel>70</Steel>
+      <FSX>20</FSX>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisites>
+        <li>Fabrication</li>
+        <li>RocketswarmLauncher</li>
+      </researchPrerequisites>
+      <skillRequirements><Crafting>6</Crafting></skillRequirements>
+      <recipeUsers Inherit="False"><li>FabricationBench</li></recipeUsers>
+      <productCount>1</productCount>
+      <workAmount>9000</workAmount>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="RM_PredatorAmmoBase">
+    <defName>RM_PredatorRocketRound</defName>
+    <label>M577 anti-tank guided missile</label>
+    <description>A red-banded HEAT missile for the M577 roof launcher. Select a vehicle or another visible target to track it in flight.</description>
+    <graphicData><color>(241,59,48)</color></graphicData>
+    <uiIconPath>Things/Projectile/Predator/RoundThermobaric</uiIconPath>
+    <projectileWhenLoaded>RM_PredatorRocket</projectileWhenLoaded>
+    <statBases><Mass>50</Mass></statBases>
+    <costList><Plasteel>10</Plasteel></costList>
+  </ThingDef>
+  <ThingDef ParentName="RM_PredatorAmmoBase">
+    <defName>RM_PredatorClusterRound</defName>
+    <label>M577 cluster rocket</label>
+    <description>A blue-banded rocket carrying a cluster of 12 high-explosive fragmentation bomblets.</description>
+    <graphicData><color>(60,135,255)</color></graphicData>
+    <uiIconPath>Things/Projectile/Predator/RoundCluster</uiIconPath>
+    <projectileWhenLoaded>RM_PredatorClusterRocket</projectileWhenLoaded>
+    <statBases><Mass>76</Mass></statBases>
+    <costList>
+      <Steel>104</Steel>
+      <FSX>40</FSX>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisites><li>Mortars</li></researchPrerequisites>
+      <skillRequirements><Crafting>7</Crafting></skillRequirements>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef ParentName="RM_PredatorAmmoBase">
+    <defName>RM_PredatorThermobaricRound</defName>
+    <label>M577 thermobaric rocket</label>
+    <description>A yellow-banded rocket. It deals the most damage at the center of the blast and can set the surrounding area on fire. Especially dangerous in enclosed spaces.</description>
+    <graphicData><color>(255,215,45)</color></graphicData>
+    <uiIconPath>Things/Projectile/Predator/RoundHE</uiIconPath>
+    <projectileWhenLoaded>RM_PredatorThermobaricRocket</projectileWhenLoaded>
+    <statBases><Mass>80</Mass></statBases>
+    <costList>
+      <FSX>44</FSX>
+      <Prometheum>40</Prometheum>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisites><li>AdvancedFabrication</li></researchPrerequisites>
+      <skillRequirements><Crafting>8</Crafting></skillRequirements>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef Name="RM_PredatorRocketFlight" ParentName="BaseBullet" Abstract="True">
+    <thingClass>RoadMovie.PredatorRocket</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Predator/Rocket</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <drawSize>1.892442</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Bomb</damageDef>
+      <damageAmountBase>28</damageAmountBase>
+      <speed>31.2</speed>
+      <flyOverhead>true</flyOverhead>
+      <explosionRadius>4.9</explosionRadius>
+      <soundHitThickRoof>Artillery_HitThickRoof</soundHitThickRoof>
+      <soundExplode>Explosion_Rocket</soundExplode>
+    </projectile>
+    <drawOffscreen>true</drawOffscreen>
+  </ThingDef>
+  <ThingDef ParentName="RM_PredatorRocketFlight">
+    <defName>RM_PredatorRocket</defName>
+    <label>M577 anti-tank guided missile</label>
+    <thingClass>RoadMovie.PredatorAntiTankRocket</thingClass>
+    <graphicData><color>(241,59,48)</color></graphicData>
+    <projectile>
+      <damageDef>RM_PredatorRocketImpact</damageDef>
+      <damageAmountBase>550</damageAmountBase>
+      <armorPenetrationBase>2</armorPenetrationBase>
+      <explosionRadius>0</explosionRadius>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="RM_PredatorRocketFlight">
+    <defName>RM_PredatorClusterRocket</defName>
+    <label>M577 cluster rocket</label>
+    <thingClass>RoadMovie.PredatorClusterRocket</thingClass>
+    <graphicData><color>(60,135,255)</color></graphicData>
+  </ThingDef>
+  <ThingDef Name="RM_PredatorWideBlast" ParentName="RM_PredatorRocketFlight" Abstract="True">
+    <projectile>
+      <damageAmountBase>42</damageAmountBase>
+      <explosionRadius>7.9</explosionRadius>
+      <explosionDamageFalloff>true</explosionDamageFalloff>
+    </projectile>
+  </ThingDef>
+  <ThingDef Name="RM_PredatorIncendiaryWave" ParentName="RM_PredatorWideBlast" Abstract="True">
+    <projectile>
+      <explosionRadius>15.8</explosionRadius>
+      <explosionChanceToStartFire>0.5</explosionChanceToStartFire>
+      <explosionEffect>RM_PredatorWaveFront</explosionEffect>
+      <soundExplode>Explosion_GiantBomb</soundExplode>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="RM_PredatorIncendiaryWave">
+    <defName>RM_PredatorThermobaricRocket</defName>
+    <label>M577  thermobaric rocket</label>
+    <thingClass>RoadMovie.PredatorThermobaricRocket</thingClass>
+    <graphicData><color>(255,215,45)</color></graphicData>
+  </ThingDef>
+  <ThingDef ParentName="RM_PredatorIncendiaryWave">
+    <defName>RM_PredatorPressureWave</defName>
+    <label>thermobaric pressure wave</label>
+    <thingClass>RoadMovie.PredatorPressureWave</thingClass>
+    <drawerType>None</drawerType>
+    <selectable>false</selectable>
+  </ThingDef>
+  <ThingDef ParentName="RM_PredatorWideBlast">
+    <defName>RM_PredatorBomblet</defName>
+    <label>M577 bomblet</label>
+    <thingClass>RoadMovie.PredatorBomblet</thingClass>
+    <graphicData Inherit="False">
+      <texPath>Things/Projectile/Predator/Cluster</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.52</drawSize>
+    </graphicData>
+    <projectile>
+      <speed>27.3</speed>
+      <soundExplode>MortarBomb_Explode</soundExplode>
+      <preExplosionSpawnSingleThingDef>Filth_BlastMark</preExplosionSpawnSingleThingDef>
+    </projectile>
+  </ThingDef>
+  <EffecterDef>
+    <defName>RM_PredatorWaveFront</defName>
+    <children>
+      <li>
+        <subEffecterClass>SubEffecter_SprayerTriggered</subEffecterClass>
+        <fleckDef>RM_PredatorPressureRing</fleckDef>
+        <spawnLocType>OnSource</spawnLocType>
+        <burstCount>1</burstCount>
+        <scale>0.5</scale>
+      </li>
+    </children>
+  </EffecterDef>
+  <FleckDef ParentName="FleckBase">
+    <defName>RM_PredatorPressureRing</defName>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <graphicData>
+      <graphicClass>Graphic_Fleck</graphicClass>
+      <texPath>Things/Mote/WaterRipple</texPath>
+      <shaderType>Mote</shaderType>
+      <color>(1.0,0.76,0.46,0.85)</color>
+    </graphicData>
+    <solidTime>0.23</solidTime>
+    <fadeOutTime>0.16</fadeOutTime>
+    <growthRate>80</growthRate>
+  </FleckDef>
+  <ThingDef ParentName="EtherealThingBase">
+    <defName>RM_PredatorMuzzleLight</defName>
+    <label>launch flash</label>
+    <thingClass>ThingWithComps</thingClass>
+    <tickerType>Normal</tickerType>
+    <selectable>false</selectable>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <compClass>RoadMovie.PredatorRocketLight</compClass>
+        <glowRadius>12</glowRadius>
+        <glowColor>(365,275,175,0)</glowColor>
+      </li>
+      <li Class="CompProperties_DestroyAfterDelay"><delayTicks>48</delayTicks></li>
+    </comps>
+  </ThingDef>
+  <FleckDef ParentName="FleckBase_Thrown">
+    <defName>RM_PredatorLaunchFlame</defName>
+    <graphicData>
+      <texPath>Things/Mote/BlastFlame</texPath>
+      <shaderType>TransparentPostLight</shaderType>
+      <color>(0.90,0.63,0.40,0.48)</color>
+      <drawSize>0.58</drawSize>
+    </graphicData>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <solidTime>0.07</solidTime>
+    <fadeOutTime>0.21</fadeOutTime>
+    <growthRate>0.4</growthRate>
+  </FleckDef>
+  <FleckDef ParentName="FleckBase_Thrown">
+    <defName>RM_PredatorLaunchSmoke</defName>
+    <graphicData>
+      <texPath>Things/Mote/Smoke</texPath>
+      <shaderType>Transparent</shaderType>
+      <color>(0.74,0.72,0.68,0.94)</color>
+    </graphicData>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <fadeInTime>0.07</fadeInTime>
+    <solidTime>0.38</solidTime>
+    <fadeOutTime>2.5</fadeOutTime>
+    <growthRate>1.5</growthRate>
+  </FleckDef>
+  <FleckDef ParentName="FleckBase_Thrown">
+    <defName>RM_PredatorRocketSmoke</defName>
+    <graphicData>
+      <texPath>Things/Mote/Smoke</texPath>
+      <shaderType>Transparent</shaderType>
+      <color>(1,1,1,0.3)</color>
+    </graphicData>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <fadeInTime>0.14</fadeInTime>
+    <solidTime>0.05</solidTime>
+    <fadeOutTime>5</fadeOutTime>
+    <growthRate>1</growthRate>
+  </FleckDef>
+  <FleckDef ParentName="FleckBase_Thrown">
+    <defName>RM_PredatorRocketExhaust</defName>
+    <graphicData>
+      <texPath>Things/Mote/FireGlow</texPath>
+      <shaderType>MoteGlow</shaderType>
+    </graphicData>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <fadeInTime>0</fadeInTime>
+    <solidTime>0.03</solidTime>
+    <fadeOutTime>0.05</fadeOutTime>
+    <growthRate>-5</growthRate>
+  </FleckDef>
+</Defs>

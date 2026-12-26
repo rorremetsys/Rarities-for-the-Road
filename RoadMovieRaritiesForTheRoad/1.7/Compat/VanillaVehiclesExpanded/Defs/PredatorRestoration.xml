@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <Vehicles.VehicleBuildDef ParentName="VehicleBaseBuildable">
+    <defName>RM_PredatorRestoration</defName>
+    <researchPrerequisites><li>VVE_CombatVehicles</li></researchPrerequisites>
+    <label>APC Predator restoration</label>
+    <description>Rebuild the surviving hull of an ancient Predator armored personnel carrier.</description>
+    <thingToSpawn>RM_APCPredator</thingToSpawn>
+    <placeWorkers><li>RoadMovie.PlaceWorker_RestorationOnly</li></placeWorkers>
+    <size>(5,11)</size>
+    <graphicData>
+      <texPath>Things/Vehicles/Predator/Build/Closed</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(7.875,13.125)</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>500</MaxHitPoints>
+      <WorkToBuild>7500</WorkToBuild>
+      <Flammability>0.05</Flammability>
+    </statBases>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+    <!-- These are the parts still missing from the wreck. -->
+    <costList>
+      <RM_CompositeArmorPlate>58</RM_CompositeArmorPlate>
+      <Steel>600</Steel>
+      <ComponentIndustrial>24</ComponentIndustrial>
+      <ComponentSpacer>8</ComponentSpacer>
+      <RM_ElectricMotor>1</RM_ElectricMotor>
+      <RM_MotorWheel>4</RM_MotorWheel>
+      <RM_PLCServoDrive>1</RM_PLCServoDrive>
+      <VVE_CarSuspension>4</VVE_CarSuspension>
+      <VVE_CarBattery>10</VVE_CarBattery>
+      <VVE_CarWiring>10</VVE_CarWiring>
+      <VVE_CarTransmission>4</VVE_CarTransmission>
+    </costList>
+  </Vehicles.VehicleBuildDef>
+  <DesignationDef>
+    <defName>RM_RestoreVehicleWreck</defName>
+    <texturePath>Things/Item/Resource/MotorWheel</texturePath>
+    <targetType>Thing</targetType>
+  </DesignationDef>
+  <WorkGiverDef>
+    <defName>RM_RestoreVehicleWreck</defName>
+    <label>prepare vehicle wrecks for restoration</label>
+    <giverClass>RoadMovie.WorkGiver_RestoreVehicleWreck</giverClass>
+    <workType>Construction</workType>
+    <verb>prepare</verb>
+    <gerund>preparing</gerund>
+    <priorityInType>30</priorityInType>
+    <requiredCapacities><li>Manipulation</li></requiredCapacities>
+  </WorkGiverDef>
+  <JobDef>
+    <defName>RM_RestoreVehicleWreck</defName>
+    <driverClass>RoadMovie.JobDriver_RestoreVehicleWreck</driverClass>
+    <reportString>preparing TargetA for restoration.</reportString>
+  </JobDef>
+</Defs>

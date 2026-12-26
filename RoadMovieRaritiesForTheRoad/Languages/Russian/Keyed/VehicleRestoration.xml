@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_RestoreVehicleWreck>Восстановить машину</RM_RestoreVehicleWreck>
+  <RM_RestoreVehicleWreckDesc>Поручить строителю подготовить обломок к восстановлению. При отмене рамы обломок и доставленные детали вернутся на карту.</RM_RestoreVehicleWreckDesc>
+  <RM_RestoreVehicleWreckCancel>Отменить восстановление</RM_RestoreVehicleWreckCancel>
+  <RM_RestoreVehicleWreckCancelDesc>Снять заказ на восстановление и оставить обломок на месте.</RM_RestoreVehicleWreckCancelDesc>
+  <RM_RestoreVehicleWreckDeconstruction>Сначала отмените приказ о разборке.</RM_RestoreVehicleWreckDeconstruction>
+  <RM_RestoreVehicleWreckFailed>Строительство сорвалось. Обломок можно снова пустить на восстановление.</RM_RestoreVehicleWreckFailed>
+  <RM_RestoreVehicleWreckRequired>Для этой машины нужен подходящий остов. Выберите его и отдайте приказ о восстановлении.</RM_RestoreVehicleWreckRequired>
+</LanguageData>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_PredatorRocketImpact.label>попадание ракеты M577</RM_PredatorRocketImpact.label>
+  <RM_PredatorRocketImpact.deathMessage>{0} погибает от попадания ракеты.</RM_PredatorRocketImpact.deathMessage>
+</LanguageData>

@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <RoadMovie.VehicleRefits.LayeredBodyDef>
+    <defName>RM_BuggySpikecoreBody</defName>
+    <label>Spikecore raider body</label>
+    <graphicData>
+      <texPath>Things/Vehicles/RimRaiderBuggy/RimRaiderBuggy_Far</texPath>
+      <graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+      <shaderType>CutoutComplexPattern</shaderType>
+      <drawSize>(3,5)</drawSize>
+      <color>(150, 154, 151)</color>
+    </graphicData>
+    <layers>
+      <li>
+        <identifier>BuggyNearBody</identifier>
+        <graphicData>
+          <texPath>Things/Vehicles/RimRaiderBuggy/RimRaiderBuggy_Near</texPath>
+          <graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+          <shaderType>CutoutComplexPattern</shaderType>
+          <drawSize>(3,5)</drawSize>
+          <color>(150, 154, 151)</color>
+          <layer>32</layer>
+        </graphicData>
+      </li>
+      <li>
+        <identifier>BuggyCabinCage</identifier>
+        <graphicData>
+          <texPath>Things/Vehicles/RimRaiderBuggy/RimRaiderBuggy_Cage</texPath>
+          <graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+          <shaderType>CutoutComplexPattern</shaderType>
+          <drawSize>(3,5)</drawSize>
+          <color>(150, 154, 151)</color>
+          <layer>26</layer>
+        </graphicData>
+      </li>
+      <li>
+        <identifier>BuggyCabinBacking</identifier>
+        <graphicData>
+          <texPath>Things/Vehicles/RimRaiderBuggy/RimRaiderBuggy_CageBacking</texPath>
+          <graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+          <shaderType>CutoutComplexPattern</shaderType>
+          <drawSize>(3,5)</drawSize>
+          <color>(150, 154, 151)</color>
+          <layer>22</layer>
+        </graphicData>
+      </li>
+      <li>
+        <identifier>BuggyArmor</identifier>
+        <graphicData>
+          <texPath>Things/Vehicles/RimRaiderBuggy/RimRaiderBuggy_Armor</texPath>
+          <graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+          <shaderType>CutoutComplexPattern</shaderType>
+          <drawSize>(3,5)</drawSize>
+          <color>(150, 154, 151)</color>
+          <layer>36</layer>
+        </graphicData>
+      </li>
+      <li>
+        <identifier>BuggyRearArmorRail</identifier>
+        <graphicData>
+          <texPath>Things/Vehicles/RimRaiderBuggy/RimRaiderBuggy_ArmorFar</texPath>
+          <graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+          <shaderType>CutoutComplexPattern</shaderType>
+          <drawSize>(3,5)</drawSize>
+          <color>(150, 154, 151)</color>
+          <drawOffset>(0,0.0014,0)</drawOffset>
+        </graphicData>
+      </li>
+      <li>
+        <identifier>BuggySupercharger</identifier>
+        <graphicData>
+          <texPath>Things/Vehicles/RimRaiderBuggy/RimRaiderBuggy_Supercharger</texPath>
+          <graphicClass>RoadMovie.VehicleRefits.Graphic_BuggySupercharger</graphicClass>
+          <shaderType>CutoutComplexPattern</shaderType>
+          <drawSize>(3,5)</drawSize>
+          <color>(150, 154, 151)</color>
+          <drawOffsetWest>(0,0.124390258,0)</drawOffsetWest>
+          <drawOffsetEast>(0,0.124390258,0)</drawOffsetEast>
+          <drawOffsetSouth>(0,0.003658537,0)</drawOffsetSouth>
+          <drawOffsetNorth>(0,0.139024406,0)</drawOffsetNorth>
+        </graphicData>
+      </li>
+    </layers>
+  </RoadMovie.VehicleRefits.LayeredBodyDef>
+</Defs>

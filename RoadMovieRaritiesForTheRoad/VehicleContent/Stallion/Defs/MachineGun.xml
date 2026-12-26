@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
+    <defName>RM_StallionMachineGunTurret</defName>
+    <label>fixed fender machine guns</label>
+    <description>The driver controls two twin-barrel machine guns covering a 60° forward arc. Each front fender holds up to 200 rounds.</description>
+    <gizmoIconTexPath>UI/Stallion/MachineGuns</gizmoIconTexPath>
+    <turretType>Rotatable</turretType>
+    <projectile>Bullet_LMG</projectile>
+    <shotSound>GunShotA</shotSound>
+    <minRange>3</minRange>
+    <maxRange>28.9</maxRange>
+    <autoSnapTargeting>true</autoSnapTargeting>
+    <warmUpTimer>0.8</warmUpTimer>
+    <reloadTimer>4</reloadTimer>
+    <magazineCapacity>400</magazineCapacity>
+    <chargePerAmmoCount>0.25</chargePerAmmoCount>
+    <genericAmmo>true</genericAmmo>
+    <ammunition><thingDefs><li>Steel</li></thingDefs></ammunition>
+    <modExtensions><li Class="RoadMovie.Integrations.VehicleBeltFeed"><loader>External</loader></li></modExtensions>
+    <fireModes>
+      <li>
+        <label>burst</label>
+        <texPath>UI/Gizmos/FireRate_Burst</texPath>
+        <shotsPerBurst>8</shotsPerBurst>
+        <ticksBetweenShots>7</ticksBetweenShots>
+        <ticksBetweenBursts>49</ticksBetweenBursts>
+        <accuracyTouch>0.72</accuracyTouch><accuracyShort>0.61</accuracyShort>
+        <accuracyMedium>0.44</accuracyMedium><accuracyLong>0.25</accuracyLong>
+      </li>
+    </fireModes>
+  </Vehicles.VehicleTurretDef>
+</Defs>

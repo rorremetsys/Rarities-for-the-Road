@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/GenStepDef[defName="AncientJunkClusters"]/genStep/groups/li/things[AncientAPC and not(RM_AncientCataphractAPC)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/GenStepDef[defName="AncientJunkClusters"]/genStep/groups/li/things[AncientAPC and not(RM_AncientCataphractAPC)]</xpath>
+      <value>
+        <RM_AncientCataphractAPC>0.3</RM_AncientCataphractAPC>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/GenStepDef[defName="AncientJunkClusters"]/genStep/groups/li/things[RM_AncientCataphractAPC and not(RM_AncientPerun)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/GenStepDef[defName="AncientJunkClusters"]/genStep/groups/li/things[RM_AncientCataphractAPC and not(RM_AncientPerun)]</xpath>
+      <value>
+        <RM_AncientPerun>0.3</RM_AncientPerun>
+      </value>
+    </match>
+  </Operation>
+</Patch>

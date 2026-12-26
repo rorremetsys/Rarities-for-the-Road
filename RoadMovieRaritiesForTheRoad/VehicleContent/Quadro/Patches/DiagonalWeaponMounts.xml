@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>(Defs/Vehicles.VehicleDef[graphicData/texPath='Things/Vehicles/Quadro/Quadro']/comps/li | Defs/Vehicles.UpgradeTreeDef/nodes/li[graphicOverlays/li/graphicData/texPath='Things/Vehicles/Quadro/Kord/Stand']/upgrades/li)/turrets/li[turretDef=/Defs/Vehicles.VehicleTurretDef[graphicData/texPath='Things/Vehicles/Quadro/Kord/Gun']/defName][not(renderProperties)]</xpath>
+    <value>
+      <renderProperties>
+        <north>(-0.000000,-0.237721)</north>
+        <east>(-1.120472,0.591444)</east>
+        <south>(0.000000,1.576883)</south>
+        <west>(1.120472,0.591444)</west>
+      </renderProperties>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationRemove">
+    <success>Always</success>
+    <xpath>(Defs/Vehicles.VehicleDef[graphicData/texPath='Things/Vehicles/Quadro/Quadro']/comps/li | Defs/Vehicles.UpgradeTreeDef/nodes/li[graphicOverlays/li/graphicData/texPath='Things/Vehicles/Quadro/Kord/Stand']/upgrades/li)/turrets/li[turretDef=/Defs/Vehicles.VehicleTurretDef[graphicData/texPath='Things/Vehicles/Quadro/Kord/Gun']/defName]/renderProperties/*[self::northEast or self::southEast or self::southWest or self::northWest]</xpath>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>(Defs/Vehicles.VehicleDef[graphicData/texPath='Things/Vehicles/Quadro/Quadro']/comps/li | Defs/Vehicles.UpgradeTreeDef/nodes/li[graphicOverlays/li/graphicData/texPath='Things/Vehicles/Quadro/Kord/Stand']/upgrades/li)/turrets/li[turretDef=/Defs/Vehicles.VehicleTurretDef[graphicData/texPath='Things/Vehicles/Quadro/Kord/Gun']/defName]/renderProperties</xpath>
+    <value>
+      <northEast>(-0.661217,-0.006497)</northEast>
+      <southEast>(-0.621902,1.276622)</southEast>
+      <southWest>(0.621902,1.276622)</southWest>
+      <northWest>(0.661217,-0.006497)</northWest>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>(Defs/Vehicles.VehicleDef[graphicData/texPath='Things/Vehicles/Quadro/Quadro']/comps/li | Defs/Vehicles.UpgradeTreeDef/nodes/li[graphicOverlays/li/graphicData/texPath='Things/Vehicles/Quadro/Fagot/Stand']/upgrades/li)/turrets/li[turretDef=/Defs/Vehicles.VehicleTurretDef[graphicData/texPath='Things/Vehicles/Quadro/Fagot/Gun']/defName][not(renderProperties)]</xpath>
+    <value>
+      <renderProperties>
+        <north>(-0.000000,-0.326449)</north>
+        <east>(-1.120472,0.513070)</east>
+        <south>(0.000000,1.488154)</south>
+        <west>(1.120472,0.513070)</west>
+      </renderProperties>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationRemove">
+    <success>Always</success>
+    <xpath>(Defs/Vehicles.VehicleDef[graphicData/texPath='Things/Vehicles/Quadro/Quadro']/comps/li | Defs/Vehicles.UpgradeTreeDef/nodes/li[graphicOverlays/li/graphicData/texPath='Things/Vehicles/Quadro/Fagot/Stand']/upgrades/li)/turrets/li[turretDef=/Defs/Vehicles.VehicleTurretDef[graphicData/texPath='Things/Vehicles/Quadro/Fagot/Gun']/defName]/renderProperties/*[self::northEast or self::southEast or self::southWest or self::northWest]</xpath>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>(Defs/Vehicles.VehicleDef[graphicData/texPath='Things/Vehicles/Quadro/Quadro']/comps/li | Defs/Vehicles.UpgradeTreeDef/nodes/li[graphicOverlays/li/graphicData/texPath='Things/Vehicles/Quadro/Fagot/Stand']/upgrades/li)/turrets/li[turretDef=/Defs/Vehicles.VehicleTurretDef[graphicData/texPath='Things/Vehicles/Quadro/Fagot/Gun']/defName]/renderProperties</xpath>
+    <value>
+      <northEast>(-0.661216,-0.089797)</northEast>
+      <southEast>(-0.621902,1.193321)</southEast>
+      <southWest>(0.621902,1.193321)</southWest>
+      <northWest>(0.661216,-0.089797)</northWest>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>(Defs/Vehicles.VehicleDef[graphicData/texPath='Things/Vehicles/Quadro/Quadro']/comps/li | Defs/Vehicles.UpgradeTreeDef/nodes/li[graphicOverlays/li/graphicData/texPath='Things/Vehicles/Quadro/CarlGustaf/Stand']/upgrades/li)/turrets/li[turretDef=/Defs/Vehicles.VehicleTurretDef[graphicData/texPath='Things/Vehicles/Quadro/CarlGustaf/Gun']/defName][not(renderProperties)]</xpath>
+    <value>
+      <renderProperties>
+        <north>(-0.000000,-0.128682)</north>
+        <east>(-1.120472,0.687759)</east>
+        <south>(0.000000,1.685921)</south>
+        <west>(1.120472,0.687759)</west>
+      </renderProperties>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationRemove">
+    <success>Always</success>
+    <xpath>(Defs/Vehicles.VehicleDef[graphicData/texPath='Things/Vehicles/Quadro/Quadro']/comps/li | Defs/Vehicles.UpgradeTreeDef/nodes/li[graphicOverlays/li/graphicData/texPath='Things/Vehicles/Quadro/CarlGustaf/Stand']/upgrades/li)/turrets/li[turretDef=/Defs/Vehicles.VehicleTurretDef[graphicData/texPath='Things/Vehicles/Quadro/CarlGustaf/Gun']/defName]/renderProperties/*[self::northEast or self::southEast or self::southWest or self::northWest]</xpath>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>(Defs/Vehicles.VehicleDef[graphicData/texPath='Things/Vehicles/Quadro/Quadro']/comps/li | Defs/Vehicles.UpgradeTreeDef/nodes/li[graphicOverlays/li/graphicData/texPath='Things/Vehicles/Quadro/CarlGustaf/Stand']/upgrades/li)/turrets/li[turretDef=/Defs/Vehicles.VehicleTurretDef[graphicData/texPath='Things/Vehicles/Quadro/CarlGustaf/Gun']/defName]/renderProperties</xpath>
+    <value>
+      <northEast>(-0.661216,0.095872)</northEast>
+      <southEast>(-0.621902,1.378990)</southEast>
+      <southWest>(0.621902,1.378990)</southWest>
+      <northWest>(0.661216,0.095872)</northWest>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Road Movie</li>
+    </mods>
+    <match Class="PatchOperationAttributeAdd">
+      <success>Always</success>
+      <xpath>
+      (Defs/Vehicles.VehicleDef[graphicData/texPath='Things/Vehicles/Quadro/Quadro']/comps/li | Defs/Vehicles.UpgradeTreeDef/nodes/li[graphicOverlays/li/graphicData/texPath='Things/Vehicles/Quadro/Kord/Stand']/upgrades/li)/turrets/li[turretDef=/Defs/Vehicles.VehicleTurretDef[graphicData/texPath='Things/Vehicles/Quadro/Kord/Gun']/defName]/renderProperties[not(@Class)] |
+      (Defs/Vehicles.VehicleDef[graphicData/texPath='Things/Vehicles/Quadro/Quadro']/comps/li | Defs/Vehicles.UpgradeTreeDef/nodes/li[graphicOverlays/li/graphicData/texPath='Things/Vehicles/Quadro/Fagot/Stand']/upgrades/li)/turrets/li[turretDef=/Defs/Vehicles.VehicleTurretDef[graphicData/texPath='Things/Vehicles/Quadro/Fagot/Gun']/defName]/renderProperties[not(@Class)] |
+      (Defs/Vehicles.VehicleDef[graphicData/texPath='Things/Vehicles/Quadro/Quadro']/comps/li | Defs/Vehicles.UpgradeTreeDef/nodes/li[graphicOverlays/li/graphicData/texPath='Things/Vehicles/Quadro/CarlGustaf/Stand']/upgrades/li)/turrets/li[turretDef=/Defs/Vehicles.VehicleTurretDef[graphicData/texPath='Things/Vehicles/Quadro/CarlGustaf/Gun']/defName]/renderProperties[not(@Class)]
+    </xpath>
+      <attribute>Class</attribute>
+      <value>RoadMovie.Integrations.RoadMovieTurretMount</value>
+    </match>
+  </Operation>
+</Patch>

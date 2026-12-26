@@ -1,0 +1,369 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RoadMovie.Lighting.VehicleContactShadowDef>
+    <defName>RM_RimTankContactShadow</defName>
+    <bodyPaths><li>Things/Vehicles/FieldEquipment/RimTank/Body</li></bodyPaths>
+    <texPath>Things/Vehicles/FieldEquipment/RimTank/Shadows/Body</texPath>
+  </RoadMovie.Lighting.VehicleContactShadowDef>
+  <Vehicles.VehicleDef Class="RimTankSprites.PerunVehicleDef" ParentName="RM_RoadCar">
+    <defName>RM_Perun</defName>
+    <label>Perun</label>
+    <description>An ancient light tank built for speed in the war against the mechanoids. Dozens of these tanks once swept through mechanoid hives, frying their inhabitants with EMP blasts and tearing them apart with autocannon fire. The technology to build them has long since been lost. The restored tank comes with a 90 mm cannon and a roof-mounted machine gun. The turret and both weapons can be replaced independently.</description>
+    <techLevel>Spacer</techLevel>
+    <enabled>Player</enabled>
+    <size>(4,5)</size>
+    <buildDef>RM_Perun_Blueprint</buildDef>
+    <vehicleStats>
+      <Mass>470</Mass>
+      <MoveSpeed>12</MoveSpeed>
+      <AccelerationRate>0.12</AccelerationRate>
+      <CargoCapacity>180</CargoCapacity>
+      <RepairRate>0.35</RepairRate>
+    </vehicleStats>
+    <statBases>
+      <MarketValue>7800</MarketValue>
+      <PackRadius>6.9</PackRadius>
+      <ArmorRating_Sharp>0.88</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.51</ArmorRating_Blunt>
+    </statBases>
+    <graphicData>
+      <texPath>Things/Vehicles/FieldEquipment/RimTank/Body</texPath>
+      <drawSize>(4.0625,6.25)</drawSize>
+      <color>(103,123,131)</color>
+    </graphicData>
+    <properties>
+      <diagonalRotation>true</diagonalRotation>
+      <worldSpeedMultiplier>1.15</worldSpeedMultiplier>
+      <roles Inherit="False">
+        <li>
+          <key>driver</key><label>driver</label><slots>1</slots><slotsToOperate>1</slotsToOperate>
+          <handlingTypes>Movement</handlingTypes>
+          <hitbox><cells><li>(0,1)</li></cells></hitbox>
+        </li>
+        <li>
+          <key>gunner</key><label>gunner</label><slots>1</slots><slotsToOperate>1</slotsToOperate>
+          <handlingTypes>Turret</handlingTypes>
+          <turretIds><li>Main</li><li>Upper</li></turretIds>
+          <hitbox><cells><li>(0,0)</li></cells></hitbox>
+        </li>
+      </roles>
+    </properties>
+    <!-- VF limits traction to the average efficiency of the six driven wheels. -->
+    <components Inherit="False">
+      <li>
+        <key>FrontLeftMotorWheel</key>
+        <label>Front left motor wheel</label>
+        <health>95</health>
+        <priorityStatEfficiency>true</priorityStatEfficiency>
+        <depth>External</depth>
+        <tags><li>Wheel</li><li>RM_MotorWheel</li></tags>
+        <hitbox>
+          <fallthrough>false</fallthrough>
+          <cells><li>(-1, 2)</li></cells>
+        </hitbox>
+        <categories><li>MoveSpeed</li></categories>
+      </li>
+      <li>
+        <key>FrontRightMotorWheel</key>
+        <label>Front right motor wheel</label>
+        <health>95</health>
+        <priorityStatEfficiency>true</priorityStatEfficiency>
+        <depth>External</depth>
+        <tags><li>Wheel</li><li>RM_MotorWheel</li></tags>
+        <hitbox>
+          <fallthrough>false</fallthrough>
+          <cells><li>(2, 2)</li></cells>
+        </hitbox>
+        <categories><li>MoveSpeed</li></categories>
+      </li>
+      <li>
+        <key>MiddleLeftMotorWheel</key>
+        <label>Middle left motor wheel</label>
+        <health>95</health>
+        <priorityStatEfficiency>true</priorityStatEfficiency>
+        <depth>External</depth>
+        <tags><li>Wheel</li><li>RM_MotorWheel</li></tags>
+        <hitbox>
+          <fallthrough>false</fallthrough>
+          <cells><li>(-1, 0)</li></cells>
+        </hitbox>
+        <categories><li>MoveSpeed</li></categories>
+      </li>
+      <li>
+        <key>MiddleRightMotorWheel</key>
+        <label>Middle right motor wheel</label>
+        <health>95</health>
+        <priorityStatEfficiency>true</priorityStatEfficiency>
+        <depth>External</depth>
+        <tags><li>Wheel</li><li>RM_MotorWheel</li></tags>
+        <hitbox>
+          <fallthrough>false</fallthrough>
+          <cells><li>(2, 0)</li></cells>
+        </hitbox>
+        <categories><li>MoveSpeed</li></categories>
+      </li>
+      <li>
+        <key>BackLeftMotorWheel</key>
+        <label>Back left motor wheel</label>
+        <health>95</health>
+        <priorityStatEfficiency>true</priorityStatEfficiency>
+        <depth>External</depth>
+        <tags><li>Wheel</li><li>RM_MotorWheel</li></tags>
+        <hitbox>
+          <fallthrough>false</fallthrough>
+          <cells><li>(-1, -2)</li></cells>
+        </hitbox>
+        <categories><li>MoveSpeed</li></categories>
+      </li>
+      <li>
+        <key>BackRightMotorWheel</key>
+        <label>Back right motor wheel</label>
+        <health>95</health>
+        <priorityStatEfficiency>true</priorityStatEfficiency>
+        <depth>External</depth>
+        <tags><li>Wheel</li><li>RM_MotorWheel</li></tags>
+        <hitbox>
+          <fallthrough>false</fallthrough>
+          <cells><li>(2, -2)</li></cells>
+        </hitbox>
+        <categories><li>MoveSpeed</li></categories>
+      </li>
+      <li>
+        <key>FrontLeftSuspension</key>
+        <label>Front left suspension</label>
+        <health>28</health>
+        <depth>Internal</depth>
+        <hitbox>
+          <cells><li>(0, 2)</li></cells>
+        </hitbox>
+        <categories><li>MoveSpeed</li></categories>
+      </li>
+      <li>
+        <key>FrontRightSuspension</key>
+        <label>Front right suspension</label>
+        <health>28</health>
+        <depth>Internal</depth>
+        <hitbox>
+          <cells><li>(1, 2)</li></cells>
+        </hitbox>
+        <categories><li>MoveSpeed</li></categories>
+      </li>
+      <li>
+        <key>MiddleLeftSuspension</key>
+        <label>Middle left suspension</label>
+        <health>28</health>
+        <depth>Internal</depth>
+        <hitbox>
+          <cells><li>(0, 0)</li></cells>
+        </hitbox>
+        <categories><li>MoveSpeed</li></categories>
+      </li>
+      <li>
+        <key>MiddleRightSuspension</key>
+        <label>Middle right suspension</label>
+        <health>28</health>
+        <depth>Internal</depth>
+        <hitbox>
+          <cells><li>(1, 0)</li></cells>
+        </hitbox>
+        <categories><li>MoveSpeed</li></categories>
+      </li>
+      <li>
+        <key>BackLeftSuspension</key>
+        <label>Back left suspension</label>
+        <health>28</health>
+        <depth>Internal</depth>
+        <hitbox>
+          <cells><li>(0, -1)</li></cells>
+        </hitbox>
+        <categories><li>MoveSpeed</li></categories>
+      </li>
+      <li>
+        <key>BackRightSuspension</key>
+        <label>Back right suspension</label>
+        <health>28</health>
+        <depth>Internal</depth>
+        <hitbox>
+          <cells><li>(1, -1)</li></cells>
+        </hitbox>
+        <categories><li>MoveSpeed</li></categories>
+      </li>
+      <li>
+        <key>Engine</key>
+        <tags><li>RM_ElectricMotor</li></tags>
+        <label>traction motor</label>
+        <health>50</health>
+        <depth>Internal</depth>
+        <hitbox>
+          <cells>
+            <li>(0, 1)</li>
+            <li>(1, 1)</li>
+          </cells>
+        </hitbox>
+        <categories><li>MoveSpeed</li></categories>
+      </li>
+      <li>
+        <key>LeftSidePanel</key>
+        <tags><li>RM_CompositeArmorPlate</li></tags>
+        <label>Left side armor</label>
+        <health>210</health>
+        <depth>External</depth>
+        <armor>
+          <ArmorRating_Sharp>0.93</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.52</ArmorRating_Blunt>
+        </armor>
+        <hitbox><side>Left</side></hitbox>
+      </li>
+      <li>
+        <key>RightSidePanel</key>
+        <tags><li>RM_CompositeArmorPlate</li></tags>
+        <label>Right side armor</label>
+        <health>210</health>
+        <depth>External</depth>
+        <armor>
+          <ArmorRating_Sharp>0.93</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.52</ArmorRating_Blunt>
+        </armor>
+        <hitbox><side>Right</side></hitbox>
+      </li>
+      <li>
+        <key>Chemtank</key>
+        <tags><li>RM_TractionBattery</li></tags>
+        <label>Chemtank</label>
+        <health>90</health>
+        <depth>Internal</depth>
+        <reactors>
+          <li Class="Vehicles.Reactor_FuelLeak" />
+          <li Class="Vehicles.Reactor_Explosive">
+            <indicator>VF_Explosive</indicator>
+            <chance>0.25</chance>
+            <maxHealth>0.2</maxHealth>
+            <radius>3</radius>
+            <damageDef>Flame</damageDef>
+          </li>
+        </reactors>
+        <hitbox>
+          <cells>
+            <li>(0, -1)</li>
+            <li>(1, -1)</li>
+          </cells>
+        </hitbox>
+      </li>
+      <li>
+        <key>FrontBumper</key>
+        <tags><li>RM_CompositeArmorPlate</li></tags>
+        <label>Front armor plating</label>
+        <health>210</health>
+        <depth>External</depth>
+        <armor>
+          <ArmorRating_Sharp>0.93</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.52</ArmorRating_Blunt>
+        </armor>
+        <hitbox><side>Front</side></hitbox>
+      </li>
+      <li>
+        <key>RearBumper</key>
+        <tags><li>RM_CompositeArmorPlate</li></tags>
+        <label>Rear armor plating</label>
+        <health>190</health>
+        <depth>External</depth>
+        <hitbox><side>Back</side></hitbox>
+      </li>
+      <li>
+        <key>Upholstery</key>
+        <label>Upholstery</label>
+        <health>30</health>
+        <depth>Internal</depth>
+      </li>
+      <li>
+        <key>Dashboard</key>
+        <label>Dashboard</label>
+        <health>55</health>
+        <depth>Internal</depth>
+      </li>
+      <li>
+        <key>SteeringWheel</key>
+        <label>Steering wheel</label>
+        <health>55</health>
+        <depth>Internal</depth>
+      </li>
+      <li>
+        <key>Alternator</key>
+        <tags><li>RM_Inverter</li></tags>
+        <label>Alternator</label>
+        <health>65</health>
+        <depth>Internal</depth>
+      </li>
+      <li>
+        <key>Hood</key>
+        <tags><li>RM_CompositeArmorPlate</li></tags>
+        <label>Hood armor</label>
+        <health>45</health>
+        <depth>External</depth>
+      </li>
+      <li>
+        <key>Roof</key>
+        <tags><li>RM_CompositeArmorPlate</li></tags>
+        <label>Roof armor</label>
+        <health>140</health>
+        <depth>External</depth>
+        <hitWeight>10</hitWeight>
+        <armor>
+          <ArmorRating_Sharp>0.93</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.52</ArmorRating_Blunt>
+        </armor>
+      </li>
+      <li>
+        <key>PLCServoDrive</key><label>PLC servo drive</label>
+        <health>100</health><depth>Internal</depth><hitWeight>0.1</hitWeight>
+        <tags><li>RM_PLCServoDrive</li></tags>
+        <hitbox><cells><li>(0,0)</li></cells></hitbox>
+      </li>
+    </components>
+    <comps>
+      <li Class="RoadMovie.Integrations.CompProperties_PlcControl" />
+      <li Class="RoadMovie.Lighting.CompProperties_VehicleRoadLights">
+        <bodies>
+          <li>
+            <bodyPath>Things/Vehicles/FieldEquipment/RimTank/Body</bodyPath>
+            <optics>RM_RimTankLights</optics>
+            <lightFolder>Things/Vehicles/FieldEquipment/RimTank/Lights</lightFolder>
+          </li>
+        </bodies>
+      </li>
+      <li Class="Vehicles.CompProperties_FueledTravel">
+        <compClass>RimTankSprites.TeslaBattery</compClass>
+        <electricPowered>true</electricPowered>
+        <fuelConsumptionCondition>Moving</fuelConsumptionCondition>
+        <dischargeRate>0</dischargeRate>
+        <fuelIconPath>UI/Commands/DesirePower</fuelIconPath>
+        <fuelConsumptionRate>28</fuelConsumptionRate><fuelCapacity>80</fuelCapacity>
+      </li>
+      <li Class="Vehicles.CompProperties_VehicleTurrets">
+        <compClass>RimTankSprites.PerunMounts</compClass>
+      </li>
+      <li Class="Vehicles.CompProperties_UpgradeTree">
+        <def>RM_PerunUpgrades</def>
+      </li>
+    </comps>
+  </Vehicles.VehicleDef>
+  <Vehicles.VehicleBuildDef ParentName="RM_RoadCarBuild">
+    <defName>RM_Perun_Blueprint</defName>
+    <label>Perun</label>
+    <description>A Perun can be obtained by restoring its wreck with Vanilla Vehicles Expanded. Its standard 90 mm cannon and roof-mounted machine gun can be replaced in the Upgrades tab.</description>
+    <placeWorkers><li>RoadMovie.PlaceWorker_RestorationOnly</li></placeWorkers>
+    <costList Inherit="False">
+      <Steel>400</Steel>
+      <ComponentIndustrial>14</ComponentIndustrial>
+      <Silver>8</Silver>
+      <RM_MotorWheel>6</RM_MotorWheel>
+      <RM_PLCServoDrive>1</RM_PLCServoDrive><ReinforcedBarrel>1</ReinforcedBarrel>
+    </costList>
+    <thingToSpawn>RM_Perun</thingToSpawn>
+    <size>(4,5)</size>
+    <graphicData>
+      <texPath>Things/Vehicles/FieldEquipment/RimTank/Body</texPath>
+      <drawSize>(4.0625,6.25)</drawSize>
+    </graphicData>
+  </Vehicles.VehicleBuildDef>
+</Defs>
