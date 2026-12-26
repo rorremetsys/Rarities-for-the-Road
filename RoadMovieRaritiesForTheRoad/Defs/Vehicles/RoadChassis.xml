@@ -368,8 +368,8 @@
       <ComponentWheelTire>4</ComponentWheelTire>
       <ComponentFuelTank>1</ComponentFuelTank>
       <ComponentTransmission>1</ComponentTransmission>
-      <Steel>370</Steel>
-      <ComponentIndustrial>12</ComponentIndustrial>
+      <Steel>430</Steel>
+      <ComponentIndustrial>14</ComponentIndustrial>
       <Silver>4</Silver>
     </costList>
     <constructionSkillPrerequisite>6</constructionSkillPrerequisite>

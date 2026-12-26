@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <RM_QuadroUpgrades.nodes.0.label>Корд</RM_QuadroUpgrades.nodes.0.label>
-  <RM_QuadroUpgrades.nodes.0.description>Крупнокалиберный пулемёт. Можно стрелять в движении, но попасть в цель будет труднее. Необходим стрелок.</RM_QuadroUpgrades.nodes.0.description>
+  <RM_QuadroUpgrades.nodes.0.description>Крупнокалиберный пулемёт требует стрелка. В движении точность ниже.</RM_QuadroUpgrades.nodes.0.description>
   <RM_QuadroUpgrades.nodes.0.upgrades.0.roles.0.label>стрелок</RM_QuadroUpgrades.nodes.0.upgrades.0.roles.0.label>
   <RM_QuadroUpgrades.nodes.1.label>Карл Густав</RM_QuadroUpgrades.nodes.1.label>
-  <RM_QuadroUpgrades.nodes.1.description>Безоткатное орудие. Требует остановки для выстрела. Необходим стрелок.</RM_QuadroUpgrades.nodes.1.description>
+  <RM_QuadroUpgrades.nodes.1.description>Стрелок может вести огонь из безоткатного орудия только с места.</RM_QuadroUpgrades.nodes.1.description>
   <RM_QuadroUpgrades.nodes.1.upgrades.0.roles.0.label>стрелок</RM_QuadroUpgrades.nodes.1.upgrades.0.roles.0.label>
   <RM_QuadroUpgrades.nodes.2.label>ПТУР Фагот</RM_QuadroUpgrades.nodes.2.label>
-  <RM_QuadroUpgrades.nodes.2.description>ПТУР. Требует остановки для выстрела. Эффективен против одиночных бронированных целей. Ракета сопровождает цель, пока оператор может её видеть. Необходим стрелок.</RM_QuadroUpgrades.nodes.2.description>
+  <RM_QuadroUpgrades.nodes.2.description>Пуск ПТУР только с места. Стрелок должен видеть цель до попадания.</RM_QuadroUpgrades.nodes.2.description>
   <RM_QuadroUpgrades.nodes.2.upgrades.0.roles.0.label>стрелок</RM_QuadroUpgrades.nodes.2.upgrades.0.roles.0.label>
 </LanguageData>

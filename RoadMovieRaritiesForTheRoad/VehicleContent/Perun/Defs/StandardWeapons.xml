@@ -15,7 +15,7 @@
   <Vehicles.VehicleTurretDef ParentName="RM_WerebullMachineGun">
     <defName>RM_PerunRoofMG</defName>
     <label>roof-mounted machine gun</label>
-    <description>The gunner aims this machine gun independently of the main gun. A colonist reloads its 200-round belt from outside the tank.</description>
+    <description>The gunner aims independently of the main gun. The 200-round belt must be changed from outside.</description>
     <restrictionType>RimTankSprites.PerunBearing</restrictionType>
     <modExtensions><li Class="RoadMovie.Integrations.VehicleBeltFeed"><loader>External</loader><gunnerRole>gunner</gunnerRole></li></modExtensions>
   </Vehicles.VehicleTurretDef>

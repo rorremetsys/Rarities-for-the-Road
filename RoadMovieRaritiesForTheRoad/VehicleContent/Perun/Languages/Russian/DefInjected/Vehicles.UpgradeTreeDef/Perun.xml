@@ -2,11 +2,11 @@
 <LanguageData>
   <RM_PerunUpgrades.label>вооружение Перуна</RM_PerunUpgrades.label>
   <RM_PerunUpgrades.nodes.0.label>Башня с РЛС</RM_PerunUpgrades.nodes.0.label>
-  <RM_PerunUpgrades.nodes.0.description>Шанс перехвата ракетой возрастает с 60% до 80%, автопушкой точечной обороны — с 15% до 30% за выстрел. Для автопушки Секира доступен режим ПВО, позволяющий атаковать воздушные цели. Грозовая Пушка с этой башней работает только от батареи.</RM_PerunUpgrades.nodes.0.description>
+  <RM_PerunUpgrades.nodes.0.description>С РЛС шанс перехвата возрастает до 80% за пуск ракеты и 30% за выстрел автопушки точечной обороны. «Секира Перуна» получает режим ПВО. Грозовая Пушка работает только от батареи.</RM_PerunUpgrades.nodes.0.description>
   <RM_PerunUpgrades.nodes.1.label>Башня Теслы</RM_PerunUpgrades.nodes.1.label>
-  <RM_PerunUpgrades.nodes.1.description>Хромированная сфера притягивает молнии и преобразует их энергию в полезную. При полной батарее следующий удар молнии заряжает турбо-батарею, накапливая до пяти Стрел Перуна, выпускаемых Грозовой Пушкой. Сфера рассеивает избыток энергии от попаданий энергетическим оружием и сохраняет поглощение 25% энергетического урона даже при полной батарее. Стрелы Перуна дают только молнии.</RM_PerunUpgrades.nodes.1.description>
+  <RM_PerunUpgrades.nodes.1.description>Хромированная сфера притягивает молнии и заряжает батарею. При полной батарее каждая молния даёт одну «Стрелу Перуна» для Грозовой Пушки. Запас — до пяти стрел. Сфера поглощает 25% энергетического урона даже при полной батарее.</RM_PerunUpgrades.nodes.1.description>
   <RM_PerunUpgrades.nodes.2.label>Автопушка 30-мм Секира Перуна</RM_PerunUpgrades.nodes.2.label>
-  <RM_PerunUpgrades.nodes.2.description>Секира может быть установлена на любую башню. С башней РЛС автопушку можно перевести в режим ПВО с автоматическим перехватом воздушных целей.</RM_PerunUpgrades.nodes.2.description>
+  <RM_PerunUpgrades.nodes.2.description>Подходит для любой башни. С РЛС «Секира Перуна» может автоматически поражать воздушные цели.</RM_PerunUpgrades.nodes.2.description>
   <RM_PerunUpgrades.nodes.3.label>Грозовая Пушка</RM_PerunUpgrades.nodes.3.label>
   <RM_PerunUpgrades.nodes.3.description>Грозовая Пушка работает на всех трёх башнях, но для генерации Стрел Перуна нужна башня Теслы.</RM_PerunUpgrades.nodes.3.description>
   <RM_PerunUpgrades.nodes.4.label>Четырёхствольная автопушка</RM_PerunUpgrades.nodes.4.label>
@@ -14,11 +14,13 @@
   <RM_PerunUpgrades.nodes.5.label>Ракеты-перехватчики</RM_PerunUpgrades.nodes.5.label>
   <RM_PerunUpgrades.nodes.5.description>Перехватывает ракеты, мины, капсулы и летательные аппараты. Шанс попадания за пуск 60%, с РЛС 80%.</RM_PerunUpgrades.nodes.5.description>
   <RM_PerunUpgrades.nodes.6.label>Дымовые гранатомёты</RM_PerunUpgrades.nodes.6.label>
-  <RM_PerunUpgrades.nodes.6.description>Подходят к любой башне. Каждый из трёх парных залпов создаёт неподвижную дымовую завесу примерно на минуту и сбивает наведение подлетающих ракет.</RM_PerunUpgrades.nodes.6.description>
+  <RM_PerunUpgrades.nodes.6.description>Подходят для любой башни. Каждый из трёх парных залпов сбивает наведение ракет и ставит дымовую завесу примерно на минуту.</RM_PerunUpgrades.nodes.6.description>
   <RM_PerunUpgrades.nodes.7.label>штатная башня</RM_PerunUpgrades.nodes.7.label>
   <RM_PerunUpgrades.nodes.7.description>Универсальная башня для любого из основных и крышных орудий «Перуна».</RM_PerunUpgrades.nodes.7.description>
   <RM_PerunUpgrades.nodes.8.label>90-мм пушка</RM_PerunUpgrades.nodes.8.label>
-  <RM_PerunUpgrades.nodes.8.description>Та же 90-мм пушка, что и на САУ Bullfrog. Автомат заряжания берёт снаряды из грузового отсека танка.</RM_PerunUpgrades.nodes.8.description>
+  <RM_PerunUpgrades.nodes.8.description>Автомат заряжания берёт 90-мм снаряды из грузового отсека танка.</RM_PerunUpgrades.nodes.8.description>
   <RM_PerunUpgrades.nodes.9.label>турельный пулемёт</RM_PerunUpgrades.nodes.9.label>
-  <RM_PerunUpgrades.nodes.9.description>Стрелок может наводить пулемёт независимо от основной пушки. Чтобы сменить ленту на 200 патронов, колонисту нужно подойти к танку снаружи.</RM_PerunUpgrades.nodes.9.description>
+  <RM_PerunUpgrades.nodes.9.description>Стрелок наводит пулемёт независимо от пушки. Ленту на 200 патронов меняют снаружи танка.</RM_PerunUpgrades.nodes.9.description>
+  <RM_PerunUpgrades.nodes.10.label>Крупнокалиберный пулемёт</RM_PerunUpgrades.nodes.10.label>
+  <RM_PerunUpgrades.nodes.10.description>Стрелок меняет ленту на 50 патронов из боезапаса машины.</RM_PerunUpgrades.nodes.10.description>
 </LanguageData>

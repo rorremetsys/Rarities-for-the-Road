@@ -4,4 +4,13 @@
   <RM_SpriteBuggy.description>Открытый двухместный багги, построенный местными механиками-умельцами с нуля. Имеет фаркоп и может тянуть легковой прицеп. Популярен у дорожных банд.</RM_SpriteBuggy.description>
   <RM_SpriteBuggy.properties.roles.0.label>водитель</RM_SpriteBuggy.properties.roles.0.label>
   <RM_SpriteBuggy.properties.roles.1.label>пассажир</RM_SpriteBuggy.properties.roles.1.label>
+  <RM_SpriteBuggy.components.0.label>двигатель</RM_SpriteBuggy.components.0.label>
+  <RM_SpriteBuggy.components.7.label>задняя левая подвеска</RM_SpriteBuggy.components.7.label>
+  <RM_SpriteBuggy.components.8.label>задняя правая подвеска</RM_SpriteBuggy.components.8.label>
+  <RM_SpriteBuggy.components.9.label>коробка передач</RM_SpriteBuggy.components.9.label>
+  <RM_SpriteBuggy.components.12.label>бак химтоплива</RM_SpriteBuggy.components.12.label>
+  <RM_SpriteBuggy.components.15.label>обивка</RM_SpriteBuggy.components.15.label>
+  <RM_SpriteBuggy.components.16.label>приборная панель</RM_SpriteBuggy.components.16.label>
+  <RM_SpriteBuggy.components.17.label>рулевое управление</RM_SpriteBuggy.components.17.label>
+  <RM_SpriteBuggy.components.18.label>генератор</RM_SpriteBuggy.components.18.label>
 </LanguageData>

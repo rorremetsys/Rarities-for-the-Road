@@ -3,13 +3,17 @@
   <name>Road Movie: Rarities for the Road</name>
   <author>Korvet</author>
   <packageId>Korvet.RoadMovie.RaritiesForTheRoad</packageId>
-  <modVersion>0.1.0</modVersion>
+  <modVersion>0.1.1</modVersion>
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
-  <description>Nineteen vehicles and trailers for Vehicle Framework. Use this pack on its own or alongside Road Movie. Ride an Angel or Akira, take a Ferret off road, haul cargo and fuel with a Werebull, or carry passengers in a Pazik or a five-axle Michel. The pack also includes the Brubacker, the Quadro, civilian and police versions of the Stallion and Ashigaru, both Bullfrog variants, three trailers, upgrades, lights, spare parts and ammunition. Choose from Blue Splinter, Chaos Pattern and Pimped Leopard paint schemes. On police vehicles, you can paint the body and stripes separately. The Predator launcher fires eight standard rocket types. Biotech adds a tox gas rocket and Anomaly adds a deadlife dust rocket.
+  <description>16 vehicles and 3 trailers for Vehicle Framework. Alternate chassis, armor, weapons, ammunition, spare parts, lights and camouflage.
 
-Look for a Perun or Predator wreck on your starting map, even without Ideology. With Ideology, you can also find these wrecks among ancient junk on other maps. Each map starts with at most one of the two wrecks. Vanilla Vehicles Expanded lets you restore them on site. Neither vehicle can be built from scratch.</description>
+Two ancient wrecks to restore with Vanilla Vehicles Expanded — the Predator APC and the Perun light tank.
+
+16 машин и 3 прицепа для Vehicle Framework. Сменные шасси, броня, оружие, боеприпасы, запчасти, освещение и камуфляжи.
+
+Два древних остова для восстановления с Vanilla Vehicles Expanded — БТР «Хищник» и лёгкий танк «Перун».</description>
   <modDependencies>
     <li>
       <packageId>ludeon.rimworld.odyssey</packageId>

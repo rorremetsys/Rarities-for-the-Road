@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <RM_BuggyCageSpace>Мест занято в клетке: {0} из {1}</RM_BuggyCageSpace>
-  <RM_BuggyCageFull>Для этой загрузки мало места. В клетке занято {0} из {1} мест. Уменьшите заказ или высадите кого-нибудь.</RM_BuggyCageFull>
+  <RM_BuggyCageFull>В клетке занято {0} из {1} мест. Сократите заказ или освободите место.</RM_BuggyCageFull>
   <RM_TrailerRemoveTurretFirst>Перед снятием бронированного фургона демонтируйте турель.</RM_TrailerRemoveTurretFirst>
   <RM_TrailerClearCage>Перед демонтажем клетки высадите обитателей и отмените оставшиеся приказы на их погрузку.</RM_TrailerClearCage>
   <RM_TrailerClearGunner>Перед демонтажем турели высадите стрелка и отмените приказ на посадку в турель.</RM_TrailerClearGunner>
   <RM_TrailerCageNoFreight>В клетке можно перевозить только людей и животных.</RM_TrailerCageNoFreight>
   <RM_TrailerClearFreight>Перед установкой клетки выгрузите вещи и отмените оставшиеся приказы на их погрузку.</RM_TrailerClearFreight>
-  <RM_TrailerSeatsFull>В прицепе {1} мест, на борту уже {0} человек. Освободите место или отмените приказ на посадку.</RM_TrailerSeatsFull>
+  <RM_TrailerSeatsFull>В прицепе занято {0} из {1} мест. Освободите место или отмените посадку.</RM_TrailerSeatsFull>
   <RM_TrailerClearSeats>Перед снятием кузова высадите пассажиров и отмените оставшиеся приказы на их посадку и погрузку.</RM_TrailerClearSeats>
   <RM_TrailerFreeGunnerSeat>Для установки турели освободите одно пассажирское место и отмените приказ на его занятие.</RM_TrailerFreeGunnerSeat>
-  <RM_TrailerFreightLimit>Этот кузов вмещает {0} кг груза. Выгрузите лишнее или сократите заказ на погрузку.</RM_TrailerFreightLimit>
+  <RM_TrailerFreightLimit>Грузоподъёмность — {0} кг. Выгрузите лишнее или сократите заказ.</RM_TrailerFreightLimit>
 </LanguageData>

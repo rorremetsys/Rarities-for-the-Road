@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <RM_VehicleBeaconSwitch>Emergency lights</RM_VehicleBeaconSwitch>
-  <RM_VehicleBeaconDesc>Switch the red and blue emergency lights on or off. They light up the surroundings while parked or driving.</RM_VehicleBeaconDesc>
+  <RM_VehicleBeaconDesc>The red and blue lights illuminate the area while parked or moving.</RM_VehicleBeaconDesc>
 </LanguageData>

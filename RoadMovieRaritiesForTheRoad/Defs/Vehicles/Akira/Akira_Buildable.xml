@@ -25,10 +25,9 @@
       <EngineLight>1</EngineLight>
       <ComponentWheelTire>2</ComponentWheelTire>
       <ComponentFuelTank>1</ComponentFuelTank>
-      <Steel>210</Steel>
-      <ComponentIndustrial>4</ComponentIndustrial>
+      <Steel>255</Steel>
+      <ComponentIndustrial>5</ComponentIndustrial>
       <Silver>2</Silver>
-      <Gold>30</Gold>
     </costList>
     <soundImpactDefault>BulletImpact_Metal</soundImpactDefault>
     <thingToSpawn>RM_Akira</thingToSpawn>

@@ -2,7 +2,7 @@
 <Defs>
   <Vehicles.VehicleDef Name="RM_StallionArtBase" ParentName="RM_RoadCar" Abstract="True">
     <enabled>Everyone</enabled>
-    <statBases><MarketValue>2600</MarketValue></statBases>
+    <statBases><MarketValue>2800</MarketValue></statBases>
     <vehicleStats>
       <Mass>180</Mass>
       <MoveSpeed>15.2</MoveSpeed>

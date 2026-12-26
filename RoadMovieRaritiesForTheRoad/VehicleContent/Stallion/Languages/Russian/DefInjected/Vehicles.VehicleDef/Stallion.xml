@@ -4,4 +4,22 @@
   <RM_Stallion.description>Двухдверный фастбэк. На шасси Большак у машины увеличены задние колёса и выведен выхлоп вдоль бортов.</RM_Stallion.description>
   <RM_StallionPolice.label>полицейский Жеребец</RM_StallionPolice.label>
   <RM_StallionPolice.description>Двухдверный полицейский фастбэк с парными продольными полосами. На шасси Большак у машины увеличены задние колёса и выведен выхлоп вдоль бортов.</RM_StallionPolice.description>
+  <RM_Stallion.components.0.label>двигатель</RM_Stallion.components.0.label>
+  <RM_Stallion.components.7.label>задняя левая подвеска</RM_Stallion.components.7.label>
+  <RM_Stallion.components.8.label>задняя правая подвеска</RM_Stallion.components.8.label>
+  <RM_Stallion.components.9.label>коробка передач</RM_Stallion.components.9.label>
+  <RM_Stallion.components.12.label>бак химтоплива</RM_Stallion.components.12.label>
+  <RM_Stallion.components.15.label>обивка</RM_Stallion.components.15.label>
+  <RM_Stallion.components.16.label>приборная панель</RM_Stallion.components.16.label>
+  <RM_Stallion.components.17.label>рулевое управление</RM_Stallion.components.17.label>
+  <RM_Stallion.components.18.label>генератор</RM_Stallion.components.18.label>
+  <RM_StallionPolice.components.0.label>двигатель</RM_StallionPolice.components.0.label>
+  <RM_StallionPolice.components.7.label>задняя левая подвеска</RM_StallionPolice.components.7.label>
+  <RM_StallionPolice.components.8.label>задняя правая подвеска</RM_StallionPolice.components.8.label>
+  <RM_StallionPolice.components.9.label>коробка передач</RM_StallionPolice.components.9.label>
+  <RM_StallionPolice.components.12.label>бак химтоплива</RM_StallionPolice.components.12.label>
+  <RM_StallionPolice.components.15.label>обивка</RM_StallionPolice.components.15.label>
+  <RM_StallionPolice.components.16.label>приборная панель</RM_StallionPolice.components.16.label>
+  <RM_StallionPolice.components.17.label>рулевое управление</RM_StallionPolice.components.17.label>
+  <RM_StallionPolice.components.18.label>генератор</RM_StallionPolice.components.18.label>
 </LanguageData>

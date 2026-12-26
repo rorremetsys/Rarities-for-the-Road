@@ -82,7 +82,7 @@
         <key>RM_WerebullRefrigerator</key>
         <researchPrerequisites><li>AirConditioning</li></researchPrerequisites>
         <label>cargo refrigeration</label>
-        <description>Install a refrigeration unit and snowflake markings. Switch it on at the Werebull to stop spoilage in this trailer. It uses 12 chemfuel per day from the tractor, even when parked. It stops when unhitched or out of fuel.</description>
+        <description>Switch on cooling from the Werebull to prevent spoilage. It uses 12 chemfuel per day even when parked and stops when unhitched or out of fuel.</description>
         <icon>UI/Werebull/RefrigerationUpgrade</icon>
         <gridCoordinate>(6,6)</gridCoordinate>
         <work>600</work>

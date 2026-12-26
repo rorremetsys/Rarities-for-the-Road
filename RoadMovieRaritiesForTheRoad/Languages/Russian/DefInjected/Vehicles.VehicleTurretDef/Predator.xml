@@ -13,6 +13,6 @@
   <RM_PredatorDorsalTurretExpanded.description>Кормовой стрелок управляет двуствольной 30-мм автопушкой.</RM_PredatorDorsalTurretExpanded.description>
   <RM_PredatorDorsalTurretExpanded.fireModes.0.label>поочерёдный огонь</RM_PredatorDorsalTurretExpanded.fireModes.0.label>
   <RM_PredatorPlasmaLanceTurret.label>Плазменное Копьё</RM_PredatorPlasmaLanceTurret.label>
-  <RM_PredatorPlasmaLanceTurret.description>Кормовой стрелок заряжает копьё 1,5 секунды. Быстрый сгусток плазмы испаряет ткани при попадании и создаёт тепловую волну. Жар может поджечь живых существ и горючие предметы, в том числе зацепить союзников. Охлаждение занимает 3 секунды. Каждый выстрел расходует единицу заряда батареи машины. Не менее 20% остаётся на движение.</RM_PredatorPlasmaLanceTurret.description>
+  <RM_PredatorPlasmaLanceTurret.description>Кормовой стрелок заряжает копьё 1,5 секунды. Охлаждение занимает 3 секунды. Вспышка плазмы может поджечь союзников и горючие предметы. Выстрел расходует единицу заряда. Последние 20% остаются на движение.</RM_PredatorPlasmaLanceTurret.description>
   <RM_PredatorPlasmaLanceTurret.fireModes.0.label>одиночный импульс</RM_PredatorPlasmaLanceTurret.fireModes.0.label>
 </LanguageData>

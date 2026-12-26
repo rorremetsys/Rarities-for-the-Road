@@ -11,10 +11,10 @@
   <RM_PerunQuad.description>Перехватывает вражеские ракеты, миномётные мины, десантные капсулы и летательные аппараты.</RM_PerunQuad.description>
   <RM_PerunQuad.fireModes.0.label>очередь</RM_PerunQuad.fireModes.0.label>
   <RM_PerunRadarHousing.label>Башня с РЛС</RM_PerunRadarHousing.label>
-  <RM_PerunRadarHousing.description>Шанс перехвата ракетой возрастает с 60% до 80%, автопушкой точечной обороны — с 15% до 30% за выстрел. Для автопушки Секира доступен режим ПВО, позволяющий атаковать воздушные цели. Грозовая Пушка с этой башней работает только от батареи.</RM_PerunRadarHousing.description>
+  <RM_PerunRadarHousing.description>С РЛС шанс перехвата возрастает до 80% за пуск ракеты и 30% за выстрел автопушки точечной обороны. «Секира Перуна» получает режим ПВО. Грозовая Пушка работает только от батареи.</RM_PerunRadarHousing.description>
   <RM_PerunRadarHousing.fireModes.0.label>ожидание</RM_PerunRadarHousing.fireModes.0.label>
   <RM_PerunTeslaHousing.label>Башня Теслы</RM_PerunTeslaHousing.label>
-  <RM_PerunTeslaHousing.description>Хромированная сфера притягивает молнии и преобразует их энергию в полезную. При полной батарее следующий удар молнии заряжает турбо-батарею, накапливая до пяти Стрел Перуна, выпускаемых Грозовой Пушкой. Сфера рассеивает избыток энергии от попаданий энергетическим оружием и сохраняет поглощение 25% энергетического урона даже при полной батарее. Стрелы Перуна дают только молнии.</RM_PerunTeslaHousing.description>
+  <RM_PerunTeslaHousing.description>Хромированная сфера притягивает молнии и заряжает батарею. При полной батарее каждая молния даёт одну «Стрелу Перуна» для Грозовой Пушки. Запас — до пяти стрел. Сфера поглощает 25% энергетического урона даже при полной батарее.</RM_PerunTeslaHousing.description>
   <RM_PerunTeslaHousing.fireModes.0.label>ожидание</RM_PerunTeslaHousing.fireModes.0.label>
-  <RM_RimTankRotary.description>Секира может быть установлена на любую башню. С башней РЛС автопушку можно перевести в режим ПВО с автоматическим перехватом воздушных целей.</RM_RimTankRotary.description>
+  <RM_RimTankRotary.description>Подходит для любой башни. С РЛС «Секира Перуна» может автоматически поражать воздушные цели.</RM_RimTankRotary.description>
 </LanguageData>

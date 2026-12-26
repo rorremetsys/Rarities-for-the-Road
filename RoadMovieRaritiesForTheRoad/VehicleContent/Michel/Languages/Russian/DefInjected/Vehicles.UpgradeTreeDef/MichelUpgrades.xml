@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <RM_MichelUpgrades.nodes.0.label>Багажник на крышу</RM_MichelUpgrades.nodes.0.label>
-  <RM_MichelUpgrades.nodes.0.description>Установить багажный бокс на крыше вместе с направляющими и креплениями. Увеличивает грузоподъёмность на 80 кг.</RM_MichelUpgrades.nodes.0.description>
+  <RM_MichelUpgrades.nodes.0.description>Багажный бокс на крыше увеличивает грузоподъёмность на 80 кг.</RM_MichelUpgrades.nodes.0.description>
   <RM_MichelUpgrades.nodes.1.label>Суперчарджер</RM_MichelUpgrades.nodes.1.label>
-  <RM_MichelUpgrades.nodes.1.description>Установить нагнетатель на капот. Максимальная скорость возрастает на 20%, ускорение на 60%, а расход топлива на 40%. С учётом дополнительного бонуса к скорости на карте мира в 20% караван движется на 44% быстрее.</RM_MichelUpgrades.nodes.1.description>
+  <RM_MichelUpgrades.nodes.1.description>Максимальная скорость растёт на 20%, ускорение на 60%, скорость каравана на 44%. Расход топлива увеличивается на 40%.</RM_MichelUpgrades.nodes.1.description>
 </LanguageData>

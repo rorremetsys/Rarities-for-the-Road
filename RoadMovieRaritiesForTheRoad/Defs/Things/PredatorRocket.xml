@@ -38,7 +38,7 @@
   <ThingDef ParentName="RM_PredatorAmmoBase">
     <defName>RM_PredatorRocketRound</defName>
     <label>M577 anti-tank guided missile</label>
-    <description>A red-banded HEAT missile for the M577 roof launcher. Select a vehicle or another visible target to track it in flight.</description>
+    <description>A HEAT missile that tracks a selected vehicle or other visible target in flight.</description>
     <graphicData><color>(241,59,48)</color></graphicData>
     <uiIconPath>Things/Projectile/Predator/RoundThermobaric</uiIconPath>
     <projectileWhenLoaded>RM_PredatorRocket</projectileWhenLoaded>
@@ -48,7 +48,7 @@
   <ThingDef ParentName="RM_PredatorAmmoBase">
     <defName>RM_PredatorClusterRound</defName>
     <label>M577 cluster rocket</label>
-    <description>A blue-banded rocket carrying a cluster of 12 high-explosive fragmentation bomblets.</description>
+    <description>Releases 12 high-explosive fragmentation bomblets.</description>
     <graphicData><color>(60,135,255)</color></graphicData>
     <uiIconPath>Things/Projectile/Predator/RoundCluster</uiIconPath>
     <projectileWhenLoaded>RM_PredatorClusterRocket</projectileWhenLoaded>
@@ -65,7 +65,7 @@
   <ThingDef ParentName="RM_PredatorAmmoBase">
     <defName>RM_PredatorThermobaricRound</defName>
     <label>M577 thermobaric rocket</label>
-    <description>A yellow-banded rocket. It deals the most damage at the center of the blast and can set the surrounding area on fire. Especially dangerous in enclosed spaces.</description>
+    <description>Deals the most damage at the blast center and can start fires. Especially dangerous indoors.</description>
     <graphicData><color>(255,215,45)</color></graphicData>
     <uiIconPath>Things/Projectile/Predator/RoundHE</uiIconPath>
     <projectileWhenLoaded>RM_PredatorThermobaricRocket</projectileWhenLoaded>

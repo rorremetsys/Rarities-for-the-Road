@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <RM_PredatorRocketRound.label>ПТУР M577</RM_PredatorRocketRound.label>
-  <RM_PredatorRocketRound.description>Противотанковая управляемая ракета с красным кольцом и кумулятивной боевой частью для крышной установки M577. В полёте сопровождает выбранную машину или другую видимую цель.</RM_PredatorRocketRound.description>
+  <RM_PredatorRocketRound.description>Кумулятивная ракета. В полёте сопровождает выбранную машину или другую видимую цель.</RM_PredatorRocketRound.description>
   <RM_PredatorClusterRound.label>кассетная ракета M577</RM_PredatorClusterRound.label>
-  <RM_PredatorClusterRound.description>Ракета с синим кольцом. Несёт кассету с 12 суббоеприпасами осколочно-фугасного типа.</RM_PredatorClusterRound.description>
+  <RM_PredatorClusterRound.description>Разбрасывает 12 осколочно-фугасных суббоеприпасов.</RM_PredatorClusterRound.description>
   <RM_PredatorThermobaricRound.label>ракета объёмного взрыва M577</RM_PredatorThermobaricRound.label>
-  <RM_PredatorThermobaricRound.description>Ракета с жёлтым кольцом. Наносит наибольший урон в центре и может поджечь местность. Особенно опасна для целей в закрытых помещениях.</RM_PredatorThermobaricRound.description>
+  <RM_PredatorThermobaricRound.description>Урон выше всего в центре взрыва. Может вызвать пожар. Особенно опасна в закрытых помещениях.</RM_PredatorThermobaricRound.description>
   <RM_PredatorRocket.label>ПТУР M577</RM_PredatorRocket.label>
   <RM_PredatorClusterRocket.label>кассетная ракета M577</RM_PredatorClusterRocket.label>
   <RM_PredatorThermobaricRocket.label>ракета объёмного взрыва M577</RM_PredatorThermobaricRocket.label>

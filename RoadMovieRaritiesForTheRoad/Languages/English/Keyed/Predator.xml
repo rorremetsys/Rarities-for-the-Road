@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <RM_PredatorStow>Stow aft turret</RM_PredatorStow>
-  <RM_PredatorStowTip>Turn the gun across the hull and lower it down the rear rails. Toggle again to return to ground fire.</RM_PredatorStowTip>
+  <RM_PredatorStowTip>Stow the turret. Toggle again to resume ground fire.</RM_PredatorStowTip>
   <RM_PredatorAA>Air defense</RM_PredatorAA>
   <RM_PredatorAATip>Switch the turret to air defense mode.\n\nAmmunition {0}/{1}\nRange {2} cells\nHit chance {3}%</RM_PredatorAATip>
   <RM_PredatorPlasmaNeedsCharge>Charge the Predator battery above its driving reserve to fire the Plasma Lance.</RM_PredatorPlasmaNeedsCharge>
-  <RM_PredatorPlasmaBattery>Predator battery charge. Each Plasma Lance shot draws 1 unit. The bottom 20% is reserved for driving.</RM_PredatorPlasmaBattery>
-  <RM_PredatorChooseRound>Select ammunition for the M577 roof launcher. The number shows how many rounds of each type are in the cargo bay.</RM_PredatorChooseRound>
+  <RM_PredatorPlasmaBattery>Each Plasma Lance shot uses 1 battery unit. The last 20% is reserved for driving.</RM_PredatorPlasmaBattery>
+  <RM_PredatorChooseRound>Choose an M577 rocket. Counts show how many of each type are in cargo.</RM_PredatorChooseRound>
   <RM_PredatorNeedRound>Load the selected round into the cargo bay ({0}).</RM_PredatorNeedRound>
   <RM_PredatorCancelExit>Cancel disembarkation</RM_PredatorCancelExit>
   <RM_PredatorCancelExitDesc>Keep the passengers aboard and close the troop door.</RM_PredatorCancelExitDesc>
   <RM_PredatorLaunch>Launch one rocket</RM_PredatorLaunch>
-  <RM_PredatorLaunchDesc>Choose a target at least 60 cells from the center of the vehicle. The aft gunner raises the launcher to 40° and fires the loaded rocket. After one second the launcher starts to retract. The loader takes one selected rocket from cargo after 24 seconds.</RM_PredatorLaunchDesc>
+  <RM_PredatorLaunchDesc>Choose a target at least 60 cells from the vehicle’s center. The aft gunner fires the loaded rocket. After 24 seconds, the launcher reloads the selected type from cargo.</RM_PredatorLaunchDesc>
   <RM_PredatorCancelLaunch>Cancel launch</RM_PredatorCancelLaunch>
   <RM_PredatorCancelLaunchDesc>Retract the launcher and keep the round in cargo.</RM_PredatorCancelLaunchDesc>
   <RM_PredatorNeedGunner>The aft gunner must be aboard.</RM_PredatorNeedGunner>

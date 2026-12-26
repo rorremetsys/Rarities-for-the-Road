@@ -3,4 +3,12 @@
   <RM_MGSUpgrades.nodes.0.label>Дополнительная броня</RM_MGSUpgrades.nodes.0.label>
   <RM_MGSUpgrades.label>САУ Жабык</RM_MGSUpgrades.label>
   <RM_MGSUpgrades.nodes.0.description>Защитить лоб, борта и все четыре мотор-колеса сопел съёмными бронепластинами.</RM_MGSUpgrades.nodes.0.description>
+  <RM_MGSUpgrades.nodes.1.label>Турельный пулемёт</RM_MGSUpgrades.nodes.1.label>
+  <RM_MGSUpgrades.nodes.1.description>Стрелок наводит пулемёт независимо от пушки. Ленту на 200 патронов меняют снаружи машины.</RM_MGSUpgrades.nodes.1.description>
+  <RM_MGSUpgrades.nodes.2.label>Крупнокалиберный пулемёт</RM_MGSUpgrades.nodes.2.label>
+  <RM_MGSUpgrades.nodes.2.description>Стрелок меняет ленту на 50 патронов из боезапаса машины.</RM_MGSUpgrades.nodes.2.description>
+  <RM_MGSUpgrades.nodes.3.label>Четырёхствольная автопушка</RM_MGSUpgrades.nodes.3.label>
+  <RM_MGSUpgrades.nodes.3.description>Перехватывает ракеты, мины, капсулы и летательные аппараты. Шанс попадания за выстрел 15%.</RM_MGSUpgrades.nodes.3.description>
+  <RM_MGSUpgrades.nodes.4.label>Ракеты-перехватчики</RM_MGSUpgrades.nodes.4.label>
+  <RM_MGSUpgrades.nodes.4.description>Перехватывает ракеты, мины, капсулы и летательные аппараты. Шанс попадания за пуск 60%.</RM_MGSUpgrades.nodes.4.description>
 </LanguageData>

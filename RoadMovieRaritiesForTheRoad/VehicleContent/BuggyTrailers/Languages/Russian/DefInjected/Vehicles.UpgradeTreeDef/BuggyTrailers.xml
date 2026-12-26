@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <RM_BuggyTrailerUpgrades.nodes.0.label>Брезентовый тент</RM_BuggyTrailerUpgrades.nodes.0.label>
-  <RM_BuggyTrailerUpgrades.nodes.0.description>Натянуть тент над восьмиместным кузовом. Грузоподъёмность до 300 кг. Брезент не защищает пассажиров от обстрела, но и не даёт их выцеливать.</RM_BuggyTrailerUpgrades.nodes.0.description>
+  <RM_BuggyTrailerUpgrades.nodes.0.description>Восемь мест и до 300 кг груза. Тент мешает целиться в пассажиров, но пропускает пули.</RM_BuggyTrailerUpgrades.nodes.0.description>
   <RM_BuggyTrailerUpgrades.nodes.1.label>Ящики под брезентом</RM_BuggyTrailerUpgrades.nodes.1.label>
-  <RM_BuggyTrailerUpgrades.nodes.1.description>Закрепить ящики для грузов под брезентом. Грузоподъёмность до 600 кг.</RM_BuggyTrailerUpgrades.nodes.1.description>
+  <RM_BuggyTrailerUpgrades.nodes.1.description>Ящики под тентом вмещают до 600 кг груза.</RM_BuggyTrailerUpgrades.nodes.1.description>
   <RM_BuggyTrailerUpgrades.nodes.2.label>Клетка</RM_BuggyTrailerUpgrades.nodes.2.label>
   <RM_BuggyTrailerUpgrades.nodes.2.description>Установить прочную железную клетку. Переноска для вашего слона или десяти друзей вашей колонии. Вступать в бой внутри неё опасно для жизни.</RM_BuggyTrailerUpgrades.nodes.2.description>
   <RM_BuggyTrailerUpgrades.nodes.2.upgrades.0.roles.0.label>передняя секция клетки</RM_BuggyTrailerUpgrades.nodes.2.upgrades.0.roles.0.label>
@@ -13,9 +13,9 @@
   <RM_BuggyTrailerUpgrades.nodes.3.upgrades.0.roles.0.label>передняя секция клетки</RM_BuggyTrailerUpgrades.nodes.3.upgrades.0.roles.0.label>
   <RM_BuggyTrailerUpgrades.nodes.3.upgrades.0.roles.1.label>задняя секция клетки</RM_BuggyTrailerUpgrades.nodes.3.upgrades.0.roles.1.label>
   <RM_BuggyTrailerUpgrades.nodes.4.label>Бронированный трейлер</RM_BuggyTrailerUpgrades.nodes.4.label>
-  <RM_BuggyTrailerUpgrades.nodes.4.description>Установить бронированный трейлер на восемь человек и 180 кг груза. Броня корпуса защищает пассажиров. Если установить на крышу турель, то одно из восьми мест займёт стрелок.</RM_BuggyTrailerUpgrades.nodes.4.description>
+  <RM_BuggyTrailerUpgrades.nodes.4.description>Бронированный кузов на восемь человек и 180 кг груза. С турелью одно место занимает стрелок.</RM_BuggyTrailerUpgrades.nodes.4.description>
   <RM_BuggyTrailerUpgrades.nodes.5.label>Рейдерский бронированный трейлер</RM_BuggyTrailerUpgrades.nodes.5.label>
-  <RM_BuggyTrailerUpgrades.nodes.5.description>Установить брутальный бронированный трейлер на восемь человек и 180 кг груза. Броня корпуса защищает пассажиров. Если установить на крышу турель, то одно из восьми мест займёт стрелок. Требуется стиль Spikecore колонии.</RM_BuggyTrailerUpgrades.nodes.5.description>
+  <RM_BuggyTrailerUpgrades.nodes.5.description>Бронированный кузов на восемь человек и 180 кг груза. С турелью одно место занимает стрелок. Требуется стиль Spikecore.</RM_BuggyTrailerUpgrades.nodes.5.description>
   <RM_BuggyTrailerUpgrades.nodes.6.label>Турель</RM_BuggyTrailerUpgrades.nodes.6.label>
   <RM_BuggyTrailerUpgrades.nodes.6.description>Установить поворотную турель с пулемётом и одним местом стрелка.</RM_BuggyTrailerUpgrades.nodes.6.description>
   <RM_BuggyTrailerUpgrades.nodes.6.upgrades.0.roles.0.label>стрелок башни</RM_BuggyTrailerUpgrades.nodes.6.upgrades.0.roles.0.label>
@@ -28,7 +28,7 @@
   <RM_BuggyTrailerUpgrades.nodes.4.upgrades.0.roles.0.label>пассажир</RM_BuggyTrailerUpgrades.nodes.4.upgrades.0.roles.0.label>
   <RM_BuggyTrailerUpgrades.nodes.5.upgrades.0.roles.0.label>пассажир</RM_BuggyTrailerUpgrades.nodes.5.upgrades.0.roles.0.label>
   <RM_BuggyTrailerUpgrades.nodes.8.label>Химтопливный генератор</RM_BuggyTrailerUpgrades.nodes.8.label>
-  <RM_BuggyTrailerUpgrades.nodes.8.description>Установить вместо грузового кузова генератор мощностью 2 000 Вт. Отцепите прицеп рядом с электрокабелем и запустите генератор. При сцепке генератор заглохнет.</RM_BuggyTrailerUpgrades.nodes.8.description>
+  <RM_BuggyTrailerUpgrades.nodes.8.description>Генератор на 2 000 Вт заменяет кузов. Для запуска отцепите прицеп рядом с кабелем. При сцепке генератор глохнет.</RM_BuggyTrailerUpgrades.nodes.8.description>
   <RM_BuggyTrailerUpgrades.nodes.9.label>Полевая кухня</RM_BuggyTrailerUpgrades.nodes.9.label>
-  <RM_BuggyTrailerUpgrades.nodes.9.description>Установить полевую кухню на дровах с отсеком на 100 кг продуктов, топлива или другого груза. Перед готовкой отцепите прицеп и выгрузите ингредиенты. При сцепке готовка остановится. Груз, задания и запас дров сохранятся.</RM_BuggyTrailerUpgrades.nodes.9.description>
+  <RM_BuggyTrailerUpgrades.nodes.9.description>Полевая кухня на дровах вмещает 100 кг груза. Перед готовкой отцепите прицеп и выгрузите продукты. При сцепке готовка остановится, а груз, задания и дрова сохранятся.</RM_BuggyTrailerUpgrades.nodes.9.description>
 </LanguageData>

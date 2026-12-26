@@ -5,6 +5,6 @@
   <RM_RestoreVehicleWreckCancel>Cancel restoration</RM_RestoreVehicleWreckCancel>
   <RM_RestoreVehicleWreckCancelDesc>Remove the restoration order and leave the wreck in place.</RM_RestoreVehicleWreckCancelDesc>
   <RM_RestoreVehicleWreckDeconstruction>Cancel the deconstruction order first.</RM_RestoreVehicleWreckDeconstruction>
-  <RM_RestoreVehicleWreckFailed>Construction failed. The wreck can be restored again.</RM_RestoreVehicleWreckFailed>
-  <RM_RestoreVehicleWreckRequired>This vehicle requires a matching wreck. Select the wreck and order restoration.</RM_RestoreVehicleWreckRequired>
+  <RM_RestoreVehicleWreckFailed>Restoration failed. You can try again.</RM_RestoreVehicleWreckFailed>
+  <RM_RestoreVehicleWreckRequired>Select a matching wreck and order restoration.</RM_RestoreVehicleWreckRequired>
 </LanguageData>

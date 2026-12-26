@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <RM_PredatorIncendiaryRound.label>зажигательная ракета M577</RM_PredatorIncendiaryRound.label>
-  <RM_PredatorIncendiaryRound.description>Ракета с оранжевой полосой. При попадании разбрасывает горящее топливо и вызывает пожары.</RM_PredatorIncendiaryRound.description>
+  <RM_PredatorIncendiaryRound.description>При попадании разбрасывает горящее топливо.</RM_PredatorIncendiaryRound.description>
   <RM_PredatorIncendiaryRocket.label>зажигательная ракета M577</RM_PredatorIncendiaryRocket.label>
   <RM_PredatorEMPRound.label>ЭМИ-ракета M577</RM_PredatorEMPRound.label>
-  <RM_PredatorEMPRound.description>Ракета со стальной синей полосой. Оглушает механоидов и выводит из строя уязвимую электронику.</RM_PredatorEMPRound.description>
+  <RM_PredatorEMPRound.description>Оглушает механоидов и выводит из строя уязвимую электронику.</RM_PredatorEMPRound.description>
   <RM_PredatorEMPRocket.label>ЭМИ-ракета M577</RM_PredatorEMPRocket.label>
   <RM_PredatorSmokeRound.label>дымовая ракета M577</RM_PredatorSmokeRound.label>
-  <RM_PredatorSmokeRound.description>Ракета с белой полосой. Окутывает место попадания дымом и мешает прицеливанию.</RM_PredatorSmokeRound.description>
+  <RM_PredatorSmokeRound.description>Создаёт дымовую завесу, мешающую прицеливанию.</RM_PredatorSmokeRound.description>
   <RM_PredatorSmokeRocket.label>дымовая ракета M577</RM_PredatorSmokeRocket.label>
   <RM_PredatorFirefoamRound.label>противопожарная ракета M577</RM_PredatorFirefoamRound.label>
-  <RM_PredatorFirefoamRound.description>Ракета со светло-мятной полосой. Тушит огонь и покрывает область пеной. Позволяет обнаруживать скрытых существ.</RM_PredatorFirefoamRound.description>
+  <RM_PredatorFirefoamRound.description>Пена тушит огонь и может выдать скрытых существ.</RM_PredatorFirefoamRound.description>
   <RM_PredatorFirefoamRocket.label>противопожарная ракета M577</RM_PredatorFirefoamRocket.label>
   <RM_PredatorAntigrainRound.label>антизерновая ракета M577</RM_PredatorAntigrainRound.label>
-  <RM_PredatorAntigrainRound.description>Редкая и невероятно разрушительная ракета с чёрной полосой и антизерновой боеголовкой. Оставляет большую воронку на месте попадания.</RM_PredatorAntigrainRound.description>
+  <RM_PredatorAntigrainRound.description>Редкая ракета с антизерновой боеголовкой. Взрыв оставляет большую воронку.</RM_PredatorAntigrainRound.description>
   <RM_PredatorAntigrainRocket.label>антизерновая ракета M577</RM_PredatorAntigrainRocket.label>
 </LanguageData>

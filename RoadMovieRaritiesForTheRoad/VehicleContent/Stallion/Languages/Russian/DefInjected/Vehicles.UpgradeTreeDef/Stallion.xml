@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <RM_Stallion_Fittings.nodes.0.label>Шасси Большак</RM_Stallion_Fittings.nodes.0.label>
-  <RM_Stallion_Fittings.nodes.0.description>Установить увеличенные задние колёса и боковой выхлоп с тремя трубами на каждом борту. Базовые значения максимальной скорости, ускорения и множителя скорости на карте мира возрастут на 24% каждое. Машина сохранит окраску и установленное оборудование.</RM_Stallion_Fittings.nodes.0.description>
+  <RM_Stallion_Fittings.nodes.0.description>Шасси «Большак» повышает на 24% базовую максимальную скорость, ускорение и множитель скорости на карте мира.</RM_Stallion_Fittings.nodes.0.description>
   <RM_Stallion_Fittings.nodes.1.label>Неподвижные пулемёты</RM_Stallion_Fittings.nodes.1.label>
-  <RM_Stallion_Fittings.nodes.1.description>Установить по одному двуствольному пулемёту под каждым передним крылом. Водитель ведёт огонь на 30° влево и вправо от курса машины.</RM_Stallion_Fittings.nodes.1.description>
+  <RM_Stallion_Fittings.nodes.1.description>Водитель управляет двумя спаренными пулемётами в переднем секторе 60°.</RM_Stallion_Fittings.nodes.1.description>
   <RM_Stallion_Fittings.nodes.2.label>Суперчарджер</RM_Stallion_Fittings.nodes.2.label>
-  <RM_Stallion_Fittings.nodes.2.description>Установить выступающий над капотом нагнетатель и его кожух. Максимальная скорость возрастает на 20%, ускорение на 60%, а расход топлива на 40%. С учётом дополнительного бонуса к скорости на карте мира в 20% караван движется на 44% быстрее.</RM_Stallion_Fittings.nodes.2.description>
+  <RM_Stallion_Fittings.nodes.2.description>Максимальная скорость растёт на 20%, ускорение на 60%, скорость каравана на 44%. Расход топлива увеличивается на 40%.</RM_Stallion_Fittings.nodes.2.description>
   <RM_StallionPolice_Fittings.nodes.0.label>Шасси Большак</RM_StallionPolice_Fittings.nodes.0.label>
-  <RM_StallionPolice_Fittings.nodes.0.description>Установить увеличенные задние колёса и боковой выхлоп с тремя трубами на каждом борту. Базовые значения максимальной скорости, ускорения и множителя скорости на карте мира возрастут на 24% каждое. Машина сохранит окраску, оборудование и положение выключателя балки.</RM_StallionPolice_Fittings.nodes.0.description>
+  <RM_StallionPolice_Fittings.nodes.0.description>Шасси «Большак» повышает на 24% базовую максимальную скорость, ускорение и множитель скорости на карте мира.</RM_StallionPolice_Fittings.nodes.0.description>
   <RM_StallionPolice_Fittings.nodes.1.label>Неподвижные пулемёты</RM_StallionPolice_Fittings.nodes.1.label>
-  <RM_StallionPolice_Fittings.nodes.1.description>Установить по одному двуствольному пулемёту под каждым передним крылом. Водитель ведёт огонь на 30° влево и вправо от курса машины.</RM_StallionPolice_Fittings.nodes.1.description>
+  <RM_StallionPolice_Fittings.nodes.1.description>Водитель управляет двумя спаренными пулемётами в переднем секторе 60°.</RM_StallionPolice_Fittings.nodes.1.description>
   <RM_StallionPolice_Fittings.nodes.2.label>Суперчарджер</RM_StallionPolice_Fittings.nodes.2.label>
-  <RM_StallionPolice_Fittings.nodes.2.description>Установить выступающий над капотом нагнетатель и его кожух. Максимальная скорость возрастает на 20%, ускорение на 60%, а расход топлива на 40%. С учётом дополнительного бонуса к скорости на карте мира в 20% караван движется на 44% быстрее.</RM_StallionPolice_Fittings.nodes.2.description>
+  <RM_StallionPolice_Fittings.nodes.2.description>Максимальная скорость растёт на 20%, ускорение на 60%, скорость каравана на 44%. Расход топлива увеличивается на 40%.</RM_StallionPolice_Fittings.nodes.2.description>
   <RM_StallionPolice_Fittings.nodes.3.label>Проблесковая балка</RM_StallionPolice_Fittings.nodes.3.label>
   <RM_StallionPolice_Fittings.nodes.3.description>Установите на крышу красно-синюю мигалку. Её можно включать и выключать. Вас вряд ли начнут пропускать на дороге, но, возможно, будут уважать и бояться.</RM_StallionPolice_Fittings.nodes.3.description>
 </LanguageData>

@@ -62,7 +62,7 @@
   </Vehicles.VehicleTurretDef>
   <Vehicles.VehicleTurretDef Name="RM_MountedFagot" ParentName="RM_QuadroWeaponBase" Abstract="True">
     <label>Fagot ATGM</label>
-    <description>An anti-tank guided missile. The gunner must keep the target in sight to guide the missile. The vehicle must stop to fire.</description>
+    <description>Launch the anti-tank missile from a standstill. The gunner must keep the target in sight until impact.</description>
     <projectile>RM_FagotMissile</projectile>
     <shotSound>InfernoCannon_Fire</shotSound>
     <minRange>5</minRange>

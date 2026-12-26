@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <RM_RimMGS.description>Электрическая машина огневой поддержки на парящем шасси. Стрелок управляет 90-мм пушкой с автоматом заряжания и крупнокалиберным пулемётом в отдельной турели на крыше башни. В машине два места — для водителя и стрелка.</RM_RimMGS.description>
+  <RM_RimMGS.description>Электрическая машина огневой поддержки на парящем шасси. Стрелок управляет 90-мм пушкой с автоматом заряжания и сменной турелью на крыше башни. Штатное оружие турели — крупнокалиберный пулемёт. В машине два места — для водителя и стрелка.</RM_RimMGS.description>
   <RM_RimMGS.properties.roles.0.label>водитель</RM_RimMGS.properties.roles.0.label>
   <RM_RimMGS.properties.roles.1.label>стрелок</RM_RimMGS.properties.roles.1.label>
   <RM_RimMGS.components.4.label>тяговая батарея</RM_RimMGS.components.4.label>

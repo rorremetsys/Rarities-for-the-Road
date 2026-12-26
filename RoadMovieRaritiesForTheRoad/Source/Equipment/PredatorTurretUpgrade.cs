@@ -1,6 +1,4 @@
-using System.Collections.Generic;
 using System.Linq;
-using HarmonyLib;
 using Vehicles;
 using Verse;
 
@@ -10,8 +8,6 @@ public sealed class PredatorTurretUpgrade : TurretUpgrade
 {
     internal const string DorsalTurretKey = "PredatorDorsal";
     internal const string DorsalUpgradeKey = "PredatorDorsalMount";
-    private static readonly AccessTools.FieldRef<CompUpgradeTree, HashSet<string>> InstalledNodes =
-        AccessTools.FieldRefAccess<CompUpgradeTree, HashSet<string>>("upgrades");
 
     public override void Unlock(VehiclePawn vehicle, bool unlockingPostLoad)
     {
@@ -41,7 +37,6 @@ public sealed class PredatorTurretUpgrade : TurretUpgrade
         if (mount == null) return;
         // The original vehicle had this mount fitted at build time. Register it
         // as installed without finishing, spending or cancelling any live order.
-        mount.upgradeKey = DorsalUpgradeKey;
-        InstalledNodes(carrier.CompUpgradeTree).Add(DorsalUpgradeKey);
+        VehicleWeaponOrders.Adopt(carrier, mount, DorsalUpgradeKey);
     }
 }

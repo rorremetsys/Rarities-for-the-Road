@@ -84,7 +84,7 @@
       <AccelerationRate>0.08</AccelerationRate>
     </vehicleStats>
     <statBases>
-      <MarketValue>1250</MarketValue>
+      <MarketValue>1400</MarketValue>
       <Flammability>0.5</Flammability>
       <ArmorRating_Blunt>0.18</ArmorRating_Blunt>
       <ArmorRating_Sharp>0.22</ArmorRating_Sharp>
@@ -150,8 +150,8 @@
       <EngineLight>1</EngineLight>
       <ComponentWheelTire>4</ComponentWheelTire>
       <ComponentFuelTank>1</ComponentFuelTank>
-      <Steel>120</Steel>
-      <ComponentIndustrial>6</ComponentIndustrial>
+      <Steel>155</Steel>
+      <ComponentIndustrial>7</ComponentIndustrial>
       <Silver>2</Silver>
     </costList>
   </Vehicles.VehicleBuildDef>

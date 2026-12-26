@@ -6,7 +6,7 @@
     <description>An open two-seater buggy built from scratch by local mechanics. It has a hitch for a light trailer. Popular with road gangs.</description>
     <buildDef>RM_SpriteBuggy_Blueprint</buildDef>
     <enabled>Everyone</enabled>
-    <statBases><MarketValue>2100</MarketValue></statBases>
+    <statBases><MarketValue>2300</MarketValue></statBases>
     <vehicleStats>
       <Mass>160</Mass>
       <MoveSpeed>12.0</MoveSpeed>
@@ -188,8 +188,8 @@
       <ComponentWheelTire>4</ComponentWheelTire>
       <ComponentFuelTank>1</ComponentFuelTank>
       <ComponentTransmission>1</ComponentTransmission>
-      <Steel>340</Steel>
-      <ComponentIndustrial>11</ComponentIndustrial>
+      <Steel>400</Steel>
+      <ComponentIndustrial>13</ComponentIndustrial>
       <Silver>4</Silver>
     </costList>
   </Vehicles.VehicleBuildDef>
@@ -200,7 +200,7 @@
         <key>Armor</key>
         <researchPrerequisites><li>FlakArmor</li></researchPrerequisites>
         <label>Bolt-on armor</label>
-        <description>Fit armor panels to shield the driver, the passenger and the front of the vehicle from direct fire.</description>
+        <description>Armor panels shield both occupants and the front of the buggy from direct fire.</description>
         <icon>UI/Commands/RM_AdditionalArmor</icon>
         <gridCoordinate>(6,6)</gridCoordinate>
         <work>360</work>
@@ -248,7 +248,7 @@
         <key>Supercharger</key>
         <researchPrerequisites><li>EngineAdvanced</li></researchPrerequisites>
         <label>Supercharger</label>
-        <description>A supercharger at the rear of the buggy increases top speed and engine power at the cost of higher fuel consumption. The engine boosts top speed by 20% and acceleration by 60%. An extra 20% world speed bonus brings the total caravan speed increase to 44%. Fuel consumption rises by 40%.</description>
+        <description>Increases top speed by 20%, acceleration by 60% and caravan speed by 44%. Fuel use rises by 40%.</description>
         <icon>UI/Commands/RM_Supercharger</icon>
         <gridCoordinate>(12,6)</gridCoordinate>
         <work>180</work>

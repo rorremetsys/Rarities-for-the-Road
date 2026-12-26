@@ -14,7 +14,7 @@
     <description>A quick, compact minivan with a lightweight fiberglass body and a powerful engine.</description>
     <enabled>Everyone</enabled>
     <buildDef>RM_Brubacker_Blueprint</buildDef>
-    <statBases><MarketValue>2600</MarketValue></statBases>
+    <statBases><MarketValue>2800</MarketValue></statBases>
     <vehicleStats>
       <Mass>150</Mass>
       <MoveSpeed>13.2</MoveSpeed>

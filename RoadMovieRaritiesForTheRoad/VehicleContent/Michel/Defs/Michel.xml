@@ -13,7 +13,7 @@
     <enabled>Everyone</enabled>
     <buildDef>RM_Michel_Blueprint</buildDef>
     <size>(2,7)</size>
-    <statBases><MarketValue>3250</MarketValue></statBases>
+    <statBases><MarketValue>3450</MarketValue></statBases>
     <vehicleStats>
       <Mass>220</Mass><MoveSpeed>12</MoveSpeed><AccelerationRate>0.075</AccelerationRate>
       <CargoCapacity>420</CargoCapacity><RepairRate>0.55</RepairRate>
@@ -155,8 +155,8 @@
       <ComponentWheelTire>10</ComponentWheelTire>
       <ComponentFuelTank>1</ComponentFuelTank>
       <ComponentTransmission>1</ComponentTransmission>
-      <Steel>415</Steel>
-      <ComponentIndustrial>16</ComponentIndustrial>
+      <Steel>475</Steel>
+      <ComponentIndustrial>18</ComponentIndustrial>
       <Silver>5</Silver>
     </costList>
   </Vehicles.VehicleBuildDef>

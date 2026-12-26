@@ -28,7 +28,7 @@
   <RM_ChemfuelTruck.components.22.label>средние правые колёса</RM_ChemfuelTruck.components.22.label>
   <RM_ChemfuelTruck.components.23.label>средняя левая подвеска</RM_ChemfuelTruck.components.23.label>
   <RM_ChemfuelTruck.components.24.label>средняя правая подвеска</RM_ChemfuelTruck.components.24.label>
-  <RM_ChemfuelTruck.description>Седельный тягач для цистерны и полуприцепа-фургона. В кабине два места — для водителя и пассажира. На капот можно поставить суперчарджер. Если установить на крыше пулемёт, пассажирское место займёт стрелок.</RM_ChemfuelTruck.description>
+  <RM_ChemfuelTruck.description>Седельный тягач для цистерны и полуприцепа-фургона. В кабине два места — для водителя и пассажира. На капот можно поставить суперчарджер. Если установить на крыше турель, пассажирское место займёт стрелок.</RM_ChemfuelTruck.description>
   <RM_ChemfuelTanker.label>цистерна Веребулл</RM_ChemfuelTanker.label>
   <RM_ChemfuelTanker.description>Трёхосная цистерна для химтоплива и других жидкостей. Перевозит один вид жидкости за раз. Перед сменой груза полностью опустошите цистерну. Цистерну можно передать другому тягачу вместе с грузом.</RM_ChemfuelTanker.description>
   <RM_ChemfuelTanker.components.0.label>оболочка цистерны</RM_ChemfuelTanker.components.0.label>

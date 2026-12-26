@@ -15,13 +15,13 @@
   <Vehicles.VehicleTurretDef ParentName="RM_PerunHousingBase">
     <defName>RM_PerunRadarHousing</defName>
     <label>Radar turret</label>
-    <description>Radar raises the interception chance from 60% to 80% per missile and from 15% to 30% per shot with the point-defense autocannon. It also lets Perun’s Axe engage airborne targets in air defense mode. With this turret, the Thunder Cannon runs on battery power alone.</description>
+    <description>Radar raises interception chances to 80% per missile and 30% per point-defense shot. It enables air defense for Perun’s Axe. The Thunder Cannon runs on battery power only.</description>
     <graphicData><texPath>Things/Vehicles/FieldEquipment/RimTank/Turrets/Radar</texPath></graphicData>
   </Vehicles.VehicleTurretDef>
   <Vehicles.VehicleTurretDef ParentName="RM_PerunHousingBase">
     <defName>RM_PerunTeslaHousing</defName>
     <label>Tesla turret</label>
-    <description>The chrome sphere attracts lightning and converts it into usable energy. Once the battery is full, further strikes charge a booster battery that stores up to five of Perun's Arrows for the Thunder Cannon. The sphere dissipates excess energy from energy weapon hits and absorbs 25% of energy damage even with a full battery. Only lightning can produce Perun's Arrows.</description>
+    <description>The chrome sphere draws lightning to charge the battery. At full charge, each strike adds one of Perun’s Arrows to a reserve of five for the Thunder Cannon. The sphere absorbs 25% of energy damage even at full charge.</description>
     <graphicData><texPath>Things/Vehicles/FieldEquipment/RimTank/Turrets/Tesla</texPath></graphicData>
   </Vehicles.VehicleTurretDef>
   <Vehicles.VehicleTurretDef ParentName="RM_PerunHousingBase">

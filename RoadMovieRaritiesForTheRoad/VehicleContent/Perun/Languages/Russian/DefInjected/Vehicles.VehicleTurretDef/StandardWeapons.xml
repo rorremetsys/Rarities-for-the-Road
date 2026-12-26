@@ -2,5 +2,5 @@
 <LanguageData>
   <RM_PerunCannon90.description>Штатная 90-мм пушка «Перуна». Автомат заряжания берёт снаряды из грузового отсека танка.</RM_PerunCannon90.description>
   <RM_PerunRoofMG.label>турельный пулемёт</RM_PerunRoofMG.label>
-  <RM_PerunRoofMG.description>Стрелок наводит пулемёт независимо от основной пушки. Колонист меняет ленту на 200 патронов снаружи танка.</RM_PerunRoofMG.description>
+  <RM_PerunRoofMG.description>Стрелок наводит пулемёт независимо от пушки. Ленту на 200 патронов меняют снаружи машины.</RM_PerunRoofMG.description>
 </LanguageData>

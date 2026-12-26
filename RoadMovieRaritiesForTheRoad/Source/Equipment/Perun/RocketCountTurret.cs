@@ -82,12 +82,15 @@ public abstract class DefenseTurret : InterceptorTurret
     private bool Radar => attachedTo is PerunHousing { Radar: true };
     protected override int Chance => Tracer ? (Radar ? 30 : 15) : (Radar ? 80 : 60);
 
-    internal void InterceptTick() => InterceptTick(defenseEnabled && attachedTo is PerunHousing);
+    // A fixed cab mount has no parent. A turret-mounted weapon needs its parent back after a refit.
+    private bool Mounted => parentKey.NullOrEmpty() || attachedTo != null;
+
+    internal void InterceptTick() => InterceptTick(defenseEnabled && Mounted);
 
     internal Command_Toggle DefenseToggle() => new()
     {
         defaultLabel = "RM_PerunInterceptLabel".Translate(),
-        defaultDesc = attachedTo == null ? "RM_PerunNeedsMainMount".Translate() :
+        defaultDesc = !Mounted ? "RM_PerunNeedsMainMount".Translate() :
             "RM_PerunInterceptTooltip".Translate(shellCount, def.magazineCapacity, MaxRange, Chance),
         icon = GizmoIcon,
         isActive = () => defenseEnabled,

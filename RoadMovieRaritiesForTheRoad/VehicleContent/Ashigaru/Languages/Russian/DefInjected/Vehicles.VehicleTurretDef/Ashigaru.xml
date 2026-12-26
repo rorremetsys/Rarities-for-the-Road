@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
   <RM_AshigaruMG.label>Корд</RM_AshigaruMG.label>
-  <RM_AshigaruMG.description>Крупнокалиберный пулемёт. Может стрелять в движении со снижением меткости. Угол обстрела 120 градусов перед машиной.</RM_AshigaruMG.description>
+  <RM_AshigaruMG.description>Крупнокалиберный пулемёт с передним сектором обстрела 120°. В движении точность ниже.</RM_AshigaruMG.description>
   <RM_AshigaruCarlGustaf.label>Карл Густав</RM_AshigaruCarlGustaf.label>
-  <RM_AshigaruCarlGustaf.description>Безоткатное орудие. Требует остановки для стрельбы. Угол обстрела 120 градусов перед машиной.</RM_AshigaruCarlGustaf.description>
+  <RM_AshigaruCarlGustaf.description>Безоткатное орудие с передним сектором обстрела 120°. Стреляет только с места.</RM_AshigaruCarlGustaf.description>
   <RM_AshigaruFagot.label>ПТУР Фагот</RM_AshigaruFagot.label>
-  <RM_AshigaruFagot.description>ПТУР. Стрелок должен видеть цель, чтобы вести ракету. Требует остановки для стрельбы. Угол обстрела 120 градусов перед машиной.</RM_AshigaruFagot.description>
+  <RM_AshigaruFagot.description>ПТУР с передним сектором обстрела 120°. Пуск только с места. Стрелок должен видеть цель до попадания.</RM_AshigaruFagot.description>
 </LanguageData>

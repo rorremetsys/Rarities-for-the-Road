@@ -16,7 +16,7 @@
       <AccelerationRate>0.08</AccelerationRate>
     </vehicleStats>
     <statBases>
-      <MarketValue>2900</MarketValue>
+      <MarketValue>3100</MarketValue>
       <Flammability>0.5</Flammability>
       <MaxHitPoints>500</MaxHitPoints>
       <ArmorRating_Blunt>0.24</ArmorRating_Blunt>
@@ -272,8 +272,8 @@
       <ComponentWheelTire>4</ComponentWheelTire>
       <ComponentFuelTank>1</ComponentFuelTank>
       <ComponentTransmission>1</ComponentTransmission>
-      <Steel>415</Steel>
-      <ComponentIndustrial>18</ComponentIndustrial>
+      <Steel>475</Steel>
+      <ComponentIndustrial>20</ComponentIndustrial>
       <Silver>4</Silver>
     </costList>
   </Vehicles.VehicleBuildDef>
@@ -364,15 +364,15 @@
       <ComponentWheelTire>4</ComponentWheelTire>
       <ComponentFuelTank>1</ComponentFuelTank>
       <ComponentTransmission>1</ComponentTransmission>
-      <Steel>415</Steel>
-      <ComponentIndustrial>18</ComponentIndustrial>
+      <Steel>475</Steel>
+      <ComponentIndustrial>20</ComponentIndustrial>
       <Silver>4</Silver>
     </costList>
   </Vehicles.VehicleBuildDef>
   <Vehicles.VehicleTurretDef ParentName="RM_MountedKord">
     <defName>RM_AshigaruMG</defName>
     <label>Kord</label>
-    <description>A heavy machine gun. It can fire on the move at reduced accuracy. Covers a 120° arc in front of the vehicle.</description>
+    <description>A heavy machine gun with a 120° forward arc. Less accurate on the move.</description>
     <graphicData>
       <texPath>Things/Vehicles/Ashigaru/Gun</texPath>
       <graphicClass>Vehicles.Graphic_Turret</graphicClass>
@@ -407,7 +407,7 @@
   <Vehicles.VehicleTurretDef ParentName="RM_MountedCarlGustaf">
     <defName>RM_AshigaruCarlGustaf</defName>
     <label>Carl Gustaf</label>
-    <description>A recoilless rifle. The vehicle must stop to fire. Covers a 120° arc in front of the vehicle.</description>
+    <description>A recoilless rifle with a 120° forward arc. Fires only when stationary.</description>
     <graphicData>
       <texPath>Things/Vehicles/Ashigaru/CarlGustaf/Gun</texPath>
       <graphicClass>Vehicles.Graphic_Turret</graphicClass>
@@ -442,7 +442,7 @@
   <Vehicles.VehicleTurretDef ParentName="RM_MountedFagot">
     <defName>RM_AshigaruFagot</defName>
     <label>Fagot ATGM</label>
-    <description>An anti-tank guided missile. The gunner must keep the target in sight to guide the missile. The vehicle must stop to fire. Covers a 120° arc in front of the vehicle.</description>
+    <description>A guided anti-tank missile with a 120° forward arc. Stop to fire and keep the target in sight until impact.</description>
     <graphicData>
       <texPath>Things/Vehicles/Ashigaru/Fagot/Gun</texPath>
       <graphicClass>Vehicles.Graphic_Turret</graphicClass>
@@ -480,7 +480,7 @@
         <key>RM_AshigaruMount</key>
         <researchPrerequisites><li>GasOperation</li></researchPrerequisites>
         <label>Kord</label>
-        <description>A heavy machine gun. It can fire on the move, but hitting the target is harder. Requires a gunner and reduces passenger capacity in the bed.</description>
+        <description>The heavy machine gun is less accurate on the move. The bed seats a gunner and two passengers.</description>
         <gridCoordinate>(6,6)</gridCoordinate>
         <icon>Things/Vehicles/Ashigaru/Gun</icon>
         <work>300</work>
@@ -508,7 +508,7 @@
         <key>RM_AshigaruCharger</key>
         <researchPrerequisites><li>EngineAdvanced</li></researchPrerequisites>
         <label>Supercharger</label>
-        <description>A hood-mounted supercharger increases top speed and engine power at the cost of higher fuel consumption. The engine boosts top speed by 20% and acceleration by 60%. An extra 20% world speed bonus brings the total caravan speed increase to 44%. Fuel consumption rises by 40%.</description>
+        <description>Increases top speed by 20%, acceleration by 60% and caravan speed by 44%. Fuel use rises by 40%.</description>
         <icon>UI/Commands/RM_Supercharger</icon>
         <gridCoordinate>(9,6)</gridCoordinate>
         <work>180</work>
@@ -537,7 +537,7 @@
         <key>RM_AshigaruCarlGustaf</key>
         <researchPrerequisites><li>Mortars</li></researchPrerequisites>
         <label>Carl Gustaf</label>
-        <description>A recoilless rifle. The vehicle must stop to fire. Requires a gunner and reduces passenger capacity in the bed.</description>
+        <description>The recoilless rifle fires only at a standstill. The bed seats a gunner and two passengers.</description>
         <gridCoordinate>(3,3)</gridCoordinate>
         <icon>Things/Vehicles/Ashigaru/CarlGustaf/Gun</icon>
         <work>420</work>
@@ -568,7 +568,7 @@
           <li>MultiAnalyzer</li>
         </researchPrerequisites>
         <label>Fagot ATGM</label>
-        <description>An anti-tank guided missile. The vehicle must stop to fire. Effective against individual armored targets. The missile tracks its target as long as the operator can see it. Requires a gunner and reduces passenger capacity in the bed.</description>
+        <description>Stop to fire. The gunner must keep the target in sight until the missile hits. The bed still seats two passengers.</description>
         <gridCoordinate>(6,3)</gridCoordinate>
         <icon>Things/Vehicles/Ashigaru/Fagot/Gun</icon>
         <work>500</work>

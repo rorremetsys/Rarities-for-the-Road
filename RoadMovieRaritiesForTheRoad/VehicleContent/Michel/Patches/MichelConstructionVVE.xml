@@ -15,6 +15,8 @@
               <VVE_CarAlternator>1</VVE_CarAlternator>
               <VVE_CarExhaust>2</VVE_CarExhaust>
               <VVE_CarSuspension>5</VVE_CarSuspension>
+              <VVE_CarRadiator>1</VVE_CarRadiator>
+              <VVE_CarBattery>1</VVE_CarBattery>
               <Steel>225</Steel>
               <ComponentIndustrial>9</ComponentIndustrial>
             </costList>

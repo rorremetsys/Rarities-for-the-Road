@@ -3,7 +3,7 @@
   <Vehicles.VehicleDef ParentName="RM_RoadCar">
     <defName>RM_ChemfuelTruck</defName>
     <label>Werebull</label>
-    <description>A tractor unit for tanker and box semitrailers. The cab seats a driver and a passenger. A supercharger can be fitted on the hood. Fitting a roof-mounted machine gun turns the passenger seat into a gunner’s seat.</description>
+    <description>A tractor unit for tanker and box semitrailers. The cab seats a driver and a passenger. A supercharger can be fitted on the hood. Fitting a roof turret turns the passenger seat into a gunner’s seat.</description>
     <thingClass>Motorization.VehiclePawn_Tractor</thingClass>
     <buildDef>RM_ChemfuelTruck_Blueprint</buildDef>
     <enabled>Everyone</enabled>
@@ -195,7 +195,10 @@
         <fuelType>Chemfuel</fuelType><leakDef>Filth_Fuel</leakDef>
         <fuelConsumptionRate>20</fuelConsumptionRate><fuelConsumptionWorldMultiplier>0.5</fuelConsumptionWorldMultiplier><fuelCapacity>200</fuelCapacity>
       </li>
-      <li Class="Vehicles.CompProperties_VehicleTurrets"><turrets /></li>
+      <li Class="Vehicles.CompProperties_VehicleTurrets">
+        <compClass>RimTankSprites.RoofWeaponMounts</compClass>
+        <turrets />
+      </li>
       <li Class="RoadMovie.CompProperties_MountedTankerLoading"><trailers><li>RM_ChemfuelTanker</li><li>RM_WerebullSemiTrailer</li></trailers></li>
       <li Class="Vehicles.CompProperties_UpgradeTree">
         <def>RM_ChemfuelTruck_Upgrades</def><compClass>RoadMovie.VehicleRefits.LayeredBodyTree</compClass>

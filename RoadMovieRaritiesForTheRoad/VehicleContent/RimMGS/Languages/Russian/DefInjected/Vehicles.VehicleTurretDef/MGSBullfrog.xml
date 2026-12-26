@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <RM_MGSCannon.label>90-мм пушка</RM_MGSCannon.label>
-  <RM_MGSCannon.description>Основная башня САУ Жабык. Автомат заряжания подаёт снаряды к 90-мм пушке из груза машины.</RM_MGSCannon.description>
+  <RM_MGSCannon.description>Автомат заряжания берёт 90-мм снаряды из грузового отсека.</RM_MGSCannon.description>
   <RM_MGSCannon.fireModes.0.label>одиночный выстрел</RM_MGSCannon.fireModes.0.label>
   <RM_MGSHeavyMG.label>Крупнокалиберный пулемёт</RM_MGSHeavyMG.label>
-  <RM_MGSHeavyMG.description>Верхняя турель вращается независимо от основной башни. Обеими управляет один стрелок.</RM_MGSHeavyMG.description>
+  <RM_MGSHeavyMG.description>Стрелок наводит пулемёт независимо и меняет ленту на 50 патронов из боезапаса машины.</RM_MGSHeavyMG.description>
   <RM_MGSHeavyMG.fireModes.0.label>очередь</RM_MGSHeavyMG.fireModes.0.label>
 </LanguageData>

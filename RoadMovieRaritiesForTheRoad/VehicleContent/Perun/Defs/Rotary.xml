@@ -77,7 +77,7 @@
   <Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
     <defName>RM_RimTankRotary</defName>
     <label>Perun's Axe Autocannon 30mm</label>
-    <description>Perun's Axe fits any turret. With the radar turret, the autocannon can switch to air defense mode and automatically intercept airborne targets.</description>
+    <description>Fits any turret. With radar, Perun’s Axe can automatically engage airborne targets.</description>
     <turretType>Rotatable</turretType>
     <restrictionType>RimTankSprites.PerunBearing</restrictionType>
     <projectile>RM_RimTankRotaryShell</projectile>

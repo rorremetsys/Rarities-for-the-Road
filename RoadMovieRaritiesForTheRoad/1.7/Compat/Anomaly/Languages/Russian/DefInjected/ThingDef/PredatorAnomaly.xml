@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <RM_PredatorDeadlifeRound.label>ракета M577 с мертвящей пылью</RM_PredatorDeadlifeRound.label>
-  <RM_PredatorDeadlifeRound.description>Ракета с фиолетовой полосой. Выпускает пыль, которая поднимает ближайшие трупы и превращает их в ходячих мертвецов.</RM_PredatorDeadlifeRound.description>
+  <RM_PredatorDeadlifeRound.description>Мертвящая пыль поднимает ближайшие трупы и превращает их в ходячих мертвецов.</RM_PredatorDeadlifeRound.description>
   <RM_PredatorDeadlifeRocket.label>ракета M577 с мертвящей пылью</RM_PredatorDeadlifeRocket.label>
 </LanguageData>

@@ -19,7 +19,7 @@
         <key>RM_QuadroKord</key>
         <researchPrerequisites><li>GasOperation</li></researchPrerequisites>
         <label>Kord</label>
-        <description>A heavy machine gun. It can fire on the move, but hitting the target is harder. Requires a gunner.</description>
+        <description>The heavy machine gun requires a gunner and is less accurate on the move.</description>
         <icon>Things/Vehicles/Quadro/Kord/Gun</icon>
         <gridCoordinate>(3,4)</gridCoordinate>
         <work>380</work>
@@ -51,7 +51,7 @@
         <key>RM_QuadroCarlGustaf</key>
         <researchPrerequisites><li>Mortars</li></researchPrerequisites>
         <label>Carl Gustaf</label>
-        <description>A recoilless rifle. The vehicle must stop to fire. Requires a gunner.</description>
+        <description>The gunner can fire the recoilless rifle only at a standstill.</description>
         <icon>Things/Vehicles/Quadro/CarlGustaf/Gun</icon>
         <gridCoordinate>(6,4)</gridCoordinate>
         <work>420</work>
@@ -86,7 +86,7 @@
           <li>MultiAnalyzer</li>
         </researchPrerequisites>
         <label>Fagot ATGM</label>
-        <description>An anti-tank guided missile. The vehicle must stop to fire. Effective against individual armored targets. The missile tracks its target as long as the operator can see it. Requires a gunner.</description>
+        <description>Launch the anti-tank missile from a standstill. The gunner must keep the target in sight until impact.</description>
         <icon>Things/Vehicles/Quadro/Fagot/Gun</icon>
         <gridCoordinate>(9,4)</gridCoordinate>
         <work>500</work>

@@ -7,6 +7,6 @@
   <RM_QuadroCarlGustaf.description>Безоткатное орудие. Требует остановки для стрельбы.</RM_QuadroCarlGustaf.description>
   <RM_QuadroCarlGustaf.fireModes.0.label>одиночный выстрел</RM_QuadroCarlGustaf.fireModes.0.label>
   <RM_QuadroFagot.label>ПТУР Фагот</RM_QuadroFagot.label>
-  <RM_QuadroFagot.description>ПТУР. Стрелок должен видеть цель, чтобы вести ракету. Требует остановки для стрельбы.</RM_QuadroFagot.description>
+  <RM_QuadroFagot.description>Пуск ПТУР только с места. Стрелок должен видеть цель до попадания.</RM_QuadroFagot.description>
   <RM_QuadroFagot.fireModes.0.label>одиночный выстрел</RM_QuadroFagot.fireModes.0.label>
 </LanguageData>

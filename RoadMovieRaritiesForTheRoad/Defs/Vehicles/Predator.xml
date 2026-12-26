@@ -23,7 +23,7 @@
     <enabled>Player</enabled>
     <size>(5,11)</size>
     <statBases>
-      <MarketValue>16600</MarketValue>
+      <MarketValue>16700</MarketValue>
       <ArmorRating_Sharp>0.80</ArmorRating_Sharp>
       <ArmorRating_Blunt>0.70</ArmorRating_Blunt>
       <Flammability>0</Flammability>
@@ -656,7 +656,7 @@
   <Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
     <defName>RM_PredatorPlasmaLanceTurret</defName>
     <label>Plasma Lance</label>
-    <description>The aft gunner charges the lance for 1.5 seconds. The high-velocity plasma bolt vaporizes tissue on impact and sends out a wave of heat. The heat can set creatures and flammable objects on fire. Nearby allies are also at risk. The lance takes 3 seconds to cool down. Each shot uses 1 unit of battery charge, leaving at least 20% in reserve for driving.</description>
+    <description>The aft gunner charges the lance for 1.5 seconds. It cools down in 3 seconds. The blast can ignite nearby allies and flammable objects. Each shot costs 1 battery unit. The last 20% is reserved for driving.</description>
     <turretType>Rotatable</turretType>
     <projectile>RM_PredatorPlasmaBolt</projectile>
     <shotSound>Shot_ChargeBlaster</shotSound>
@@ -701,7 +701,7 @@
           <li>ChargedShot</li>
         </researchPrerequisites>
         <label>Upgraded battery pack</label>
-        <description>Replace the solid-state batteries with plasma batteries. This doubles the vehicle's battery capacity. The batteries can explode if damaged.</description>
+        <description>Plasma batteries double capacity but can explode if damaged.</description>
         <icon>UI/Commands/RM_PredatorBattery</icon>
         <gridCoordinate>(13,13)</gridCoordinate>
         <work>2400</work>
@@ -719,7 +719,7 @@
         <key>PredatorRoofLauncher</key>
         <researchPrerequisites><li>RocketswarmLauncher</li></researchPrerequisites>
         <label>Retractable roof launcher M577</label>
-        <description>Fit a retractable, single-tube M577 launcher. A robotic loader handles a wide range of precision-guided rockets. The launcher takes up considerable space inside the vehicle, reducing cargo capacity to 480 kg and leaving 10 seats in the troop compartment.</description>
+        <description>The retractable M577 reloads automatically from cargo. It reduces capacity to 10 troops and 480 kg of cargo.</description>
         <icon>UI/Commands/RM_PredatorRoof</icon>
         <gridCoordinate>(6,6)</gridCoordinate>
         <work>3600</work>
@@ -799,7 +799,7 @@
           <li>MultibarrelWeapons</li>
         </researchPrerequisites>
         <label>Twin 30 mm autocannon turret</label>
-        <description>Mount a large turret with a twin 30 mm autocannon on the rear rails. The cannon can sustain continuous fire until the target is destroyed or the order is canceled. The aft gunner operates it.</description>
+        <description>The aft gunner fires the twin 30 mm autocannon until the target is destroyed or the order is canceled.</description>
         <icon>Things/Vehicles/Predator/Turrets/Dorsal</icon>
         <gridCoordinate>(13,6)</gridCoordinate>
         <disableIfUpgradeNodeEnabled>PredatorPlasmaLanceMount</disableIfUpgradeNodeEnabled>
@@ -841,7 +841,7 @@
         <key>PredatorPlasmaLanceMount</key>
         <researchPrerequisites><li>BeamWeapons</li></researchPrerequisites>
         <label>Plasma Lance turret</label>
-        <description>Mount a heavy Plasma Lance on the rear rails. It deals enough heat damage to vaporize enemies. Each shot draws power from the vehicle battery. A cutoff reserves the last 20% for driving and other systems, but you’ll still need to watch the charge. The aft gunner operates the lance.</description>
+        <description>The aft gunner fires a Plasma Lance that can vaporize enemies. It draws power from the battery, reserving the last 20% for driving.</description>
         <icon>Things/Vehicles/Predator/Turrets/PlasmaLance</icon>
         <gridCoordinate>(6,6)</gridCoordinate>
         <disableIfUpgradeNodeEnabled>PredatorDorsalMount</disableIfUpgradeNodeEnabled>
@@ -881,7 +881,7 @@
       <li>
         <key>PredatorExpandedMagazines</key>
         <label>Expanded magazines</label>
-        <description>Expanded magazines increase the twin 30 mm autocannon’s capacity from 100 to 200 rounds (400 to 800 with Combat Extended). Removing the upgrade returns any excess ammunition to cargo.</description>
+        <description>Doubles the twin 30 mm autocannon’s capacity to 200 rounds, or 800 with Combat Extended. Removing the upgrade returns excess rounds to cargo.</description>
         <icon>UI/Commands/RM_ExpandedMagazines</icon>
         <gridCoordinate>(13,10)</gridCoordinate>
         <prerequisiteNodes><li>PredatorDorsalMount</li></prerequisiteNodes>

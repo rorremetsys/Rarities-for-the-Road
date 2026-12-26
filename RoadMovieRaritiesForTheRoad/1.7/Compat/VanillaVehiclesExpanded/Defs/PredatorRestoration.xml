@@ -30,6 +30,7 @@
       <RM_PLCServoDrive>1</RM_PLCServoDrive>
       <VVE_CarSuspension>4</VVE_CarSuspension>
       <VVE_CarBattery>10</VVE_CarBattery>
+      <VVE_CarRadiator>1</VVE_CarRadiator>
       <VVE_CarWiring>10</VVE_CarWiring>
       <VVE_CarTransmission>4</VVE_CarTransmission>
     </costList>

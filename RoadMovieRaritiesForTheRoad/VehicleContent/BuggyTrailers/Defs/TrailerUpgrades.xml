@@ -6,7 +6,7 @@
       <li>
         <key>RM_BuggyTrailerCanvas</key>
         <label>Canvas cover</label>
-        <description>Stretch a canvas cover over the eight-seat bed. Carries up to 300 kg of cargo. The canvas won’t stop bullets, but it keeps passengers out of sight.</description>
+        <description>Seats eight and carries 300 kg. The canvas conceals passengers but won’t stop bullets.</description>
         <gridCoordinate>(3,4)</gridCoordinate>
         <icon>Things/Vehicles/BuggyTrailers/Shared/Canvas_east</icon>
         <work>120</work>
@@ -52,7 +52,7 @@
       <li>
         <key>RM_BuggyTrailerCargo</key>
         <label>Tarp-covered crates</label>
-        <description>Secure cargo crates under the canvas. Carries up to 600 kg.</description>
+        <description>Covered crates hold up to 600 kg of cargo.</description>
         <gridCoordinate>(7,4)</gridCoordinate>
         <icon>Things/Vehicles/BuggyTrailers/Shared/Cargo_east</icon>
         <work>150</work>
@@ -271,7 +271,7 @@
         <key>RM_BuggyTrailerArmored</key>
         <researchPrerequisites><li>FlakArmor</li></researchPrerequisites>
         <label>Armored trailer</label>
-        <description>Fit an armored trailer for eight people and 180 kg of cargo. The armored hull protects the passengers. If a roof turret is fitted, the gunner takes one of the eight seats.</description>
+        <description>An armored body for eight people and 180 kg of cargo. A turret gunner takes one of the eight seats.</description>
         <gridCoordinate>(19,4)</gridCoordinate>
         <icon>Things/Vehicles/BuggyTrailers/Regular/Armored_east</icon>
         <work>360</work>
@@ -328,7 +328,7 @@
         <key>RM_BuggyTrailerRaiderArmored</key>
         <researchPrerequisites><li>FlakArmor</li></researchPrerequisites>
         <label>Raider armored trailer</label>
-        <description>Fit a brutal-looking armored trailer for eight people and 180 kg of cargo. The armored hull protects the passengers. If a roof turret is fitted, the gunner takes one of the eight seats. Requires the colony’s Spikecore style.</description>
+        <description>An armored body for eight people and 180 kg of cargo. A turret gunner takes one seat. Requires the Spikecore style.</description>
         <gridCoordinate>(23,4)</gridCoordinate>
         <icon>Things/Vehicles/BuggyTrailers/Raider/Armored_east</icon>
         <work>400</work>
@@ -508,7 +508,7 @@
         <key>RM_BuggyTrailerGenerator</key>
         <researchPrerequisites><li>BiofuelRefining</li></researchPrerequisites>
         <label>Chemfuel generator</label>
-        <description>Replace the cargo bed with a 2,000 W generator. Unhitch the trailer near a power conduit and start the generator. Hitching the trailer shuts the generator down.</description>
+        <description>A 2,000 W generator replaces the cargo bed. Unhitch near a power conduit to start it. Hitching shuts it down.</description>
         <gridCoordinate>(3,8)</gridCoordinate>
         <icon>Things/Vehicles/BuggyTrailers/Generator/Tow_east</icon>
         <work>1200</work>
@@ -543,7 +543,7 @@
       <li>
         <key>RM_BuggyTrailerKitchen</key>
         <label>Field kitchen</label>
-        <description>Install a wood-fired field kitchen with room for 100 kg of food, fuel or other cargo. Unhitch the trailer and unload the ingredients before cooking. Hitching the trailer stops cooking but preserves the cargo, bills and remaining firewood.</description>
+        <description>A wood-fired kitchen with 100 kg of cargo space. Unhitch and unload ingredients to cook. Hitching stops cooking but preserves cargo, bills and firewood.</description>
         <gridCoordinate>(7,8)</gridCoordinate>
         <icon>Things/Vehicles/BuggyTrailers/Kitchen/Kitchen_east</icon>
         <work>900</work>

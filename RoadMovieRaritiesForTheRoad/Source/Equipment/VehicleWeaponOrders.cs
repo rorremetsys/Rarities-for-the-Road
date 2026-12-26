@@ -1,4 +1,6 @@
+using System.Collections.Generic;
 using System.Linq;
+using HarmonyLib;
 using Vehicles;
 using Verse;
 
@@ -6,6 +8,15 @@ namespace RoadMovie;
 
 internal static class VehicleWeaponOrders
 {
+    private static readonly AccessTools.FieldRef<CompUpgradeTree, HashSet<string>> InstalledNodes =
+        AccessTools.FieldRefAccess<CompUpgradeTree, HashSet<string>>("upgrades");
+
+    internal static void Adopt(VehiclePawn vehicle, VehicleTurret turret, string upgradeKey)
+    {
+        turret.upgradeKey = upgradeKey;
+        InstalledNodes(vehicle.CompUpgradeTree).Add(upgradeKey);
+    }
+
     internal static void Stop(CompVehicleTurrets mounts, string key)
     {
         var turret = mounts.Turrets.FirstOrDefault(candidate => candidate.key == key);

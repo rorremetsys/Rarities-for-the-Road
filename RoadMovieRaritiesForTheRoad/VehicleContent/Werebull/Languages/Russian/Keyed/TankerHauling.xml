@@ -3,7 +3,7 @@
   <RM_HoseConnect>Подключить шланг</RM_HoseConnect>
   <RM_HoseConnectDesc>Выберите бак, водопровод или пресный водоём в пределах {0} клеток от центра цистерны. Грузчик подключит шланг. Затем выберите направление перекачки.</RM_HoseConnectDesc>
   <RM_HoseDisconnect>Отсоединить шланг</RM_HoseDisconnect>
-  <RM_HoseDisconnectDesc>Убрать шланг и закрыть ящики с клапанами. После этого можно выбрать другую точку подключения.</RM_HoseDisconnectDesc>
+  <RM_HoseDisconnectDesc>Отсоедините шланг, чтобы выбрать другую точку подключения.</RM_HoseDisconnectDesc>
   <RM_HoseReady>Шланг подключён · {0}. Выберите направление перекачки.</RM_HoseReady>
   <RM_HoseWaterSource>пресный водоём</RM_HoseWaterSource>
   <RM_HoseIntakeOnly>Из водоёма можно только набирать воду.</RM_HoseIntakeOnly>
@@ -34,15 +34,15 @@
   <RM_CancelTankerLoading>Отменить загрузку полуприцепа</RM_CancelTankerLoading>
   <RM_TankerLoadingRemaining>Прекратить погрузку. Осталось доставить предметов: {0}. Доставленный груз останется в полуприцепе.</RM_TankerLoadingRemaining>
   <RM_TankerCargoMass>Выбрано: {0} / доступно: {1}</RM_TankerCargoMass>
-  <RM_TankerCargoOverweight>С учётом вместимости полуприцепа и тяги Веребулла можно загрузить ещё {0}. Уменьшите количество груза.</RM_TankerCargoOverweight>
-  <RM_TankerLoadingStopped>Грузчики пропустили груз, который пропал или больше не помещается в полуприцеп с учётом допустимой массы сцепки.</RM_TankerLoadingStopped>
+  <RM_TankerCargoOverweight>Можно загрузить ещё {0}. Уменьшите груз.</RM_TankerCargoOverweight>
+  <RM_TankerLoadingStopped>Грузчики пропустили недоступный груз и всё, что привело бы к перегрузке тягача с прицепом.</RM_TankerLoadingStopped>
   <RM_Refrigerator>Охлаждение груза</RM_Refrigerator>
-  <RM_RefrigeratorDesc>Груз не портится только в этом полуприцепе. Из бака Веребулла расходуется {0} ед. химтоплива в сутки, в том числе на стоянке. После заправки или повторной сцепки охлаждение возобновится автоматически.</RM_RefrigeratorDesc>
+  <RM_RefrigeratorDesc>Охлаждает только этот полуприцеп. Расходует {0} единиц химтоплива тягача в сутки даже на стоянке. После заправки или сцепки включается снова.</RM_RefrigeratorDesc>
   <RM_RefrigeratorOff>Охлаждение выключено</RM_RefrigeratorOff>
   <RM_RefrigeratorRunning>Груз охлаждается</RM_RefrigeratorRunning>
   <RM_RefrigeratorDisconnected>Охлаждение приостановлено. Подсоедините полуприцеп к Веребуллу.</RM_RefrigeratorDisconnected>
   <RM_RefrigeratorDry>Охлаждение приостановлено. Заправьте тягач.</RM_RefrigeratorDry>
-  <RM_TankerOneLiquid>Цистерна вмещает только один вид жидкости. Для смены груза отмените погрузку и полностью опустошите цистерну.</RM_TankerOneLiquid>
+  <RM_TankerOneLiquid>Перед сменой жидкости отмените погрузку и опустошите цистерну.</RM_TankerOneLiquid>
   <RM_PumpFill>В цистерну</RM_PumpFill>
   <RM_PumpFillDesc>Набрать жидкость из подключённого источника. Выберите количество или запустите насос без отсечки.</RM_PumpFillDesc>
   <RM_PumpDrain>Из цистерны</RM_PumpDrain>

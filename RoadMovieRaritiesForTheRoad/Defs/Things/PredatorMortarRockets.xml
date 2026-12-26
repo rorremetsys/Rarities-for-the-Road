@@ -3,7 +3,7 @@
   <ThingDef ParentName="RM_PredatorAmmoBase">
     <defName>RM_PredatorIncendiaryRound</defName>
     <label>M577 incendiary rocket</label>
-    <description>An orange-banded rocket that starts fires and scatters burning fuel.</description>
+    <description>Scatters burning fuel on impact.</description>
     <graphicData><color>(247,139,57)</color></graphicData>
     <uiIconPath>Things/Projectile/Predator/RoundIncendiary</uiIconPath>
     <projectileWhenLoaded>RM_PredatorIncendiaryRocket</projectileWhenLoaded>
@@ -31,7 +31,7 @@
   <ThingDef ParentName="RM_PredatorAmmoBase">
     <defName>RM_PredatorEMPRound</defName>
     <label>M577 EMP rocket</label>
-    <description>A steel-blue band marks a rocket that stuns mechanoids and disrupts susceptible electronics.</description>
+    <description>Stuns mechanoids and disrupts vulnerable electronics.</description>
     <graphicData><color>(141,190,220)</color></graphicData>
     <uiIconPath>Things/Projectile/Predator/RoundEMP</uiIconPath>
     <projectileWhenLoaded>RM_PredatorEMPRocket</projectileWhenLoaded>
@@ -59,7 +59,7 @@
   <ThingDef ParentName="RM_PredatorAmmoBase">
     <defName>RM_PredatorSmokeRound</defName>
     <label>M577 smoke rocket</label>
-    <description>A white-banded rocket that covers the impact area in smoke and obscures targeting.</description>
+    <description>Creates a smoke screen that interferes with aiming.</description>
     <graphicData><color>(255,255,255)</color></graphicData>
     <uiIconPath>Things/Projectile/Predator/RoundSmoke</uiIconPath>
     <projectileWhenLoaded>RM_PredatorSmokeRocket</projectileWhenLoaded>
@@ -87,7 +87,7 @@
   <ThingDef ParentName="RM_PredatorAmmoBase">
     <defName>RM_PredatorFirefoamRound</defName>
     <label>M577 firefoam rocket</label>
-    <description>A pale mint band marks a rocket that extinguishes fires and spreads firefoam. Can reveal a hidden creature.</description>
+    <description>Firefoam puts out fires and can reveal hidden creatures.</description>
     <graphicData><color>(177,222,189)</color></graphicData>
     <uiIconPath>Things/Projectile/Predator/RoundFirefoam</uiIconPath>
     <projectileWhenLoaded>RM_PredatorFirefoamRocket</projectileWhenLoaded>
@@ -116,7 +116,7 @@
     <defName>RM_PredatorAntigrainRound</defName>
     <statBases><MarketValue>1235</MarketValue></statBases>
     <label>M577 antigrain rocket</label>
-    <description>A rare and devastating black-banded rocket fitted with an antigrain warhead. It leaves a big crater at the impact point.</description>
+    <description>A rare antigrain warhead that leaves a large crater on impact.</description>
     <graphicData><color>(16,16,18)</color></graphicData>
     <uiIconPath>Things/Projectile/Predator/RoundAntigrain</uiIconPath>
     <projectileWhenLoaded>RM_PredatorAntigrainRocket</projectileWhenLoaded>
@@ -144,7 +144,7 @@
   <ThingDef ParentName="RM_PredatorAmmoBase" MayRequire="Ludeon.RimWorld.Biotech">
     <defName>RM_PredatorToxicRound</defName>
     <label>M577 tox gas rocket</label>
-    <description>A yellow-green band marks a rocket that releases tox gas over ten seconds.</description>
+    <description>Releases tox gas for 10 seconds.</description>
     <graphicData><color>(192,224,99)</color></graphicData>
     <uiIconPath>Things/Projectile/Predator/RoundToxic</uiIconPath>
     <projectileWhenLoaded>RM_PredatorToxicRocket</projectileWhenLoaded>
@@ -196,7 +196,7 @@
   <ThingDef ParentName="RM_PredatorAmmoBase" MayRequire="Ludeon.RimWorld.Anomaly">
     <defName>RM_PredatorDeadlifeRound</defName>
     <label>M577 deadlife dust rocket</label>
-    <description>A violet band marks a rocket that releases deadlife dust, raising nearby corpses as shamblers.</description>
+    <description>Releases deadlife dust that raises nearby corpses as shamblers.</description>
     <graphicData><color>(177,85,245)</color></graphicData>
     <uiIconPath>Things/Projectile/Predator/RoundDeadlife</uiIconPath>
     <projectileWhenLoaded>RM_PredatorDeadlifeRocket</projectileWhenLoaded>

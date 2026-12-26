@@ -8,7 +8,7 @@
         <key>PerunRadarMount</key>
         <researchPrerequisites><li>AdvancedFabrication</li></researchPrerequisites>
         <label>Radar turret</label>
-        <description>Radar raises the interception chance from 60% to 80% per missile and from 15% to 30% per shot with the point-defense autocannon. It also lets Perun’s Axe engage airborne targets in air defense mode. With this turret, the Thunder Cannon runs on battery power alone.</description>
+        <description>Radar raises interception chances to 80% per missile and 30% per point-defense shot. It enables air defense for Perun’s Axe. The Thunder Cannon runs on battery power only.</description>
         <icon>UI/Perun/RadarTurret</icon>
         <gridCoordinate>(7,2)</gridCoordinate>
         <disableIfUpgradeNodesEnabled><li>PerunCoilMount</li><li>PerunStandardMount</li></disableIfUpgradeNodesEnabled>
@@ -39,7 +39,7 @@
           <li>ChargedShot</li>
         </researchPrerequisites>
         <label>Tesla turret</label>
-        <description>The chrome sphere attracts lightning and converts it into usable energy. Once the battery is full, further strikes charge a booster battery that stores up to five of Perun's Arrows for the Thunder Cannon. The sphere dissipates excess energy from energy weapon hits and absorbs 25% of energy damage even with a full battery. Only lightning can produce Perun's Arrows.</description>
+        <description>The chrome sphere draws lightning to charge the battery. At full charge, each strike adds one of Perun’s Arrows to a reserve of five for the Thunder Cannon. The sphere absorbs 25% of energy damage even at full charge.</description>
         <icon>UI/Perun/TeslaTurret</icon>
         <gridCoordinate>(10,2)</gridCoordinate>
         <disableIfUpgradeNodesEnabled><li>PerunRadarMount</li><li>PerunStandardMount</li></disableIfUpgradeNodesEnabled>
@@ -70,7 +70,7 @@
           <li>MultibarrelWeapons</li>
         </researchPrerequisites>
         <label>Perun's Axe Autocannon 30mm</label>
-        <description>Perun's Axe fits any turret. With the radar turret, the autocannon can switch to air defense mode and automatically intercept airborne targets.</description>
+        <description>Fits any turret. With radar, Perun’s Axe can automatically engage airborne targets.</description>
         <icon>Things/Vehicles/FieldEquipment/RimTank/Turrets/Rotary</icon>
         <gridCoordinate>(7,5)</gridCoordinate>
         <disableIfUpgradeNodesEnabled><li>PerunTeslaMount</li><li>PerunCannonMount</li></disableIfUpgradeNodesEnabled>
@@ -134,8 +134,8 @@
         <description>Intercepts missiles, mortar shells, drop pods and aircraft. Each shot has a 15% chance to hit, or 30% with radar.</description>
         <icon>Things/Vehicles/FieldEquipment/RimTank/Turrets/MachineGun</icon>
         <gridCoordinate>(7,8)</gridCoordinate>
-        <disableIfUpgradeNodesEnabled><li>PerunInterceptorMount</li><li>PerunMachineGunMount</li></disableIfUpgradeNodesEnabled>
-        <replaces><li>PerunInterceptorMount</li><li>PerunMachineGunMount</li></replaces>
+        <disableIfUpgradeNodesEnabled><li>PerunMachineGunMount</li><li>PerunHeavyMount</li><li>PerunInterceptorMount</li></disableIfUpgradeNodesEnabled>
+        <replaces><li>PerunMachineGunMount</li><li>PerunHeavyMount</li><li>PerunInterceptorMount</li></replaces>
         <work>1500</work>
         <ingredients><Steel>25</Steel><ComponentIndustrial>1</ComponentIndustrial><ReinforcedBarrel>4</ReinforcedBarrel></ingredients>
         <upgrades>
@@ -158,8 +158,8 @@
         <description>Intercepts missiles, mortar shells, drop pods and aircraft. Each launch has a 60% chance to hit, or 80% with radar.</description>
         <icon>UI/Perun/InterceptorMissiles</icon>
         <gridCoordinate>(10,8)</gridCoordinate>
-        <disableIfUpgradeNodesEnabled><li>PerunQuadMount</li><li>PerunMachineGunMount</li></disableIfUpgradeNodesEnabled>
-        <replaces><li>PerunQuadMount</li><li>PerunMachineGunMount</li></replaces>
+        <disableIfUpgradeNodesEnabled><li>PerunMachineGunMount</li><li>PerunHeavyMount</li><li>PerunQuadMount</li></disableIfUpgradeNodesEnabled>
+        <replaces><li>PerunMachineGunMount</li><li>PerunHeavyMount</li><li>PerunQuadMount</li></replaces>
         <work>1500</work>
         <ingredients><Steel>25</Steel><ComponentIndustrial>1</ComponentIndustrial></ingredients>
         <upgrades>
@@ -179,7 +179,7 @@
         <key>PerunSmoke</key>
         <researchPrerequisites><li>SmokepopBelt</li></researchPrerequisites>
         <label>Smoke launchers</label>
-        <description>Fits any turret. Each of three paired launches lays down a stationary smoke screen for about a minute and breaks incoming missile locks.</description>
+        <description>Fits any turret. Three paired salvos each break missile locks and lay a smoke screen for about a minute.</description>
         <icon>Things/Vehicles/FieldEquipment/RimTank/Turrets/Smoke/Icon</icon>
         <gridCoordinate>(1,2)</gridCoordinate>
         <work>1200</work>
@@ -216,7 +216,7 @@
       <li>
         <key>PerunCannonMount</key>
         <label>90 mm cannon</label>
-        <description>The same 90 mm gun as the MGS Bullfrog. The autoloader draws shells from the tank’s cargo.</description>
+        <description>The autoloader draws 90 mm shells from the tank’s cargo.</description>
         <icon>UI/Perun/Cannon90</icon>
         <gridCoordinate>(4,5)</gridCoordinate>
         <disableIfUpgradeNodesEnabled><li>PerunAxeMount</li><li>PerunTeslaMount</li></disableIfUpgradeNodesEnabled>
@@ -244,11 +244,11 @@
       <li>
         <key>PerunMachineGunMount</key>
         <label>roof-mounted machine gun</label>
-        <description>The gunner can aim the machine gun independently of the main gun. A colonist reloads its 200-round belt from outside the tank.</description>
+        <description>The gunner aims independently of the main gun. The 200-round belt must be changed from outside.</description>
         <icon>Things/Vehicles/ChemfuelTruck/Turret</icon>
-        <gridCoordinate>(4,8)</gridCoordinate>
-        <disableIfUpgradeNodesEnabled><li>PerunQuadMount</li><li>PerunInterceptorMount</li></disableIfUpgradeNodesEnabled>
-        <replaces><li>PerunQuadMount</li><li>PerunInterceptorMount</li></replaces>
+        <gridCoordinate>(1,8)</gridCoordinate>
+        <disableIfUpgradeNodesEnabled><li>PerunHeavyMount</li><li>PerunQuadMount</li><li>PerunInterceptorMount</li></disableIfUpgradeNodesEnabled>
+        <replaces><li>PerunHeavyMount</li><li>PerunQuadMount</li><li>PerunInterceptorMount</li></replaces>
         <work>250</work>
         <ingredients><Steel>60</Steel><ComponentIndustrial>4</ComponentIndustrial></ingredients>
         <upgrades>
@@ -259,6 +259,31 @@
                 <def>RM_PerunRoofMG</def><drawLayer>6</drawLayer>
                 <manualTargeting>true</manualTargeting><autoTargeting>true</autoTargeting>
                 <aimPieOffset>(0,1.04)</aimPieOffset>
+                <renderProperties><north>(0.455287,-0.314603)</north></renderProperties>
+              </li>
+            </turrets>
+          </li>
+        </upgrades>
+      </li>
+      <li>
+        <key>PerunHeavyMount</key>
+        <researchPrerequisites><li>GasOperation</li></researchPrerequisites>
+        <label>Heavy machine gun</label>
+        <description>The gunner reloads the 50-round belt from cargo.</description>
+        <icon>Things/Vehicles/RimMGS/TurretUpper</icon>
+        <gridCoordinate>(4,8)</gridCoordinate>
+        <disableIfUpgradeNodesEnabled><li>PerunMachineGunMount</li><li>PerunQuadMount</li><li>PerunInterceptorMount</li></disableIfUpgradeNodesEnabled>
+        <replaces><li>PerunMachineGunMount</li><li>PerunQuadMount</li><li>PerunInterceptorMount</li></replaces>
+        <work>380</work>
+        <ingredients><Steel>55</Steel><ComponentIndustrial>3</ComponentIndustrial></ingredients>
+        <upgrades>
+          <li Class="RimTankSprites.PerunTurretUpgrade">
+            <turrets>
+              <li>
+                <key>Upper</key><parentKey>Housing</parentKey>
+                <def>RM_MGSHeavyMG</def><drawLayer>6</drawLayer>
+                <manualTargeting>true</manualTargeting><autoTargeting>true</autoTargeting>
+                <aimPieOffset>(0,0.928)</aimPieOffset>
                 <renderProperties><north>(0.455287,-0.314603)</north></renderProperties>
               </li>
             </turrets>

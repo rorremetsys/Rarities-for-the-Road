@@ -32,6 +32,7 @@
       <RM_PLCServoDrive>1</RM_PLCServoDrive><ReinforcedBarrel>1</ReinforcedBarrel>
       <VVE_CarSuspension>6</VVE_CarSuspension>
       <VVE_CarBattery>4</VVE_CarBattery>
+      <VVE_CarRadiator>1</VVE_CarRadiator>
       <VVE_CarWiring>6</VVE_CarWiring>
     </costList>
   </Vehicles.VehicleBuildDef>

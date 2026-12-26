@@ -16,7 +16,16 @@ public class VehicleReload : DefModExtension
 
     internal bool Ready(VehicleTurret turret)
     {
+        // A refit can assign this weapon to a converted passenger seat.
         var seat = turret.vehicle?.GetHandler(gunnerRole);
+        if (seat == null && turret.vehicle != null)
+            foreach (var handler in turret.vehicle.handlers)
+                if ((handler.role.HandlingTypes & HandlingType.Turret) != 0 &&
+                    handler.role.TurretIds?.Contains(turret.key) == true)
+                {
+                    seat = handler;
+                    break;
+                }
         if (seat?.RoleFulfilled != true) return false;
         foreach (Pawn pawn in seat.thingOwner)
             if (seat.CanOperateRole(pawn) && pawn.stances?.stunner?.Stunned != true) return true;

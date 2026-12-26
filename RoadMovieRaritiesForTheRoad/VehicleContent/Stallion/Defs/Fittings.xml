@@ -7,7 +7,7 @@
         <key>RM_StallionBigFootChassis</key>
         <researchPrerequisites><li>EngineAdvanced</li></researchPrerequisites>
         <label>Big Foot chassis</label>
-        <description>Fit larger rear wheels and six sweeping side exhausts. Increase base top speed, acceleration and the world speed multiplier by 24% each. Installed equipment and paint stay with the car.</description>
+        <description>The Big Foot chassis increases base top speed, acceleration and the world speed multiplier by 24% each.</description>
         <icon>Things/Vehicles/Stallion/BigFoot/Body_east</icon>
         <gridCoordinate>(6,6)</gridCoordinate>
         <work>600</work>
@@ -29,7 +29,7 @@
         <key>RM_StallionMachineGuns</key>
         <researchPrerequisites><li>GasOperation</li></researchPrerequisites>
         <label>Fixed machine guns</label>
-        <description>Fit a twin-barrel machine gun at each front fender. The driver fires within 30 degrees to either side of the car's heading.</description>
+        <description>The driver fires two twin machine guns in a 60° forward arc.</description>
         <icon>UI/Stallion/MachineGuns</icon>
         <gridCoordinate>(3,3)</gridCoordinate>
         <work>1600</work>
@@ -52,7 +52,7 @@
         <key>RM_StallionSupercharger</key>
         <researchPrerequisites><li>EngineAdvanced</li></researchPrerequisites>
         <label>Supercharger</label>
-        <description>Fit a hood-mounted blower. The engine boosts top speed by 20% and acceleration by 60%. An extra 20% world speed bonus brings the total caravan speed increase to 44%. Fuel consumption rises by 40%.</description>
+        <description>Increases top speed by 20%, acceleration by 60% and caravan speed by 44%. Fuel use rises by 40%.</description>
         <icon>UI/Commands/RM_Supercharger</icon>
         <gridCoordinate>(6,3)</gridCoordinate>
         <work>180</work>
@@ -81,7 +81,7 @@
         <key>RM_StallionBigFootChassis</key>
         <researchPrerequisites><li>EngineAdvanced</li></researchPrerequisites>
         <label>Big Foot chassis</label>
-        <description>Fit larger rear wheels and six sweeping side exhausts. Increase base top speed, acceleration and the world speed multiplier by 24% each. Installed equipment and paint stay with the car.</description>
+        <description>The Big Foot chassis increases base top speed, acceleration and the world speed multiplier by 24% each.</description>
         <icon>Things/Vehicles/Stallion/BigFootPolice/Body_east</icon>
         <gridCoordinate>(6,6)</gridCoordinate>
         <work>600</work>
@@ -103,7 +103,7 @@
         <key>RM_StallionMachineGuns</key>
         <researchPrerequisites><li>GasOperation</li></researchPrerequisites>
         <label>Fixed machine guns</label>
-        <description>Fit a twin-barrel machine gun at each front fender. The driver fires within 30 degrees to either side of the car's heading.</description>
+        <description>The driver fires two twin machine guns in a 60° forward arc.</description>
         <icon>UI/Stallion/MachineGuns</icon>
         <gridCoordinate>(3,3)</gridCoordinate>
         <work>1600</work>
@@ -128,7 +128,7 @@
         <key>RM_StallionSupercharger</key>
         <researchPrerequisites><li>EngineAdvanced</li></researchPrerequisites>
         <label>Supercharger</label>
-        <description>Fit a hood-mounted blower. The engine boosts top speed by 20% and acceleration by 60%. An extra 20% world speed bonus brings the total caravan speed increase to 44%. Fuel consumption rises by 40%.</description>
+        <description>Increases top speed by 20%, acceleration by 60% and caravan speed by 44%. Fuel use rises by 40%.</description>
         <icon>UI/Commands/RM_Supercharger</icon>
         <gridCoordinate>(6,3)</gridCoordinate>
         <work>180</work>

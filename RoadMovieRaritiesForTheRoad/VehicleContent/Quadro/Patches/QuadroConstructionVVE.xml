@@ -12,6 +12,7 @@
               <ComponentWheelTire>4</ComponentWheelTire>
               <VVE_CarFuelTank>1</VVE_CarFuelTank>
               <VVE_CarSuspension>2</VVE_CarSuspension>
+              <VVE_CarBattery>1</VVE_CarBattery>
               <Steel>80</Steel>
               <ComponentIndustrial>4</ComponentIndustrial>
             </costList>

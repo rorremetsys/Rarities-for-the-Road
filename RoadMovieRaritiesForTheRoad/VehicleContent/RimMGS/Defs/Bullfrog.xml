@@ -8,9 +8,9 @@
   <Vehicles.VehicleDef ParentName="RM_BullfrogChassis">
     <defName>RM_RimMGS</defName>
     <label>MGS Bullfrog</label>
-    <description>An electric fire support vehicle on a hover chassis. The gunner operates a 90 mm cannon with an autoloader and a heavy machine gun in a separate turret on top of the main turret. Seats two, a driver and a gunner.</description>
+    <description>An electric fire support vehicle on a hover chassis. The gunner operates a 90 mm cannon with an autoloader and a replaceable roof turret fitted with a heavy machine gun as standard. Seats two, a driver and a gunner.</description>
     <buildDef>RM_RimMGS_Blueprint</buildDef>
-    <statBases><MarketValue>6800</MarketValue><PackRadius>6.9</PackRadius></statBases>
+    <statBases><MarketValue>8300</MarketValue><PackRadius>6.9</PackRadius></statBases>
     <vehicleStats><Mass>440</Mass><CargoCapacity>350</CargoCapacity><MoveSpeed>10</MoveSpeed></vehicleStats>
     <graphicData>
       <texPath>Things/Vehicles/RimMGS/Body</texPath>
@@ -38,6 +38,7 @@
         </li></bodies>
       </li>
       <li Class="Vehicles.CompProperties_VehicleTurrets">
+        <compClass>RimTankSprites.RoofWeaponMounts</compClass>
         <turrets>
           <li>
             <key>Main</key><def>RM_MGSCannon</def><drawLayer>5</drawLayer>
@@ -76,10 +77,11 @@
     <thingToSpawn>RM_RimMGS</thingToSpawn><size>(4,7)</size>
     <graphicData><texPath>Things/Vehicles/RimMGS/Body</texPath><drawSize>(5.75,9)</drawSize></graphicData>
     <costList Inherit="False">
-      <RM_CompositeArmorPlate>5</RM_CompositeArmorPlate>
-      <Steel>570</Steel><Plasteel>115</Plasteel>
-      <ComponentIndustrial>22</ComponentIndustrial><ComponentSpacer>4</ComponentSpacer>
-      <VVE_CarBattery MayRequire="oskarpotocki.vanillavehiclesexpanded">1</VVE_CarBattery>
+      <RM_CompositeArmorPlate>10</RM_CompositeArmorPlate>
+      <Steel>630</Steel><Plasteel>115</Plasteel>
+      <ComponentIndustrial>24</ComponentIndustrial><ComponentSpacer>4</ComponentSpacer>
+      <VVE_CarBattery MayRequire="oskarpotocki.vanillavehiclesexpanded">2</VVE_CarBattery>
+      <VVE_CarRadiator MayRequire="oskarpotocki.vanillavehiclesexpanded">1</VVE_CarRadiator>
       <VVE_CarWiring MayRequire="oskarpotocki.vanillavehiclesexpanded">1</VVE_CarWiring>
       <RM_ElectricMotor>2</RM_ElectricMotor>
       <RM_MotorWheel>4</RM_MotorWheel>
@@ -115,6 +117,104 @@
           </graphicData>
         </li></graphicOverlays>
       </li>
+      <li>
+        <key>RM_MGSMachineGunMount</key>
+        <researchPrerequisites><li>GunTurrets</li></researchPrerequisites>
+        <label>Roof-mounted machine gun</label>
+        <description>The gunner aims independently of the main gun. The 200-round belt must be changed from outside.</description>
+        <icon>Things/Vehicles/ChemfuelTruck/Turret</icon>
+        <gridCoordinate>(2,6)</gridCoordinate>
+        <disableIfUpgradeNodesEnabled><li>RM_MGSHeavyMount</li><li>RM_MGSQuadMount</li><li>RM_MGSInterceptorMount</li></disableIfUpgradeNodesEnabled>
+        <replaces><li>RM_MGSHeavyMount</li><li>RM_MGSQuadMount</li><li>RM_MGSInterceptorMount</li></replaces>
+        <work>250</work>
+        <ingredients><Steel>60</Steel><ComponentIndustrial>4</ComponentIndustrial></ingredients>
+        <upgrades>
+          <li Class="RimTankSprites.RemovableTurretUpgrade">
+            <turrets>
+              <li>
+                <key>Upper</key><parentKey>Main</parentKey>
+                <def>RM_PerunRoofMG</def><drawLayer>6</drawLayer>
+                <manualTargeting>true</manualTargeting><autoTargeting>true</autoTargeting>
+                <aimPieOffset>(0,1.04)</aimPieOffset>
+                <renderProperties><north>(0.379259,0.261575)</north></renderProperties>
+              </li>
+            </turrets>
+          </li>
+        </upgrades>
+      </li>
+      <li>
+        <key>RM_MGSHeavyMount</key>
+        <researchPrerequisites><li>GasOperation</li></researchPrerequisites>
+        <label>Heavy machine gun</label>
+        <description>The gunner reloads the 50-round belt from cargo.</description>
+        <icon>Things/Vehicles/RimMGS/TurretUpper</icon>
+        <gridCoordinate>(5,6)</gridCoordinate>
+        <disableIfUpgradeNodesEnabled><li>RM_MGSMachineGunMount</li><li>RM_MGSQuadMount</li><li>RM_MGSInterceptorMount</li></disableIfUpgradeNodesEnabled>
+        <replaces><li>RM_MGSMachineGunMount</li><li>RM_MGSQuadMount</li><li>RM_MGSInterceptorMount</li></replaces>
+        <work>380</work>
+        <ingredients><Steel>55</Steel><ComponentIndustrial>3</ComponentIndustrial></ingredients>
+        <upgrades>
+          <li Class="RimTankSprites.RemovableTurretUpgrade">
+            <turrets>
+              <li>
+                <key>Upper</key><parentKey>Main</parentKey>
+                <def>RM_MGSHeavyMG</def><drawLayer>6</drawLayer>
+                <manualTargeting>true</manualTargeting><autoTargeting>true</autoTargeting>
+                <aimPieOffset>(0,0.928)</aimPieOffset>
+                <renderProperties><north>(0.379259,0.261575)</north></renderProperties>
+              </li>
+            </turrets>
+          </li>
+        </upgrades>
+      </li>
+      <li>
+        <key>RM_MGSQuadMount</key>
+        <researchPrerequisites><li>HeavyTurrets</li><li>MultibarrelWeapons</li></researchPrerequisites>
+        <label>Quad autocannon</label>
+        <description>Intercepts missiles, mortar shells, drop pods and aircraft. Each shot has a 15% chance to hit.</description>
+        <icon>Things/Vehicles/FieldEquipment/RimTank/Turrets/MachineGun</icon>
+        <gridCoordinate>(8,6)</gridCoordinate>
+        <disableIfUpgradeNodesEnabled><li>RM_MGSMachineGunMount</li><li>RM_MGSHeavyMount</li><li>RM_MGSInterceptorMount</li></disableIfUpgradeNodesEnabled>
+        <replaces><li>RM_MGSMachineGunMount</li><li>RM_MGSHeavyMount</li><li>RM_MGSInterceptorMount</li></replaces>
+        <work>1500</work>
+        <ingredients><Steel>25</Steel><ComponentIndustrial>1</ComponentIndustrial><ReinforcedBarrel>4</ReinforcedBarrel></ingredients>
+        <upgrades>
+          <li Class="RimTankSprites.RemovableTurretUpgrade">
+            <turrets>
+              <li Class="RimTankSprites.QuadTurret">
+                <key>Upper</key><parentKey>Main</parentKey>
+                <def>RM_PerunQuad</def><drawLayer>6</drawLayer>
+                <manualTargeting>false</manualTargeting><autoTargeting>false</autoTargeting><targeting>None</targeting>
+                <renderProperties><north>(0.379259,0.261575)</north></renderProperties>
+              </li>
+            </turrets>
+          </li>
+        </upgrades>
+      </li>
+      <li>
+        <key>RM_MGSInterceptorMount</key>
+        <researchPrerequisites><li>RocketswarmLauncher</li></researchPrerequisites>
+        <label>Interceptor missiles</label>
+        <description>Intercepts missiles, mortar shells, drop pods and aircraft. Each launch has a 60% chance to hit.</description>
+        <icon>UI/Perun/InterceptorMissiles</icon>
+        <gridCoordinate>(11,6)</gridCoordinate>
+        <disableIfUpgradeNodesEnabled><li>RM_MGSMachineGunMount</li><li>RM_MGSHeavyMount</li><li>RM_MGSQuadMount</li></disableIfUpgradeNodesEnabled>
+        <replaces><li>RM_MGSMachineGunMount</li><li>RM_MGSHeavyMount</li><li>RM_MGSQuadMount</li></replaces>
+        <work>1500</work>
+        <ingredients><Steel>25</Steel><ComponentIndustrial>1</ComponentIndustrial></ingredients>
+        <upgrades>
+          <li Class="RimTankSprites.RemovableTurretUpgrade">
+            <turrets>
+              <li Class="RimTankSprites.RocketCountTurret">
+                <key>Upper</key><parentKey>Main</parentKey>
+                <def>RM_RimTankRocketPods</def><drawLayer>6</drawLayer>
+                <manualTargeting>false</manualTargeting><autoTargeting>false</autoTargeting><targeting>None</targeting>
+                <renderProperties><north>(0.379259,0.261575)</north></renderProperties>
+              </li>
+            </turrets>
+          </li>
+        </upgrades>
+      </li>
     </nodes>
   </Vehicles.UpgradeTreeDef>
   <ThingDef ParentName="BaseBullet">
@@ -134,7 +234,7 @@
   </ThingDef>
   <Vehicles.VehicleTurretDef Name="RM_Bullfrog90" ParentName="VehicleTurretBase">
     <defName>RM_MGSCannon</defName><label>90 mm cannon</label>
-    <description>The main turret of the MGS Bullfrog. Its autoloader feeds the 90 mm cannon from the vehicle’s cargo.</description>
+    <description>The autoloader draws 90 mm shells from the cargo bay.</description>
     <turretType>Rotatable</turretType><projectile>RM_MGS90Shell</projectile><shotSound>InfernoCannon_Fire</shotSound>
     <warmUpTimer>1.8</warmUpTimer><reloadTimer>5.6</reloadTimer><rotationSpeed>2</rotationSpeed>
     <minRange>5.9</minRange><maxRange>59.9</maxRange><projectileOffset>5.136</projectileOffset>
@@ -157,7 +257,8 @@
   </Vehicles.VehicleTurretDef>
   <Vehicles.VehicleTurretDef ParentName="RM_MountedKord">
     <defName>RM_MGSHeavyMG</defName><label>Heavy machine gun</label>
-    <description>The gunner can aim the roof-mounted heavy machine gun independently of the main turret.</description>
+    <description>The gunner aims the heavy machine gun independently and reloads its 50-round belt from cargo.</description>
+    <restrictionType>RimTankSprites.PerunBearing</restrictionType>
     <projectileOffset>0.928</projectileOffset>
     <projectileShifting Inherit="False"><li>0.083</li></projectileShifting>
     <modExtensions><li Class="RoadMovie.Integrations.VehicleBeltFeed"><gunnerRole>gunner</gunnerRole></li></modExtensions>

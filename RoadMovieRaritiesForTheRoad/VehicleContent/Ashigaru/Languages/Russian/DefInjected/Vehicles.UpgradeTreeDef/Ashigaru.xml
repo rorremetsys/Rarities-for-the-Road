@@ -5,33 +5,33 @@
   <RM_AshigaruPoliceUpgrades.nodes.4.label>Шасси монстр-трака</RM_AshigaruPoliceUpgrades.nodes.4.label>
   <RM_AshigaruPoliceUpgrades.nodes.4.description>Выбор царя дорог. Модифицирует шасси и ходовую часть для установки огромных колёс от сельхозтехники. Позволяет беспрепятственно проезжать через невысокие препятствия и даже давить низкие враждебные машины. Значительно увеличивает размер автомобиля. Не может использовать фаркоп.</RM_AshigaruPoliceUpgrades.nodes.4.description>
   <RM_AshigaruUpgrades.nodes.0.label>Корд</RM_AshigaruUpgrades.nodes.0.label>
-  <RM_AshigaruUpgrades.nodes.0.description>Крупнокалиберный пулемёт. Можно стрелять в движении, но попасть в цель будет труднее. Необходим стрелок. Снижает пассажировместимость кузова.</RM_AshigaruUpgrades.nodes.0.description>
+  <RM_AshigaruUpgrades.nodes.0.description>Крупнокалиберный пулемёт менее точен в движении. В кузове помещаются стрелок и два пассажира.</RM_AshigaruUpgrades.nodes.0.description>
   <RM_AshigaruPoliceUpgrades.nodes.0.label>Корд</RM_AshigaruPoliceUpgrades.nodes.0.label>
-  <RM_AshigaruPoliceUpgrades.nodes.0.description>Крупнокалиберный пулемёт. Можно стрелять в движении, но попасть в цель будет труднее. Необходим стрелок. Снижает пассажировместимость кузова.</RM_AshigaruPoliceUpgrades.nodes.0.description>
+  <RM_AshigaruPoliceUpgrades.nodes.0.description>Крупнокалиберный пулемёт менее точен в движении. В кузове помещаются стрелок и два пассажира.</RM_AshigaruPoliceUpgrades.nodes.0.description>
   <RM_AshigaruUpgrades.nodes.1.label>Суперчарджер</RM_AshigaruUpgrades.nodes.1.label>
-  <RM_AshigaruUpgrades.nodes.1.description>Установить нагнетатель на капот. Максимальная скорость возрастает на 20%, ускорение на 60%, а расход топлива на 40%. С учётом дополнительного бонуса к скорости на карте мира в 20% караван движется на 44% быстрее.</RM_AshigaruUpgrades.nodes.1.description>
+  <RM_AshigaruUpgrades.nodes.1.description>Максимальная скорость растёт на 20%, ускорение на 60%, скорость каравана на 44%. Расход топлива увеличивается на 40%.</RM_AshigaruUpgrades.nodes.1.description>
   <RM_AshigaruPoliceUpgrades.nodes.1.label>Суперчарджер</RM_AshigaruPoliceUpgrades.nodes.1.label>
-  <RM_AshigaruPoliceUpgrades.nodes.1.description>Установить нагнетатель на капот. Максимальная скорость возрастает на 20%, ускорение на 60%, а расход топлива на 40%. С учётом дополнительного бонуса к скорости на карте мира в 20% караван движется на 44% быстрее.</RM_AshigaruPoliceUpgrades.nodes.1.description>
+  <RM_AshigaruPoliceUpgrades.nodes.1.description>Максимальная скорость растёт на 20%, ускорение на 60%, скорость каравана на 44%. Расход топлива увеличивается на 40%.</RM_AshigaruPoliceUpgrades.nodes.1.description>
   <RM_AshigaruPoliceUpgrades.nodes.5.label>Проблесковая балка</RM_AshigaruPoliceUpgrades.nodes.5.label>
   <RM_AshigaruPoliceUpgrades.nodes.5.description>Установите на крышу красно-синюю мигалку. Её можно включать и выключать. Вас вряд ли начнут пропускать на дороге, но, возможно, будут уважать и бояться.</RM_AshigaruPoliceUpgrades.nodes.5.description>
   <RM_AshigaruUpgrades.nodes.0.upgrades.0.roles.2.label>стрелок</RM_AshigaruUpgrades.nodes.0.upgrades.0.roles.2.label>
   <RM_AshigaruUpgrades.nodes.0.upgrades.0.roles.3.label>места за стрелком</RM_AshigaruUpgrades.nodes.0.upgrades.0.roles.3.label>
   <RM_AshigaruUpgrades.nodes.2.label>Карл Густав</RM_AshigaruUpgrades.nodes.2.label>
-  <RM_AshigaruUpgrades.nodes.2.description>Безоткатное орудие. Требует остановки для выстрела. Необходим стрелок. Снижает пассажировместимость кузова.</RM_AshigaruUpgrades.nodes.2.description>
+  <RM_AshigaruUpgrades.nodes.2.description>Безоткатное орудие стреляет только с места. В кузове помещаются стрелок и два пассажира.</RM_AshigaruUpgrades.nodes.2.description>
   <RM_AshigaruUpgrades.nodes.2.upgrades.0.roles.2.label>стрелок</RM_AshigaruUpgrades.nodes.2.upgrades.0.roles.2.label>
   <RM_AshigaruUpgrades.nodes.2.upgrades.0.roles.3.label>места за стрелком</RM_AshigaruUpgrades.nodes.2.upgrades.0.roles.3.label>
   <RM_AshigaruUpgrades.nodes.3.label>ПТУР Фагот</RM_AshigaruUpgrades.nodes.3.label>
-  <RM_AshigaruUpgrades.nodes.3.description>ПТУР. Требует остановки для выстрела. Эффективен против одиночных бронированных целей. Ракета сопровождает цель, пока оператор может её видеть. Необходим стрелок. Снижает пассажировместимость кузова.</RM_AshigaruUpgrades.nodes.3.description>
+  <RM_AshigaruUpgrades.nodes.3.description>Пуск ПТУР только с места. Стрелок должен видеть цель до попадания. В кузове остаются два пассажирских места.</RM_AshigaruUpgrades.nodes.3.description>
   <RM_AshigaruUpgrades.nodes.3.upgrades.0.roles.2.label>стрелок</RM_AshigaruUpgrades.nodes.3.upgrades.0.roles.2.label>
   <RM_AshigaruUpgrades.nodes.3.upgrades.0.roles.3.label>места за стрелком</RM_AshigaruUpgrades.nodes.3.upgrades.0.roles.3.label>
   <RM_AshigaruPoliceUpgrades.nodes.0.upgrades.0.roles.2.label>стрелок</RM_AshigaruPoliceUpgrades.nodes.0.upgrades.0.roles.2.label>
   <RM_AshigaruPoliceUpgrades.nodes.0.upgrades.0.roles.3.label>места за стрелком</RM_AshigaruPoliceUpgrades.nodes.0.upgrades.0.roles.3.label>
   <RM_AshigaruPoliceUpgrades.nodes.2.label>Карл Густав</RM_AshigaruPoliceUpgrades.nodes.2.label>
-  <RM_AshigaruPoliceUpgrades.nodes.2.description>Безоткатное орудие. Требует остановки для выстрела. Необходим стрелок. Снижает пассажировместимость кузова.</RM_AshigaruPoliceUpgrades.nodes.2.description>
+  <RM_AshigaruPoliceUpgrades.nodes.2.description>Безоткатное орудие стреляет только с места. В кузове помещаются стрелок и два пассажира.</RM_AshigaruPoliceUpgrades.nodes.2.description>
   <RM_AshigaruPoliceUpgrades.nodes.2.upgrades.0.roles.2.label>стрелок</RM_AshigaruPoliceUpgrades.nodes.2.upgrades.0.roles.2.label>
   <RM_AshigaruPoliceUpgrades.nodes.2.upgrades.0.roles.3.label>места за стрелком</RM_AshigaruPoliceUpgrades.nodes.2.upgrades.0.roles.3.label>
   <RM_AshigaruPoliceUpgrades.nodes.3.label>ПТУР Фагот</RM_AshigaruPoliceUpgrades.nodes.3.label>
-  <RM_AshigaruPoliceUpgrades.nodes.3.description>ПТУР. Требует остановки для выстрела. Эффективен против одиночных бронированных целей. Ракета сопровождает цель, пока оператор может её видеть. Необходим стрелок. Снижает пассажировместимость кузова.</RM_AshigaruPoliceUpgrades.nodes.3.description>
+  <RM_AshigaruPoliceUpgrades.nodes.3.description>Пуск ПТУР только с места. Стрелок должен видеть цель до попадания. В кузове остаются два пассажирских места.</RM_AshigaruPoliceUpgrades.nodes.3.description>
   <RM_AshigaruPoliceUpgrades.nodes.3.upgrades.0.roles.2.label>стрелок</RM_AshigaruPoliceUpgrades.nodes.3.upgrades.0.roles.2.label>
   <RM_AshigaruPoliceUpgrades.nodes.3.upgrades.0.roles.3.label>места за стрелком</RM_AshigaruPoliceUpgrades.nodes.3.upgrades.0.roles.3.label>
 </LanguageData>

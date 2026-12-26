@@ -3,7 +3,7 @@
   <RM_HoseConnect>Connect hose</RM_HoseConnect>
   <RM_HoseConnectDesc>Choose a tank, plumbing connection or fresh water within {0} cells of the tanker center. A hauler connects the hose. Then choose which way to pump.</RM_HoseConnectDesc>
   <RM_HoseDisconnect>Disconnect hose</RM_HoseDisconnect>
-  <RM_HoseDisconnectDesc>Put away the hose and close the valve boxes. You can then choose another connection.</RM_HoseDisconnectDesc>
+  <RM_HoseDisconnectDesc>Disconnect the hose to select a new connection.</RM_HoseDisconnectDesc>
   <RM_HoseReady>Hose connected · {0}. Choose a pumping direction.</RM_HoseReady>
   <RM_HoseWaterSource>fresh water</RM_HoseWaterSource>
   <RM_HoseIntakeOnly>Natural water sources only allow intake.</RM_HoseIntakeOnly>
@@ -34,15 +34,15 @@
   <RM_CancelTankerLoading>Cancel trailer loading</RM_CancelTankerLoading>
   <RM_TankerLoadingRemaining>Stop hauling to the trailer. Items still to deliver: {0}. Cargo already aboard stays in the trailer.</RM_TankerLoadingRemaining>
   <RM_TankerCargoMass>Selected: {0} / available: {1}</RM_TankerCargoMass>
-  <RM_TankerCargoOverweight>The trailer and hitch can take up to {0} more cargo. Select a smaller load.</RM_TankerCargoOverweight>
-  <RM_TankerLoadingStopped>Haulers skipped cargo that is no longer available or exceeds the rig’s remaining load allowance.</RM_TankerLoadingStopped>
+  <RM_TankerCargoOverweight>The rig can carry another {0}. Reduce the load.</RM_TankerCargoOverweight>
+  <RM_TankerLoadingStopped>Haulers skipped missing cargo and anything that would overload the rig.</RM_TankerLoadingStopped>
   <RM_Refrigerator>Cargo refrigeration</RM_Refrigerator>
-  <RM_RefrigeratorDesc>Prevent spoilage only in this semitrailer. Uses {0} chemfuel per day from the attached Werebull, even when stationary. Automatically resumes after refueling or hitching.</RM_RefrigeratorDesc>
+  <RM_RefrigeratorDesc>Cools only this trailer. Uses {0} chemfuel per day from the tractor, even when parked. Resumes after refueling or hitching.</RM_RefrigeratorDesc>
   <RM_RefrigeratorOff>Refrigeration off</RM_RefrigeratorOff>
   <RM_RefrigeratorRunning>Refrigeration active</RM_RefrigeratorRunning>
   <RM_RefrigeratorDisconnected>Refrigeration paused. Hitch to a Werebull.</RM_RefrigeratorDisconnected>
   <RM_RefrigeratorDry>Refrigeration paused. Refuel the tractor.</RM_RefrigeratorDry>
-  <RM_TankerOneLiquid>The tanker holds one type of liquid at a time. Cancel any loading order and empty the tank before switching liquids.</RM_TankerOneLiquid>
+  <RM_TankerOneLiquid>Cancel loading and empty the tanker before switching liquids.</RM_TankerOneLiquid>
   <RM_PumpFill>Draw liquid</RM_PumpFill>
   <RM_PumpFillDesc>Draw liquid from the connected source into the tanker. Choose an amount or run the pump without a limit.</RM_PumpFillDesc>
   <RM_PumpDrain>Discharge liquid</RM_PumpDrain>

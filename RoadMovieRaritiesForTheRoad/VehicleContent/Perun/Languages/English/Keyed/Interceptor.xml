@@ -5,10 +5,10 @@
   <RM_PerunInterceptReload>Reload ({0}/{1})</RM_PerunInterceptReload>
   <RM_PerunInterceptReloadTooltip>Reload the pods from cargo. Use 20 mm Fliegerfaust rockets with CE ammunition enabled, or high-explosive shells otherwise.</RM_PerunInterceptReloadTooltip>
   <RM_PerunInterceptReloadUnavailable>Requires a gunner, compatible ammunition and a ready launcher.</RM_PerunInterceptReloadUnavailable>
-  <RM_PerunNeedsMainMount>Fit the radar or Tesla turret first.</RM_PerunNeedsMainMount>
+  <RM_PerunNeedsMainMount>Fit a main turret first.</RM_PerunNeedsMainMount>
   <RM_PerunNeedsCollector>No Tesla sphere</RM_PerunNeedsCollector>
   <RM_PerunQuadReload>Reload the quad autocannon from cargo. Use 20×102 mm NATO rounds or their generic equivalent with CE ammunition enabled, or steel otherwise.</RM_PerunQuadReload>
   <RM_AxeAirDefense>Perun's Axe air defense</RM_AxeAirDefense>
-  <RM_AxeAirDefenseTip>Raise Perun's Axe to 50° in half a second. With a gunner aboard, the turret completes a scan every 9.6 seconds while idle. It tracks hostile rockets, mortar shells, drop pods and aircraft within {5} cells and opens fire within {2} cells. Interception chance per shot is {3}%. Fires up to {4} rounds per burst with a half-second pause after a full burst. Ammunition {0}/{1}. Switching modes cancels ground fire. Turn this off to lower the gun and resume ground targeting.</RM_AxeAirDefenseTip>
+  <RM_AxeAirDefenseTip>A gunner tracks hostile rockets, mortar shells, drop pods and aircraft within {5} cells and opens fire within {2}. Up to {4} shots per burst, {3}% interception chance per shot. Ammunition — {0}/{1}. Air defense suspends ground fire.</RM_AxeAirDefenseTip>
   <RM_AxeReload>Reload Perun's Axe from compatible ammunition in cargo.</RM_AxeReload>
 </LanguageData>

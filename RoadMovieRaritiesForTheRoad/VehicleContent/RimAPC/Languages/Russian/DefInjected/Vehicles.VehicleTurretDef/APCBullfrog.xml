@@ -7,5 +7,5 @@
   <RM_APCMain.description>Стрелок управляет всеми установленными модулями с одного места.</RM_APCMain.description>
   <RM_APCMain.fireModes.0.label>очередь</RM_APCMain.fireModes.0.label>
   <RM_APCMissiles.label>ПТУР Фагот</RM_APCMissiles.label>
-  <RM_APCMissiles.description>ПТУР. Стрелок должен видеть цель, чтобы вести ракету. Требует остановки для стрельбы.</RM_APCMissiles.description>
+  <RM_APCMissiles.description>Пуск ПТУР только с места. Стрелок должен видеть цель до попадания.</RM_APCMissiles.description>
 </LanguageData>

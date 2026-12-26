@@ -9,7 +9,7 @@
     <value><li>CE_AdvancedLaunchers</li></value>
   </Operation>
   <Operation Class="PatchOperationAdd">
-    <xpath>Defs/Vehicles.UpgradeTreeDef/nodes/li[key="PerunInterceptorMount" or key="PredatorRoofLauncher"]/researchPrerequisites</xpath>
+    <xpath>Defs/Vehicles.UpgradeTreeDef/nodes/li[key="PerunInterceptorMount" or key="RM_ChemfuelInterceptorMount" or key="RM_MGSInterceptorMount" or key="PredatorRoofLauncher"]/researchPrerequisites</xpath>
     <value><li>CE_AdvancedLaunchers</li></value>
   </Operation>
 </Patch>

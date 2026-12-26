@@ -90,7 +90,7 @@
     <label>APC Bullfrog</label>
     <description>An electric hover APC. A common sight in police service on glitterworlds, but a rare visitor to a colony left to fend for itself like this one. It carries a driver, a gunner and up to eight passengers.</description>
     <buildDef>RM_RimAPC_Blueprint</buildDef>
-    <statBases><MarketValue>6200</MarketValue><PackRadius>6.9</PackRadius></statBases>
+    <statBases><MarketValue>7100</MarketValue><PackRadius>6.9</PackRadius></statBases>
     <vehicleStats>
       <Mass>380</Mass>
       <CargoCapacity>550</CargoCapacity>
@@ -157,10 +157,11 @@
     <thingToSpawn>RM_RimAPC</thingToSpawn><size>(4,7)</size>
     <graphicData><texPath>Things/Vehicles/RimAPC/Body</texPath><drawSize>(5.75,9)</drawSize></graphicData>
     <costList Inherit="False">
-      <RM_CompositeArmorPlate>5</RM_CompositeArmorPlate>
-      <Steel>480</Steel><Plasteel>90</Plasteel>
-      <ComponentIndustrial>18</ComponentIndustrial><ComponentSpacer>4</ComponentSpacer>
-      <VVE_CarBattery MayRequire="oskarpotocki.vanillavehiclesexpanded">1</VVE_CarBattery>
+      <RM_CompositeArmorPlate>10</RM_CompositeArmorPlate>
+      <Steel>540</Steel><Plasteel>90</Plasteel>
+      <ComponentIndustrial>20</ComponentIndustrial><ComponentSpacer>4</ComponentSpacer>
+      <VVE_CarBattery MayRequire="oskarpotocki.vanillavehiclesexpanded">2</VVE_CarBattery>
+      <VVE_CarRadiator MayRequire="oskarpotocki.vanillavehiclesexpanded">1</VVE_CarRadiator>
       <VVE_CarWiring MayRequire="oskarpotocki.vanillavehiclesexpanded">1</VVE_CarWiring>
       <RM_ElectricMotor>2</RM_ElectricMotor>
       <RM_MotorWheel>4</RM_MotorWheel>

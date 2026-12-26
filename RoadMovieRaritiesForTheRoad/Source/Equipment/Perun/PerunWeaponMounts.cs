@@ -111,7 +111,8 @@ public sealed class PerunMounts : SmokeMounts
 
 public class PerunBearing : TurretRestrictions
 {
-    public override bool Disabled => turret.vehicle?.CompVehicleTurrets is not PerunMounts { Housing: not null };
+    public override bool Disabled => turret.vehicle?.CompVehicleTurrets is not
+        (PerunMounts { Housing: not null } or RoofWeaponMounts);
     public override string DisableReason => "RM_PerunNeedsMainMount".Translate();
 }
 

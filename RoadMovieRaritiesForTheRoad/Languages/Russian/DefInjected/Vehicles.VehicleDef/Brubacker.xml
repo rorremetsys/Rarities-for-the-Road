@@ -2,4 +2,13 @@
 <LanguageData>
   <RM_Brubacker.label>Брубэкер</RM_Brubacker.label>
   <RM_Brubacker.description>Компактный и быстрый минивэн с лёгким стеклопластиковым корпусом и мощным двигателем.</RM_Brubacker.description>
+  <RM_Brubacker.components.0.label>двигатель</RM_Brubacker.components.0.label>
+  <RM_Brubacker.components.7.label>задняя левая подвеска</RM_Brubacker.components.7.label>
+  <RM_Brubacker.components.8.label>задняя правая подвеска</RM_Brubacker.components.8.label>
+  <RM_Brubacker.components.9.label>коробка передач</RM_Brubacker.components.9.label>
+  <RM_Brubacker.components.12.label>бак химтоплива</RM_Brubacker.components.12.label>
+  <RM_Brubacker.components.15.label>обивка</RM_Brubacker.components.15.label>
+  <RM_Brubacker.components.16.label>приборная панель</RM_Brubacker.components.16.label>
+  <RM_Brubacker.components.17.label>рулевое управление</RM_Brubacker.components.17.label>
+  <RM_Brubacker.components.18.label>генератор</RM_Brubacker.components.18.label>
 </LanguageData>
