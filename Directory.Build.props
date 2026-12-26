@@ -1,0 +1,7 @@
+<Project>
+  <PropertyGroup>
+    <!-- Rebuilding tracked DLLs in a clone should not embed its URL or current commit. -->
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <GenerateRepositoryUrlAttribute>false</GenerateRepositoryUrlAttribute>
+  </PropertyGroup>
+</Project>
