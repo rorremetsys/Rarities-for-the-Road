@@ -21,8 +21,6 @@ internal static class PredatorAmmunition
 
 public sealed class PredatorAntiTankRocket : PredatorRocket
 {
-    public override int UpdateRateTicks => intendedTarget.HasThing ? 1 : base.UpdateRateTicks;
-
     protected override void TickInterval(int delta)
     {
         if (intendedTarget.Thing is { } target)
@@ -70,7 +68,6 @@ public sealed class PredatorClusterRocket : PredatorRocket
     private bool opened;
     private Graphic openGraphic;
 
-    public override int UpdateRateTicks => opened ? base.UpdateRateTicks : 1;
     public override Material DrawMat => opened
         ? (openGraphic ??= GraphicDatabase.Get<Graphic_Single>("Things/Projectile/Predator/RocketOpen",
             ShaderDatabase.CutoutComplex, def.graphicData.drawSize, def.graphicData.color)).MatSingleFor(this)

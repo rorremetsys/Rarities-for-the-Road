@@ -26,6 +26,10 @@ public class PredatorRocket : Projectile_Explosive
     private static readonly Mesh[] NoseMeshes = new Mesh[ClipSteps];
     internal Vector3 TubeAxis;
 
+    // Ground travel can leave the view while the rocket is still visible
+    // on its curved flight path. Keep the body, exhaust and light in sync.
+    public override int UpdateRateTicks => 1;
+
     private float BodyLength => def.graphicData.drawSize.y * BodyFraction;
     private float Range => (destination - origin).MagnitudeHorizontal();
     private float Travel
