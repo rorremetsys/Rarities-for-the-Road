@@ -180,6 +180,7 @@
     <label>open buggy Ferret</label>
     <description>Build an open two-seat Ferret buggy.</description>
     <thingToSpawn>RM_SpriteBuggy</thingToSpawn>
+    <statBases><WorkToBuild>6000</WorkToBuild></statBases>
     <graphicData>
       <texPath>Things/Vehicles/RimBuggy/RimBuggy_Far</texPath>
     </graphicData>
@@ -203,7 +204,7 @@
         <description>Armor panels shield both occupants and the front of the buggy from direct fire.</description>
         <icon>UI/Commands/RM_AdditionalArmor</icon>
         <gridCoordinate>(6,6)</gridCoordinate>
-        <work>360</work>
+        <work>3000</work>
         <ingredients><Steel>55</Steel></ingredients>
         <upgrades>
           <li Class="Vehicles.VehicleUpgrade">
@@ -251,7 +252,7 @@
         <description>Increases top speed by 20%, acceleration by 60% and caravan speed by 44%. Fuel use rises by 40%.</description>
         <icon>UI/Commands/RM_Supercharger</icon>
         <gridCoordinate>(12,6)</gridCoordinate>
-        <work>180</work>
+        <work>2000</work>
         <ingredients><Steel>30</Steel><ComponentIndustrial>2</ComponentIndustrial></ingredients>
         <upgrades>
           <li Class="RoadMovie.VehicleRefits.SuperchargerUpgrade" />
@@ -280,7 +281,7 @@
         <style MayRequire="Ludeon.RimWorld.Ideology">Spikecore</style>
         <gridCoordinate>(9,3)</gridCoordinate>
         <icon>Things/Vehicles/RimRaiderBuggy/RimRaiderBuggy_Near_east</icon>
-        <work>180</work>
+        <work>600</work>
         <ingredients><Steel>45</Steel></ingredients>
         <upgrades>
           <li Class="Vehicles.VehicleUpgrade"><retextureDef>RM_BuggySpikecoreBody</retextureDef></li>

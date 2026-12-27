@@ -155,6 +155,7 @@
     <techLevel>Spacer</techLevel>
     <description>Build an electric Bullfrog APC for two crew and eight passengers. Smoke launchers come as standard. Extra armor, a 30 mm autocannon and a Fagot ATGM launcher can be fitted separately.</description>
     <thingToSpawn>RM_RimAPC</thingToSpawn><size>(4,7)</size>
+    <statBases><WorkToBuild>18000</WorkToBuild></statBases>
     <graphicData><texPath>Things/Vehicles/RimAPC/Body</texPath><drawSize>(5.75,9)</drawSize></graphicData>
     <costList Inherit="False">
       <RM_CompositeArmorPlate>10</RM_CompositeArmorPlate>
@@ -179,7 +180,7 @@
         </researchPrerequisites><label>Additional armor</label>
         <description>Protect the front, sides and all four nozzle motor wheels with removable armor plates.</description>
         <icon>UI/Commands/RM_AdditionalArmor</icon><gridCoordinate>(5,3)</gridCoordinate>
-        <work>1800</work><ingredients><Steel>100</Steel><ComponentIndustrial>2</ComponentIndustrial></ingredients>
+        <work>4500</work><ingredients><Steel>100</Steel><ComponentIndustrial>2</ComponentIndustrial></ingredients>
         <upgrades><li Class="Vehicles.VehicleUpgrade"><armor>
           <li><key>FrontLeftLift</key><type>Add</type><statModifiers><ArmorRating_Sharp>0.25</ArmorRating_Sharp><ArmorRating_Blunt>0.15</ArmorRating_Blunt></statModifiers></li>
           <li><key>FrontRightLift</key><type>Add</type><statModifiers><ArmorRating_Sharp>0.25</ArmorRating_Sharp><ArmorRating_Blunt>0.15</ArmorRating_Blunt></statModifiers></li>

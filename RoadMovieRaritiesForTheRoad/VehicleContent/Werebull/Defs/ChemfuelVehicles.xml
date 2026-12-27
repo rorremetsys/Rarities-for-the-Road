@@ -239,7 +239,7 @@
     <description>A tractor unit for a semitrailer. The cab seats a driver and a passenger.</description>
     <thingToSpawn>RM_ChemfuelTruck</thingToSpawn>
     <size>(3,6)</size>
-    <statBases><WorkToBuild>90000</WorkToBuild></statBases>
+    <statBases><WorkToBuild>22000</WorkToBuild></statBases>
     <graphicData><texPath>Things/Vehicles/ChemfuelTruck/Regular/Body</texPath><graphicClass>Graphic_Multi</graphicClass><drawSize>(5,9)</drawSize></graphicData>
     <costList Inherit="False">
       <EngineHeavy>1</EngineHeavy>
@@ -318,6 +318,7 @@
     <description>A three-axle tanker for chemfuel and other liquids. It carries one type of liquid at a time. Empty the tank completely before switching liquids. The tanker can be transferred to another tractor with its cargo still aboard.</description>
     <thingToSpawn>RM_ChemfuelTanker</thingToSpawn>
     <size>(3,8)</size>
+    <statBases><WorkToBuild>12000</WorkToBuild></statBases>
     <graphicData><texPath>Things/Vehicles/ChemfuelTruck/Regular/Tanker</texPath><graphicClass>Graphic_Multi</graphicClass><drawSize>(6,11)</drawSize></graphicData>
     <costList Inherit="False">
       <ComponentWheelTire>12</ComponentWheelTire>

@@ -71,7 +71,7 @@
         <researchPrerequisites><li>EngineAdvanced</li></researchPrerequisites><label>supercharger</label>
         <description>The loaded semitrailer limit rises from 4,000 to 6,000 kg. The tow rope limit stays the same. Top speed rises by 20%, acceleration by 60%, caravan speed by 44% and fuel use by 40%.</description>
         <icon>UI/Commands/RM_Supercharger</icon><gridCoordinate>(3,6)</gridCoordinate>
-        <work>180</work><ingredients><Steel>45</Steel><ComponentIndustrial>3</ComponentIndustrial></ingredients>
+        <work>2400</work><ingredients><Steel>45</Steel><ComponentIndustrial>3</ComponentIndustrial></ingredients>
         <upgrades>
           <li Class="RoadMovie.VehicleRefits.SuperchargerUpgrade" />
           <li Class="Vehicles.StatUpgrade"><vehicleStats><li><def>RM_TowingCapacity</def><type>Add</type><value>2000</value></li></vehicleStats></li>
@@ -94,7 +94,7 @@
         <icon>Things/Vehicles/ChemfuelTruck/Turret</icon><gridCoordinate>(3,9)</gridCoordinate>
         <disableIfUpgradeNodesEnabled><li>RM_ChemfuelHeavyMount</li><li>RM_ChemfuelQuadMount</li><li>RM_ChemfuelInterceptorMount</li></disableIfUpgradeNodesEnabled>
         <replaces><li>RM_ChemfuelHeavyMount</li><li>RM_ChemfuelQuadMount</li><li>RM_ChemfuelInterceptorMount</li></replaces>
-        <work>250</work><ingredients><Steel>60</Steel><ComponentIndustrial>4</ComponentIndustrial></ingredients>
+        <work>1000</work><ingredients><Steel>60</Steel><ComponentIndustrial>4</ComponentIndustrial></ingredients>
         <upgrades>
           <li Class="Vehicles.VehicleUpgrade">
             <roles><li><key>passenger</key><editKey>RM_ChemfuelGunStation</editKey><label>gunner</label>
@@ -122,7 +122,7 @@
         <key>RM_ChemfuelRaider</key><label>Spikecore raider body</label>
         <description>Give this Werebull a finish of weathered enamel and dark steel. An installed supercharger gets the same finish. With Ideology active, this requires the colony’s Spikecore style.</description>
         <icon>Things/Vehicles/ChemfuelTruck/Raider/Body_east</icon><gridCoordinate>(9,3)</gridCoordinate>
-        <work>180</work><ingredients><Steel>65</Steel></ingredients>
+        <work>600</work><ingredients><Steel>65</Steel></ingredients>
         <style MayRequire="Ludeon.RimWorld.Ideology">Spikecore</style>
         <upgrades><li Class="Vehicles.VehicleUpgrade"><retextureDef>RM_ChemfuelRaiderBody</retextureDef></li></upgrades>
       </li>
@@ -131,7 +131,7 @@
         <researchPrerequisites><li>FlakArmor</li></researchPrerequisites><label>bolt-on armor</label>
         <description>Armored shutters shield the crew from direct fire. Extra plating covers the hood, sides and wheels.</description>
         <icon>UI/Commands/RM_AdditionalArmor</icon><gridCoordinate>(9,6)</gridCoordinate>
-        <work>180</work><ingredients><Steel>85</Steel></ingredients>
+        <work>4000</work><ingredients><Steel>85</Steel></ingredients>
         <prerequisiteNodes><li>RM_ChemfuelRaider</li></prerequisiteNodes>
         <upgrades><li Class="Vehicles.VehicleUpgrade">
           <roles>
@@ -173,7 +173,7 @@
         <researchPrerequisites><li>Machining</li></researchPrerequisites><label>ramming plow</label>
         <description>A steel plow protects the engine and increases ramming damage.</description>
         <icon>UI/Werebull/Plow</icon><gridCoordinate>(12,6)</gridCoordinate>
-        <work>120</work><ingredients><Steel>200</Steel></ingredients>
+        <work>1200</work><ingredients><Steel>200</Steel></ingredients>
         <prerequisiteNodes><li>RM_ChemfuelRaider</li></prerequisiteNodes>
         <upgrades>
           <li Class="Vehicles.StatUpgrade"><statCategories>
@@ -205,7 +205,7 @@
         <gridCoordinate>(6,9)</gridCoordinate>
         <disableIfUpgradeNodesEnabled><li>RM_ChemfuelTurret</li><li>RM_ChemfuelQuadMount</li><li>RM_ChemfuelInterceptorMount</li></disableIfUpgradeNodesEnabled>
         <replaces><li>RM_ChemfuelTurret</li><li>RM_ChemfuelQuadMount</li><li>RM_ChemfuelInterceptorMount</li></replaces>
-        <work>380</work>
+        <work>1400</work>
         <ingredients><Steel>55</Steel><ComponentIndustrial>3</ComponentIndustrial></ingredients>
         <upgrades>
           <li Class="Vehicles.VehicleUpgrade">
@@ -244,7 +244,7 @@
         <gridCoordinate>(9,9)</gridCoordinate>
         <disableIfUpgradeNodesEnabled><li>RM_ChemfuelTurret</li><li>RM_ChemfuelHeavyMount</li><li>RM_ChemfuelInterceptorMount</li></disableIfUpgradeNodesEnabled>
         <replaces><li>RM_ChemfuelTurret</li><li>RM_ChemfuelHeavyMount</li><li>RM_ChemfuelInterceptorMount</li></replaces>
-        <work>1500</work>
+        <work>3000</work>
         <ingredients><Steel>25</Steel><ComponentIndustrial>1</ComponentIndustrial><ReinforcedBarrel>4</ReinforcedBarrel></ingredients>
         <upgrades>
           <li Class="Vehicles.VehicleUpgrade">
@@ -282,7 +282,7 @@
         <gridCoordinate>(12,9)</gridCoordinate>
         <disableIfUpgradeNodesEnabled><li>RM_ChemfuelTurret</li><li>RM_ChemfuelHeavyMount</li><li>RM_ChemfuelQuadMount</li></disableIfUpgradeNodesEnabled>
         <replaces><li>RM_ChemfuelTurret</li><li>RM_ChemfuelHeavyMount</li><li>RM_ChemfuelQuadMount</li></replaces>
-        <work>1500</work>
+        <work>2700</work>
         <ingredients><Steel>25</Steel><ComponentIndustrial>1</ComponentIndustrial></ingredients>
         <upgrades>
           <li Class="Vehicles.VehicleUpgrade">
@@ -321,7 +321,7 @@
         <description>Matches the raider Werebull. Requires the Spikecore style with Ideology.</description>
         <icon>Things/Vehicles/ChemfuelTruck/Raider/Tanker_east</icon><gridCoordinate>(6,6)</gridCoordinate>
         <style MayRequire="Ludeon.RimWorld.Ideology">Spikecore</style>
-        <work>150</work><ingredients><Steel>35</Steel></ingredients>
+        <work>450</work><ingredients><Steel>35</Steel></ingredients>
         <upgrades><li Class="Vehicles.VehicleUpgrade"><retextureDef>RM_ChemfuelRaiderTanker</retextureDef></li></upgrades>
       </li>
         <li MayRequireAnyOf="Dubwise.DubsBadHygiene,Dubwise.Rimefeller">
@@ -331,7 +331,7 @@
           <description>While parked, pump oil or chemfuel to or from Rimefeller tanks. With thirst enabled in Dubs Bad Hygiene, draw water from lakes and rivers or pump it to or from plumbing.</description>
           <icon>UI/Werebull/WaterPump</icon>
           <gridCoordinate>(9,6)</gridCoordinate>
-          <work>600</work>
+          <work>1000</work>
           <ingredients><Steel>80</Steel><ComponentIndustrial>4</ComponentIndustrial></ingredients>
           <upgrades />
           <graphicOverlays>

@@ -10,7 +10,7 @@
         <description>The Big Foot chassis increases base top speed, acceleration and the world speed multiplier by 24% each.</description>
         <icon>Things/Vehicles/Stallion/BigFoot/Body_east</icon>
         <gridCoordinate>(6,6)</gridCoordinate>
-        <work>600</work>
+        <work>4000</work>
         <ingredients><Steel>60</Steel><ComponentIndustrial>3</ComponentIndustrial><ComponentWheelTire>2</ComponentWheelTire></ingredients>
         <upgrades>
           <li Class="Vehicles.StatUpgrade">
@@ -32,7 +32,7 @@
         <description>The driver fires two twin machine guns in a 60° forward arc.</description>
         <icon>UI/Stallion/MachineGuns</icon>
         <gridCoordinate>(3,3)</gridCoordinate>
-        <work>1600</work>
+        <work>1500</work>
         <ingredients><Steel>80</Steel><ComponentIndustrial>4</ComponentIndustrial></ingredients>
         <graphicOverlays>
           <li>
@@ -55,7 +55,7 @@
         <description>Increases top speed by 20%, acceleration by 60% and caravan speed by 44%. Fuel use rises by 40%.</description>
         <icon>UI/Commands/RM_Supercharger</icon>
         <gridCoordinate>(6,3)</gridCoordinate>
-        <work>180</work>
+        <work>2000</work>
         <ingredients><Steel>30</Steel><ComponentIndustrial>2</ComponentIndustrial></ingredients>
         <upgrades><li Class="RoadMovie.VehicleRefits.SuperchargerUpgrade" /></upgrades>
         <graphicOverlays>
@@ -84,7 +84,7 @@
         <description>The Big Foot chassis increases base top speed, acceleration and the world speed multiplier by 24% each.</description>
         <icon>Things/Vehicles/Stallion/BigFootPolice/Body_east</icon>
         <gridCoordinate>(6,6)</gridCoordinate>
-        <work>600</work>
+        <work>4000</work>
         <ingredients><Steel>60</Steel><ComponentIndustrial>3</ComponentIndustrial><ComponentWheelTire>2</ComponentWheelTire></ingredients>
         <upgrades>
           <li Class="Vehicles.StatUpgrade">
@@ -106,7 +106,7 @@
         <description>The driver fires two twin machine guns in a 60° forward arc.</description>
         <icon>UI/Stallion/MachineGuns</icon>
         <gridCoordinate>(3,3)</gridCoordinate>
-        <work>1600</work>
+        <work>1500</work>
         <ingredients><Steel>80</Steel><ComponentIndustrial>4</ComponentIndustrial></ingredients>
         <graphicOverlays>
           <li>
@@ -131,7 +131,7 @@
         <description>Increases top speed by 20%, acceleration by 60% and caravan speed by 44%. Fuel use rises by 40%.</description>
         <icon>UI/Commands/RM_Supercharger</icon>
         <gridCoordinate>(6,3)</gridCoordinate>
-        <work>180</work>
+        <work>2000</work>
         <ingredients><Steel>30</Steel><ComponentIndustrial>2</ComponentIndustrial></ingredients>
         <upgrades><li Class="RoadMovie.VehicleRefits.SuperchargerUpgrade" /></upgrades>
         <graphicOverlays>
@@ -157,7 +157,7 @@
         <description>Fit a switchable red and blue lightbar on the roof. People probably still won’t give way, but they might learn to respect and fear you.</description>
         <icon>UI/Stallion/Lightbar</icon>
         <gridCoordinate>(9,3)</gridCoordinate>
-        <work>180</work>
+        <work>450</work>
         <ingredients><Steel>15</Steel><ComponentIndustrial>2</ComponentIndustrial></ingredients>
         <graphicOverlays>
           <li>

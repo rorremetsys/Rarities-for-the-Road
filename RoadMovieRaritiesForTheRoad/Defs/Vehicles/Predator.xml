@@ -722,7 +722,7 @@
         <description>The retractable M577 reloads automatically from cargo. It reduces capacity to 10 troops and 480 kg of cargo.</description>
         <icon>UI/Commands/RM_PredatorRoof</icon>
         <gridCoordinate>(6,6)</gridCoordinate>
-        <work>3600</work>
+        <work>3000</work>
         <ingredients>
           <Steel>80</Steel>
           <ReinforcedBarrel>1</ReinforcedBarrel>
@@ -759,7 +759,7 @@
         <description>Fit a turret with twin heavy machine guns operated by the bow gunner.</description>
         <icon>Things/Vehicles/Predator/Turrets/BowMachineGun</icon>
         <gridCoordinate>(6,13)</gridCoordinate>
-        <work>2400</work>
+        <work>1500</work>
         <ingredients>
           <Steel>60</Steel>
           <ComponentIndustrial>2</ComponentIndustrial>
@@ -846,7 +846,7 @@
         <gridCoordinate>(6,6)</gridCoordinate>
         <disableIfUpgradeNodeEnabled>PredatorDorsalMount</disableIfUpgradeNodeEnabled>
         <replaces><li>PredatorDorsalMount</li></replaces>
-        <work>4800</work>
+        <work>7500</work>
         <ingredients>
           <Steel>120</Steel>
           <Plasteel>80</Plasteel>
@@ -885,7 +885,7 @@
         <icon>UI/Commands/RM_ExpandedMagazines</icon>
         <gridCoordinate>(13,10)</gridCoordinate>
         <prerequisiteNodes><li>PredatorDorsalMount</li></prerequisiteNodes>
-        <work>1800</work>
+        <work>1200</work>
         <ingredients>
           <Steel>60</Steel>
           <ComponentIndustrial>2</ComponentIndustrial>

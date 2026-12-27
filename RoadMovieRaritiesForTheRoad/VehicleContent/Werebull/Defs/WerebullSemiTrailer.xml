@@ -63,7 +63,7 @@
     <description>Build an enclosed semitrailer for up to 3,000 kg of cargo. Refrigeration is a separate upgrade that draws fuel from the tractor.</description>
     <thingToSpawn>RM_WerebullSemiTrailer</thingToSpawn>
     <size>(3,10)</size>
-    <statBases><WorkToBuild>18000</WorkToBuild></statBases>
+    <statBases><WorkToBuild>10000</WorkToBuild></statBases>
     <graphicData>
       <texPath>Things/Vehicles/ChemfuelTruck/Regular/SemiTrailer</texPath>
       <graphicClass>Graphic_Multi</graphicClass><drawSize>(7,14)</drawSize>
@@ -85,7 +85,7 @@
         <description>Switch on cooling from the Werebull to prevent spoilage. It uses 12 chemfuel per day even when parked and stops when unhitched or out of fuel.</description>
         <icon>UI/Werebull/RefrigerationUpgrade</icon>
         <gridCoordinate>(6,6)</gridCoordinate>
-        <work>600</work>
+        <work>1200</work>
         <ingredients><Steel>90</Steel><ComponentIndustrial>6</ComponentIndustrial></ingredients>
         <upgrades />
         <graphicOverlays>

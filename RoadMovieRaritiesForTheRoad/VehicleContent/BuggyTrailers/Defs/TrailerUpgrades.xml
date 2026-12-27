@@ -9,7 +9,7 @@
         <description>Seats eight and carries 300 kg. The canvas conceals passengers but won’t stop bullets.</description>
         <gridCoordinate>(3,4)</gridCoordinate>
         <icon>Things/Vehicles/BuggyTrailers/Shared/Canvas_east</icon>
-        <work>120</work>
+        <work>300</work>
         <ingredients>
           <Cloth>45</Cloth>
           <Steel>10</Steel>
@@ -55,7 +55,7 @@
         <description>Covered crates hold up to 600 kg of cargo.</description>
         <gridCoordinate>(7,4)</gridCoordinate>
         <icon>Things/Vehicles/BuggyTrailers/Shared/Cargo_east</icon>
-        <work>150</work>
+        <work>600</work>
         <ingredients>
           <WoodLog>40</WoodLog>
           <Cloth>30</Cloth>
@@ -90,7 +90,7 @@
         <description>Fit a sturdy iron cage. A handy carrier for your elephant or ten friends of the colony. Fighting from inside could get you killed.</description>
         <gridCoordinate>(11,4)</gridCoordinate>
         <icon>Things/Vehicles/BuggyTrailers/Regular/Cage_east</icon>
-        <work>280</work>
+        <work>900</work>
         <ingredients>
           <Steel>65</Steel>
         </ingredients>
@@ -181,7 +181,7 @@
         <description>Fit a spiked cage with room for ten people or animals. Fighting from inside could get you killed. With Ideology active, this requires the colony’s Spikecore style. Are you sure you’re a traveling circus?</description>
         <gridCoordinate>(15,4)</gridCoordinate>
         <icon>Things/Vehicles/BuggyTrailers/Raider/Cage_east</icon>
-        <work>320</work>
+        <work>1000</work>
         <ingredients>
           <Steel>80</Steel>
         </ingredients>
@@ -274,7 +274,7 @@
         <description>An armored body for eight people and 180 kg of cargo. A turret gunner takes one of the eight seats.</description>
         <gridCoordinate>(19,4)</gridCoordinate>
         <icon>Things/Vehicles/BuggyTrailers/Regular/Armored_east</icon>
-        <work>360</work>
+        <work>3000</work>
         <ingredients>
           <Steel>110</Steel>
         </ingredients>
@@ -331,7 +331,7 @@
         <description>An armored body for eight people and 180 kg of cargo. A turret gunner takes one seat. Requires the Spikecore style.</description>
         <gridCoordinate>(23,4)</gridCoordinate>
         <icon>Things/Vehicles/BuggyTrailers/Raider/Armored_east</icon>
-        <work>400</work>
+        <work>3000</work>
         <ingredients>
           <Steel>125</Steel>
         </ingredients>
@@ -389,7 +389,7 @@
         <description>Fit a rotating machine gun turret with one seat for the gunner.</description>
         <gridCoordinate>(19,8)</gridCoordinate>
         <icon>Things/Vehicles/BuggyTrailers/Regular/Turret</icon>
-        <work>300</work>
+        <work>1200</work>
         <ingredients>
           <Steel>60</Steel>
           <ComponentIndustrial>3</ComponentIndustrial>
@@ -450,7 +450,7 @@
         <description>Fit a rotating machine gun turret with one seat for the gunner.</description>
         <gridCoordinate>(23,8)</gridCoordinate>
         <icon>Things/Vehicles/BuggyTrailers/Raider/Turret</icon>
-        <work>300</work>
+        <work>1200</work>
         <ingredients>
           <Steel>60</Steel>
           <ComponentIndustrial>3</ComponentIndustrial>

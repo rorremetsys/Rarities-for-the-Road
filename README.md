@@ -1,6 +1,6 @@
 # Road Movie · Rarities for the Road
 
-Самостоятельный мод для RimWorld 1.7. Версия 0.1.1, автор Korvet. В комплекте 16 машин и мотоциклов, три прицепа, вооружение, запчасти и два восстанавливаемых остова. Основной мод Road Movie для игры не требуется.
+Самостоятельный мод для RimWorld 1.7. Версия 0.1.2, автор Korvet. В комплекте 16 машин и мотоциклов, три прицепа, вооружение, запчасти и два восстанавливаемых остова. Основной мод Road Movie для игры не требуется.
 
 [Готовый мод](RoadMovieRaritiesForTheRoad) · [Зависимости и описание](RoadMovieRaritiesForTheRoad/About/About.xml) · [Исходники](RoadMovieRaritiesForTheRoad/Source)
 

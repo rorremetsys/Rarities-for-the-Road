@@ -22,7 +22,7 @@
         <description>The heavy machine gun requires a gunner and is less accurate on the move.</description>
         <icon>Things/Vehicles/Quadro/Kord/Gun</icon>
         <gridCoordinate>(3,4)</gridCoordinate>
-        <work>380</work>
+        <work>1400</work>
         <ingredients><Steel>55</Steel><ComponentIndustrial>3</ComponentIndustrial></ingredients>
         <disableIfUpgradeNodesEnabled><li>RM_QuadroCarlGustaf</li><li>RM_QuadroFagot</li></disableIfUpgradeNodesEnabled>
         <graphicOverlays>
@@ -54,7 +54,7 @@
         <description>The gunner can fire the recoilless rifle only at a standstill.</description>
         <icon>Things/Vehicles/Quadro/CarlGustaf/Gun</icon>
         <gridCoordinate>(6,4)</gridCoordinate>
-        <work>420</work>
+        <work>1800</work>
         <ingredients><Steel>55</Steel><ComponentIndustrial>3</ComponentIndustrial></ingredients>
         <disableIfUpgradeNodesEnabled><li>RM_QuadroKord</li><li>RM_QuadroFagot</li></disableIfUpgradeNodesEnabled>
         <graphicOverlays>
@@ -89,7 +89,7 @@
         <description>Launch the anti-tank missile from a standstill. The gunner must keep the target in sight until impact.</description>
         <icon>Things/Vehicles/Quadro/Fagot/Gun</icon>
         <gridCoordinate>(9,4)</gridCoordinate>
-        <work>500</work>
+        <work>2400</work>
         <ingredients><Steel>70</Steel><ComponentIndustrial>4</ComponentIndustrial></ingredients>
         <disableIfUpgradeNodesEnabled><li>RM_QuadroKord</li><li>RM_QuadroCarlGustaf</li></disableIfUpgradeNodesEnabled>
         <graphicOverlays>

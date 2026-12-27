@@ -68,6 +68,7 @@
     <label>Stallion</label>
     <description>Build a Stallion with standard suspension.</description>
     <thingToSpawn>RM_Stallion</thingToSpawn>
+    <statBases><WorkToBuild>8500</WorkToBuild></statBases>
     <graphicData><texPath>Things/Vehicles/Stallion/Standard/Body</texPath></graphicData>
   </Vehicles.VehicleBuildDef>
 
@@ -126,6 +127,7 @@
     <label>police Stallion</label>
     <description>Build a police Stallion with standard suspension.</description>
     <thingToSpawn>RM_StallionPolice</thingToSpawn>
+    <statBases><WorkToBuild>8500</WorkToBuild></statBases>
     <graphicData><texPath>Things/Vehicles/Stallion/StandardPolice/Body</texPath></graphicData>
   </Vehicles.VehicleBuildDef>
 </Defs>

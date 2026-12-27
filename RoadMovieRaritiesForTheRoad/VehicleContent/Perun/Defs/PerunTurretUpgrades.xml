@@ -13,7 +13,7 @@
         <gridCoordinate>(7,2)</gridCoordinate>
         <disableIfUpgradeNodesEnabled><li>PerunCoilMount</li><li>PerunStandardMount</li></disableIfUpgradeNodesEnabled>
         <replaces><li>PerunCoilMount</li><li>PerunStandardMount</li></replaces>
-        <work>3600</work>
+        <work>6000</work>
         <ingredients><Steel>85</Steel><ComponentIndustrial>3</ComponentIndustrial><RM_PLCServoDrive>1</RM_PLCServoDrive></ingredients>
         <upgrades>
           <li Class="RimTankSprites.PerunTurretUpgrade">
@@ -44,7 +44,7 @@
         <gridCoordinate>(10,2)</gridCoordinate>
         <disableIfUpgradeNodesEnabled><li>PerunRadarMount</li><li>PerunStandardMount</li></disableIfUpgradeNodesEnabled>
         <replaces><li>PerunRadarMount</li><li>PerunStandardMount</li></replaces>
-        <work>3600</work>
+        <work>7000</work>
         <ingredients><Steel>85</Steel><ComponentIndustrial>3</ComponentIndustrial><RM_ThyristorAssembly>1</RM_ThyristorAssembly></ingredients>
         <upgrades>
           <li Class="RimTankSprites.PerunTurretUpgrade">
@@ -75,7 +75,7 @@
         <gridCoordinate>(7,5)</gridCoordinate>
         <disableIfUpgradeNodesEnabled><li>PerunTeslaMount</li><li>PerunCannonMount</li></disableIfUpgradeNodesEnabled>
         <replaces><li>PerunTeslaMount</li><li>PerunCannonMount</li></replaces>
-        <work>1800</work>
+        <work>2700</work>
         <ingredients><Steel>45</Steel><ComponentIndustrial>2</ComponentIndustrial><ReinforcedBarrel>6</ReinforcedBarrel><RM_ElectricMotor>1</RM_ElectricMotor></ingredients>
         <upgrades>
           <li Class="RimTankSprites.PerunTurretUpgrade">
@@ -104,7 +104,7 @@
         <gridCoordinate>(10,5)</gridCoordinate>
         <disableIfUpgradeNodesEnabled><li>PerunAxeMount</li><li>PerunCannonMount</li></disableIfUpgradeNodesEnabled>
         <replaces><li>PerunAxeMount</li><li>PerunCannonMount</li></replaces>
-        <work>1800</work>
+        <work>3000</work>
         <ingredients><Steel>45</Steel><ComponentIndustrial>2</ComponentIndustrial><RM_ThyristorAssembly>1</RM_ThyristorAssembly></ingredients>
         <upgrades>
           <li Class="RimTankSprites.PerunTurretUpgrade">
@@ -136,7 +136,7 @@
         <gridCoordinate>(7,8)</gridCoordinate>
         <disableIfUpgradeNodesEnabled><li>PerunMachineGunMount</li><li>PerunHeavyMount</li><li>PerunInterceptorMount</li></disableIfUpgradeNodesEnabled>
         <replaces><li>PerunMachineGunMount</li><li>PerunHeavyMount</li><li>PerunInterceptorMount</li></replaces>
-        <work>1500</work>
+        <work>3000</work>
         <ingredients><Steel>25</Steel><ComponentIndustrial>1</ComponentIndustrial><ReinforcedBarrel>4</ReinforcedBarrel></ingredients>
         <upgrades>
           <li Class="RimTankSprites.PerunTurretUpgrade">
@@ -160,7 +160,7 @@
         <gridCoordinate>(10,8)</gridCoordinate>
         <disableIfUpgradeNodesEnabled><li>PerunMachineGunMount</li><li>PerunHeavyMount</li><li>PerunQuadMount</li></disableIfUpgradeNodesEnabled>
         <replaces><li>PerunMachineGunMount</li><li>PerunHeavyMount</li><li>PerunQuadMount</li></replaces>
-        <work>1500</work>
+        <work>2700</work>
         <ingredients><Steel>25</Steel><ComponentIndustrial>1</ComponentIndustrial></ingredients>
         <upgrades>
           <li Class="RimTankSprites.PerunTurretUpgrade">
@@ -194,7 +194,7 @@
         <gridCoordinate>(4,2)</gridCoordinate>
         <disableIfUpgradeNodesEnabled><li>PerunRadarMount</li><li>PerunCoilMount</li></disableIfUpgradeNodesEnabled>
         <replaces><li>PerunRadarMount</li><li>PerunCoilMount</li></replaces>
-        <work>2400</work>
+        <work>4500</work>
         <ingredients><Steel>60</Steel><ComponentIndustrial>2</ComponentIndustrial></ingredients>
         <upgrades>
           <li Class="RimTankSprites.PerunTurretUpgrade">
@@ -221,7 +221,7 @@
         <gridCoordinate>(4,5)</gridCoordinate>
         <disableIfUpgradeNodesEnabled><li>PerunAxeMount</li><li>PerunTeslaMount</li></disableIfUpgradeNodesEnabled>
         <replaces><li>PerunAxeMount</li><li>PerunTeslaMount</li></replaces>
-        <work>1800</work>
+        <work>3000</work>
         <ingredients><Steel>45</Steel><ComponentIndustrial>2</ComponentIndustrial><ReinforcedBarrel>1</ReinforcedBarrel></ingredients>
         <upgrades>
           <li Class="RimTankSprites.PerunTurretUpgrade">
@@ -249,7 +249,7 @@
         <gridCoordinate>(1,8)</gridCoordinate>
         <disableIfUpgradeNodesEnabled><li>PerunHeavyMount</li><li>PerunQuadMount</li><li>PerunInterceptorMount</li></disableIfUpgradeNodesEnabled>
         <replaces><li>PerunHeavyMount</li><li>PerunQuadMount</li><li>PerunInterceptorMount</li></replaces>
-        <work>250</work>
+        <work>1000</work>
         <ingredients><Steel>60</Steel><ComponentIndustrial>4</ComponentIndustrial></ingredients>
         <upgrades>
           <li Class="RimTankSprites.PerunTurretUpgrade">
@@ -274,7 +274,7 @@
         <gridCoordinate>(4,8)</gridCoordinate>
         <disableIfUpgradeNodesEnabled><li>PerunMachineGunMount</li><li>PerunQuadMount</li><li>PerunInterceptorMount</li></disableIfUpgradeNodesEnabled>
         <replaces><li>PerunMachineGunMount</li><li>PerunQuadMount</li><li>PerunInterceptorMount</li></replaces>
-        <work>380</work>
+        <work>1400</work>
         <ingredients><Steel>55</Steel><ComponentIndustrial>3</ComponentIndustrial></ingredients>
         <upgrades>
           <li Class="RimTankSprites.PerunTurretUpgrade">

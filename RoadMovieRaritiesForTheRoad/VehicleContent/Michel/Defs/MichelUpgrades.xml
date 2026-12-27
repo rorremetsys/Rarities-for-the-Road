@@ -8,7 +8,7 @@
         <label>Roof luggage box</label>
         <description>The roof box adds 80 kg of cargo capacity.</description>
         <icon>UI/Michel/RoofBox</icon>
-        <gridCoordinate>(2,2)</gridCoordinate><work>180</work>
+        <gridCoordinate>(2,2)</gridCoordinate><work>900</work>
         <ingredients><Steel>25</Steel><ComponentIndustrial>1</ComponentIndustrial></ingredients>
         <graphicOverlays>
           <li>
@@ -32,7 +32,7 @@
         <label>Supercharger</label>
         <description>Increases top speed by 20%, acceleration by 60% and caravan speed by 44%. Fuel use rises by 40%.</description>
         <icon>UI/Commands/RM_Supercharger</icon>
-        <gridCoordinate>(5,2)</gridCoordinate><work>180</work>
+        <gridCoordinate>(5,2)</gridCoordinate><work>2000</work>
         <ingredients><Steel>30</Steel><ComponentIndustrial>2</ComponentIndustrial></ingredients>
         <graphicOverlays>
           <li>

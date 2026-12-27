@@ -75,6 +75,7 @@
     <techLevel>Spacer</techLevel>
     <description>Build a two-seat MGS Bullfrog with a 90 mm cannon and a heavy machine gun. Additional armor can be fitted separately.</description>
     <thingToSpawn>RM_RimMGS</thingToSpawn><size>(4,7)</size>
+    <statBases><WorkToBuild>21000</WorkToBuild></statBases>
     <graphicData><texPath>Things/Vehicles/RimMGS/Body</texPath><drawSize>(5.75,9)</drawSize></graphicData>
     <costList Inherit="False">
       <RM_CompositeArmorPlate>10</RM_CompositeArmorPlate>
@@ -99,7 +100,7 @@
         </researchPrerequisites><label>Additional armor</label>
         <description>Protect the front, sides and all four nozzle motor wheels with removable armor plates.</description>
         <icon>UI/Commands/RM_AdditionalArmor</icon><gridCoordinate>(5,3)</gridCoordinate>
-        <work>1800</work><ingredients><Steel>100</Steel><ComponentIndustrial>2</ComponentIndustrial></ingredients>
+        <work>4500</work><ingredients><Steel>100</Steel><ComponentIndustrial>2</ComponentIndustrial></ingredients>
         <upgrades><li Class="Vehicles.VehicleUpgrade"><armor>
           <li><key>FrontLeftLift</key><type>Add</type><statModifiers><ArmorRating_Sharp>0.25</ArmorRating_Sharp><ArmorRating_Blunt>0.15</ArmorRating_Blunt></statModifiers></li>
           <li><key>FrontRightLift</key><type>Add</type><statModifiers><ArmorRating_Sharp>0.25</ArmorRating_Sharp><ArmorRating_Blunt>0.15</ArmorRating_Blunt></statModifiers></li>
@@ -126,7 +127,7 @@
         <gridCoordinate>(2,6)</gridCoordinate>
         <disableIfUpgradeNodesEnabled><li>RM_MGSHeavyMount</li><li>RM_MGSQuadMount</li><li>RM_MGSInterceptorMount</li></disableIfUpgradeNodesEnabled>
         <replaces><li>RM_MGSHeavyMount</li><li>RM_MGSQuadMount</li><li>RM_MGSInterceptorMount</li></replaces>
-        <work>250</work>
+        <work>1000</work>
         <ingredients><Steel>60</Steel><ComponentIndustrial>4</ComponentIndustrial></ingredients>
         <upgrades>
           <li Class="RimTankSprites.RemovableTurretUpgrade">
@@ -151,7 +152,7 @@
         <gridCoordinate>(5,6)</gridCoordinate>
         <disableIfUpgradeNodesEnabled><li>RM_MGSMachineGunMount</li><li>RM_MGSQuadMount</li><li>RM_MGSInterceptorMount</li></disableIfUpgradeNodesEnabled>
         <replaces><li>RM_MGSMachineGunMount</li><li>RM_MGSQuadMount</li><li>RM_MGSInterceptorMount</li></replaces>
-        <work>380</work>
+        <work>1400</work>
         <ingredients><Steel>55</Steel><ComponentIndustrial>3</ComponentIndustrial></ingredients>
         <upgrades>
           <li Class="RimTankSprites.RemovableTurretUpgrade">
@@ -176,7 +177,7 @@
         <gridCoordinate>(8,6)</gridCoordinate>
         <disableIfUpgradeNodesEnabled><li>RM_MGSMachineGunMount</li><li>RM_MGSHeavyMount</li><li>RM_MGSInterceptorMount</li></disableIfUpgradeNodesEnabled>
         <replaces><li>RM_MGSMachineGunMount</li><li>RM_MGSHeavyMount</li><li>RM_MGSInterceptorMount</li></replaces>
-        <work>1500</work>
+        <work>3000</work>
         <ingredients><Steel>25</Steel><ComponentIndustrial>1</ComponentIndustrial><ReinforcedBarrel>4</ReinforcedBarrel></ingredients>
         <upgrades>
           <li Class="RimTankSprites.RemovableTurretUpgrade">
@@ -200,7 +201,7 @@
         <gridCoordinate>(11,6)</gridCoordinate>
         <disableIfUpgradeNodesEnabled><li>RM_MGSMachineGunMount</li><li>RM_MGSHeavyMount</li><li>RM_MGSQuadMount</li></disableIfUpgradeNodesEnabled>
         <replaces><li>RM_MGSMachineGunMount</li><li>RM_MGSHeavyMount</li><li>RM_MGSQuadMount</li></replaces>
-        <work>1500</work>
+        <work>2700</work>
         <ingredients><Steel>25</Steel><ComponentIndustrial>1</ComponentIndustrial></ingredients>
         <upgrades>
           <li Class="RimTankSprites.RemovableTurretUpgrade">

@@ -265,7 +265,7 @@
     <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
     <statBases>
       <MaxHitPoints>500</MaxHitPoints>
-      <WorkToBuild>7500</WorkToBuild>
+      <WorkToBuild>9000</WorkToBuild>
     </statBases>
     <costList>
       <EngineMedium>1</EngineMedium>
@@ -357,7 +357,7 @@
     <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
     <statBases>
       <MaxHitPoints>500</MaxHitPoints>
-      <WorkToBuild>7500</WorkToBuild>
+      <WorkToBuild>9000</WorkToBuild>
     </statBases>
     <costList>
       <EngineMedium>1</EngineMedium>
@@ -483,7 +483,7 @@
         <description>The heavy machine gun is less accurate on the move. The bed seats a gunner and two passengers.</description>
         <gridCoordinate>(6,6)</gridCoordinate>
         <icon>Things/Vehicles/Ashigaru/Gun</icon>
-        <work>300</work>
+        <work>1400</work>
         <ingredients>
           <Steel>50</Steel>
           <ComponentIndustrial>2</ComponentIndustrial>
@@ -511,7 +511,7 @@
         <description>Increases top speed by 20%, acceleration by 60% and caravan speed by 44%. Fuel use rises by 40%.</description>
         <icon>UI/Commands/RM_Supercharger</icon>
         <gridCoordinate>(9,6)</gridCoordinate>
-        <work>180</work>
+        <work>2000</work>
         <ingredients>
           <Steel>30</Steel>
           <ComponentIndustrial>2</ComponentIndustrial>
@@ -540,7 +540,7 @@
         <description>The recoilless rifle fires only at a standstill. The bed seats a gunner and two passengers.</description>
         <gridCoordinate>(3,3)</gridCoordinate>
         <icon>Things/Vehicles/Ashigaru/CarlGustaf/Gun</icon>
-        <work>420</work>
+        <work>1800</work>
         <ingredients>
           <Steel>55</Steel>
           <ComponentIndustrial>3</ComponentIndustrial>
@@ -571,7 +571,7 @@
         <description>Stop to fire. The gunner must keep the target in sight until the missile hits. The bed still seats two passengers.</description>
         <gridCoordinate>(6,3)</gridCoordinate>
         <icon>Things/Vehicles/Ashigaru/Fagot/Gun</icon>
-        <work>500</work>
+        <work>2400</work>
         <ingredients>
           <Steel>70</Steel>
           <ComponentIndustrial>4</ComponentIndustrial>
@@ -604,7 +604,7 @@
         <description>The choice of road kings. Rework the chassis and suspension to take enormous wheels from farm machinery. The truck rolls over low obstacles and can even crush low-profile enemy vehicles. It takes up much more space and can no longer use its trailer hitch.</description>
         <icon>Things/Vehicles/Ashigaru/MonsterCivil_east</icon>
         <gridCoordinate>(6,10)</gridCoordinate>
-        <work>600</work>
+        <work>4000</work>
         <ingredients><Steel>100</Steel><ComponentIndustrial>4</ComponentIndustrial><ComponentWheelTire>4</ComponentWheelTire></ingredients>
         <graphicOverlays>
           <li>
@@ -632,7 +632,7 @@
         <description>The choice of road kings. Rework the chassis and suspension to take enormous wheels from farm machinery. The truck rolls over low obstacles and can even crush low-profile enemy vehicles. It takes up much more space and can no longer use its trailer hitch.</description>
         <icon>Things/Vehicles/Ashigaru/MonsterPolice_east</icon>
         <gridCoordinate>(6,10)</gridCoordinate>
-        <work>600</work>
+        <work>4000</work>
         <ingredients><Steel>100</Steel><ComponentIndustrial>4</ComponentIndustrial><ComponentWheelTire>4</ComponentWheelTire></ingredients>
         <graphicOverlays>
           <li>
@@ -655,7 +655,7 @@
         <description>Fit a switchable red and blue lightbar on the roof. People probably still won’t give way, but they might learn to respect and fear you.</description>
         <icon>UI/Stallion/Lightbar</icon>
         <gridCoordinate>(12,6)</gridCoordinate>
-        <work>180</work>
+        <work>450</work>
         <ingredients>
           <Steel>15</Steel>
           <ComponentIndustrial>2</ComponentIndustrial>
