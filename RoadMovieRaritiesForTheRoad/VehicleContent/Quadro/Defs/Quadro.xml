@@ -106,6 +106,18 @@
         <key>Engine</key><label>engine</label><health>50</health><depth>Internal</depth>
         <hitbox><side>Front</side></hitbox><categories><li>MoveSpeed</li></categories>
       </li>
+      <li>
+        <key>Chemtank</key>
+        <label>fuel tank</label>
+        <health>20</health>
+        <depth>Internal</depth>
+        <reactors>
+          <li Class="RoadMovie.Integrations.FuelTankRupture">
+            <indicator>VF_Explosive</indicator>
+          </li>
+        </reactors>
+        <hitbox><cells><li>(0,0)</li></cells></hitbox>
+      </li>
     </components>
     <comps>
       <li Class="RoadMovie.Lighting.CompProperties_VehicleRoadLights">
@@ -122,6 +134,7 @@
       <li Class="Vehicles.CompProperties_UpgradeTree"><def>RM_QuadroUpgrades</def></li>
       <li Class="Vehicles.CompProperties_FueledTravel">
         <fuelType>Chemfuel</fuelType>
+        <leakDef>Filth_Fuel</leakDef>
         <fuelCapacity>50</fuelCapacity>
         <fuelConsumptionRate>15.5</fuelConsumptionRate>
         <fuelConsumptionWorldMultiplier>0.8</fuelConsumptionWorldMultiplier>

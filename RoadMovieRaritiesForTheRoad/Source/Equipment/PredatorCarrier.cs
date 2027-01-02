@@ -171,7 +171,7 @@ public sealed partial class PredatorCarrier : VehiclePawn
         "Engine" => 50,
         "Gearbox" or "Hood" or "Roof" => 45,
         "FrontLeftWheel" or "FrontRightWheel" or "BackLeftWheel" or "BackRightWheel" or
-            "LeftSidePanel" or "RightSidePanel" or "Chemtank" => 30,
+            "LeftSidePanel" or "RightSidePanel" or "TractionBattery" => 30,
         "FrontLeftSuspension" or "FrontRightSuspension" or "BackLeftSuspension" or "BackRightSuspension" or
             "FrontBumper" or "RearBumper" => 20,
         _ => 0,

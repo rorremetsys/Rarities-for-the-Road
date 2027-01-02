@@ -41,7 +41,11 @@
         <health>65</health><depth>External</depth><categories><li>MoveSpeed</li></categories>
         <hitbox><cells><li>(2,-2)</li></cells></hitbox>
       </li>
-      <li><key>TractionBattery</key><label>traction battery</label><health>80</health><depth>Internal</depth>
+      <li><key>TractionBattery</key>
+        <tags><li>RM_TractionBattery</li></tags>
+        <label>traction battery</label>
+        <health>80</health>
+        <depth>Internal</depth>
         <hitbox><cells><li>(0,-1)</li><li>(0,0)</li></cells></hitbox>
       </li>
       <li><key>Inverter</key><tags><li>RM_Inverter</li></tags><label>inverter</label><health>65</health><depth>Internal</depth>

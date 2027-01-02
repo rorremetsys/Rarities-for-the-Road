@@ -127,7 +127,7 @@
     <drawProperties>
       <graphicOverlays />
     </drawProperties>
-    <!-- VF restores these components by index. Keep the existing keys and their order. -->
+    <!-- VF restores these components by index. Preserve the order of the chassis parts. -->
     <components Inherit="False">
       <li>
         <key>Engine</key>
@@ -312,21 +312,11 @@
         <hitbox><side>Right</side></hitbox>
       </li>
       <li>
-        <key>Chemtank</key>
+        <key>TractionBattery</key>
         <tags><li>RM_TractionBattery</li></tags>
-        <label>battery compartment</label>
-        <health>60</health>
+        <label>traction battery</label>
+        <health>80</health>
         <depth>Internal</depth>
-        <reactors>
-          <li Class="Vehicles.Reactor_FuelLeak" />
-          <li Class="Vehicles.Reactor_Explosive">
-            <indicator>VF_Explosive</indicator>
-            <chance>0.25</chance>
-            <maxHealth>0.2</maxHealth>
-            <radius>3</radius>
-            <damageDef>Flame</damageDef>
-          </li>
-        </reactors>
         <hitbox>
           <from>(-1,-4)</from>
           <to>(1,-3)</to>
@@ -437,6 +427,8 @@
       <li Class="Vehicles.CompProperties_FueledTravel">
         <compClass>RoadMovie.PredatorBatteryTravel</compClass>
         <electricPowered>true</electricPowered>
+        <fuelConsumptionCondition>Moving</fuelConsumptionCondition>
+        <dischargeRate>0</dischargeRate>
         <fuelIconPath>UI/Commands/DesirePower</fuelIconPath>
         <fuelConsumptionRate>28</fuelConsumptionRate>
         <fuelCapacity>80</fuelCapacity>

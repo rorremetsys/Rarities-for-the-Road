@@ -9,7 +9,7 @@ using Verse.Sound;
 
 namespace RimTankSprites;
 
-public sealed class TeslaBattery : CompFueledTravel
+public class TeslaBattery : CompFueledTravel
 {
     private static readonly AccessTools.FieldRef<CompFueledTravel, bool> Reconnect =
         AccessTools.FieldRefAccess<CompFueledTravel, bool>("postLoadReconnect");
@@ -41,10 +41,8 @@ public sealed class PerunVehicleDef : VehicleDef
         {
             switch (part.key)
             {
-                case "Chemtank":
-                    part.key = "TractionBattery";
+                case "TractionBattery":
                     part.label = "RM_TeslaTractionBattery".Translate();
-                    part.reactors?.RemoveAll(r => r is Reactor_FuelLeak);
                     break;
                 case "Alternator":
                     part.key = "Inverter";

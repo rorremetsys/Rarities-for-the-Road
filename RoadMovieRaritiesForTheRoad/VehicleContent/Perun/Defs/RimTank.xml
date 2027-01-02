@@ -227,21 +227,11 @@
         <hitbox><side>Right</side></hitbox>
       </li>
       <li>
-        <key>Chemtank</key>
+        <key>TractionBattery</key>
         <tags><li>RM_TractionBattery</li></tags>
-        <label>Chemtank</label>
-        <health>90</health>
+        <label>traction battery</label>
+        <health>80</health>
         <depth>Internal</depth>
-        <reactors>
-          <li Class="Vehicles.Reactor_FuelLeak" />
-          <li Class="Vehicles.Reactor_Explosive">
-            <indicator>VF_Explosive</indicator>
-            <chance>0.25</chance>
-            <maxHealth>0.2</maxHealth>
-            <radius>3</radius>
-            <damageDef>Flame</damageDef>
-          </li>
-        </reactors>
         <hitbox>
           <cells>
             <li>(0, -1)</li>

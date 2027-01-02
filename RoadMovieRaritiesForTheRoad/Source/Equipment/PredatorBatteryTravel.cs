@@ -2,7 +2,7 @@ using Vehicles;
 
 namespace RoadMovie;
 
-public sealed class PredatorBatteryTravel : CompFueledTravel
+public sealed class PredatorBatteryTravel : RimTankSprites.TeslaBattery
 {
     internal bool Upgraded { get; set; }
 

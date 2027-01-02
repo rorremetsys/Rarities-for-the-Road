@@ -4,18 +4,25 @@ using Vehicles;
 namespace RoadMovie.BuggyTrailers;
 
 // VF selects a shader from the chassis pattern whenever the vehicle is painted.
-// The Ferret's two plate overlays use the second colour directly, including
-// in the painter. Keep the original pattern on the pawn and all other layers.
+// Use the second colour directly on Ferret and Werebull armour in the painter
+// and on the map. Preserve the original pattern on the pawn and other layers.
 [HarmonyPatch(typeof(RGBMaterialPool))]
-internal static class FerretArmorPaint
+internal static class VehicleArmorPaint
 {
     private static PoliceLiveryPattern direct;
 
+    private static bool UsesArmorColor(GraphicOverlay overlay) => overlay.VehicleDef?.defName switch
+    {
+        "RM_SpriteBuggy" => overlay.data?.identifier is "BuggyArmor" or "BuggyRearArmorRail",
+        "RM_ChemfuelTruck" => overlay.data?.identifier is
+            "RM_ChemfuelRearArmor" or "RM_ChemfuelFrontArmor" or "RM_ChemfuelPlowArt",
+        _ => false
+    };
+
     private static void SelectMaterial(IMaterialCacheTarget target, ref PatternData data)
     {
-        if (target is not GraphicOverlay overlay || overlay.VehicleDef?.defName != "RM_SpriteBuggy" ||
-            overlay.data?.identifier is not ("BuggyArmor" or "BuggyRearArmorRail") ||
-            data == null || data.patternDef is PoliceLiveryPattern)
+        if (target is not GraphicOverlay overlay || data == null ||
+            data.patternDef is PoliceLiveryPattern || !UsesArmorColor(overlay))
             return;
 
         // VF looks up a texture even for direct RGB materials. This profile

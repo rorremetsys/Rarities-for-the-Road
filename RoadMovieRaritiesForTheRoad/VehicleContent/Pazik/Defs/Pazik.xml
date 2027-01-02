@@ -100,7 +100,11 @@
       </li>
       <li>
         <key>Chemtank</key><label>fuel tank</label><health>45</health><depth>Internal</depth>
-        <reactors><li Class="Vehicles.Reactor_FuelLeak" /></reactors>
+        <reactors>
+          <li Class="RoadMovie.Integrations.FuelTankRupture">
+            <indicator>VF_Explosive</indicator>
+          </li>
+        </reactors>
         <hitbox><cells><li>(0,-2)</li></cells></hitbox>
       </li>
       <li>

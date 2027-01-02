@@ -101,9 +101,8 @@
         <key>Chemtank</key><label>fuel tank</label><health>40</health><depth>Internal</depth>
         <hitbox><cells><li>(-1,0)</li><li>(1,0)</li></cells></hitbox>
         <reactors>
-          <li Class="Vehicles.Reactor_FuelLeak" />
-          <li Class="Vehicles.Reactor_Explosive">
-            <indicator>VF_Explosive</indicator><chance>0.25</chance><maxHealth>0.2</maxHealth><radius>3</radius><damageDef>Flame</damageDef>
+          <li Class="RoadMovie.Integrations.FuelTankRupture">
+            <indicator>VF_Explosive</indicator>
           </li>
         </reactors>
       </li>

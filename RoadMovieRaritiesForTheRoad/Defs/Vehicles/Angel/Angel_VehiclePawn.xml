@@ -232,6 +232,18 @@
           <li>MoveSpeed</li>
         </categories>
       </li>
+      <li>
+        <key>Chemtank</key>
+        <label>fuel tank</label>
+        <health>20</health>
+        <depth>External</depth>
+        <reactors>
+          <li Class="RoadMovie.Integrations.FuelTankRupture">
+            <indicator>VF_Explosive</indicator>
+          </li>
+        </reactors>
+        <hitbox><cells><li>(0,0)</li></cells></hitbox>
+      </li>
     </components>
     <modExtensions>
       <li Class="VanillaVehiclesExpanded.StatExtension" MayRequire="OskarPotocki.VanillaVehiclesExpanded">
